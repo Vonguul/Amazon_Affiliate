@@ -794,3 +794,20 @@ the last is today's food storage Story with its link sticker.
 | food-storage-container-organization-ideas.md | posted 2026-11-28 (repeat) | "Stand the lids up" | still (motion last frame) |
 
 **Never had a Story yet (0).** Next oldest: garage (2026-11-09), then the 2026-11-10 round onward.
+
+## Daily round 2026-11-29 (repeats, oldest Story first: garage, then the 2026-11-10 round)
+
+5 Stories: 3 Picks + 2 Clarity (Clarity rows in `../vonguul-clarity/INSTAGRAM-STORIES.md`). Scheduled 10:00 run. Picks stills
+rendered `--bg none`. Share to set to `offbahr` only (offbar1 unchecked at (410,168) each time; combobox text read as `offbahr` before
+upload and before Share). The 2026-10-26 coordinates fit (viewport 1568x779; Share at (1243,532)); screenshot taken with the link form
+open before typing, so no repeat of yesterday's slip. Link and sticker values confirmed by reading the inputs, sticker checked on the
+preview before Share. Each moved to the Planner with "story has been published". instagram.com/stories/offbahr/ shows 5 segments
+(yesterday's had expired), link stickers visible.
+
+| Article | Posted | Link sticker text | Format |
+|---|---|---|---|
+| garage-organization-ideas.md | posted 2026-11-29 (repeat, oldest Story) | "Hang the long handles" | still (motion last frame) |
+| home-gym-organization-ideas.md | posted 2026-11-29 (repeat) | "Off the floor, on a wall" | still (motion last frame) |
+| home-office-organization-ideas.md | posted 2026-11-29 (repeat) | "Add a drawer, no drilling" | still (motion last frame) |
+
+**Never had a Story yet (0).** Next oldest: jewelry (2026-11-10), then the 2026-11-11 round onward.

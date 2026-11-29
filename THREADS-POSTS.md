@@ -580,3 +580,16 @@ clicked by `find` ref; composer focus confirmed as "Empty text field" before eac
 | gift-ideas-for-people-who-love-organizing.md | linked, fresh angle: for a new driver or student, a plug-in tire inflator and a roadside kit; nobody buys them for themselves until something goes wrong | Gift Ideas | 2026-11-28 |
 
 **Still never on Threads (0).** Next oldest Picks threads: indoor growing, iPhone cases (2026-10-29), then the 2026-10-30 round onward.
+
+## Daily round 2026-11-29 (fresh angles, oldest thread first)
+
+4 posts: 2 Picks + 2 Clarity. Scheduled 10:00 run. All linked (`?src=threads`), each under 400 characters. Verified once each on the
+@offbahr profile (text matched by JS after scrolling). (Clarity's 2 posts are in `../vonguul-clarity/THREADS-POSTS.md`.) Composer focus
+confirmed as "Empty text field" before each post; the topic button sits at (661,179) once the link preview has loaded.
+
+| Article | Type | Topic | Posted |
+|---|---|---|---|
+| indoor-growing-systems-guide.md | linked, fresh angle: a stalled water-based herb garden is usually a pH problem, plants can't take up nutrients when it drifts; soil-pod gardens don't need a kit | Gardening | 2026-11-29 |
+| iphone-15-pro-max-cases.md | linked, fresh angle: ignore the maker's drop-test numbers and the pooled review count, check the exact model name instead | iPhone | 2026-11-29 |
+
+**Still never on Threads (0).** Next oldest Picks threads: stocking stuffers, winter gear (2026-10-30), then the 2026-10-31 round onward.

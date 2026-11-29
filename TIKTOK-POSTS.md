@@ -720,3 +720,19 @@ Next oldest Picks TikToks: gift ideas (2026-11-07), then the 2026-11-08 round (r
 | pet-supplies-organization-ideas.md | "Leashes dropped by the door stay wherever they land." | posted 2026-11-28 | motion-plain+voice |
 | board-game-puzzle-storage-ideas.md | "Flimsy game boxes crush. Slim cases stack flat." | posted 2026-11-28 | motion-plain |
 | iphone-15-pro-max-cases.md | "Wallet cases block wireless charging. The cards sit in the way." | posted 2026-11-28 | motion-plain |
+
+## Daily round 2026-11-29 (repeats, oldest TikTok first: gift ideas, then the 2026-11-08 round)
+
+Scheduled 10:00 run (Sunday, no informational post). 5 posts: 3 Picks + 2 Clarity (Clarity's 2 are in `../vonguul-clarity/TIKTOK-POSTS.md`).
+The gift ideas video carries the day's Picks voiceover ("Arthur", 147 credits, 10.6 s); Picks videos rendered `--bg none` (motion-plain,
+AI switch read as off by JS before every post). No TikTok sound added, Now / Everyone. No pop-ups after upload. All 5 listed once in
+TikTok Studio's content list (Posts 456 -> 460 at check time, the newest still "Content under review"). Account confirmed as
+@offbahrvonguul (passport account-info username). Stale "A video you were editing wasn't saved" banner left alone. Captions: all 5
+hashtags kept on every post this time (each typed separately with a 2 s pause; editor innerText read back before posting).
+Next oldest Picks TikToks: bookshelf (2026-11-08), then the 2026-11-09 round (digital privacy, indoor growing, garage) onward.
+
+| Article | Title (first line) | Status | Format |
+|---|---|---|---|
+| gift-ideas-for-people-who-love-organizing.md | "The easy gift for the coffee person." | posted 2026-11-29 | motion-plain+voice |
+| recycling-trash-bin-organization-ideas.md | "A compost bin you have to scrub is one you stop using." | posted 2026-11-29 | motion-plain |
+| water-bottle-tumbler-organization-ideas.md | "Pull one water bottle and the rest fall like dominoes." | posted 2026-11-29 | motion-plain |
