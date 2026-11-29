@@ -583,7 +583,8 @@ clicked by `find` ref; composer focus confirmed as "Empty text field" before eac
 
 ## Daily round 2026-11-29 (fresh angles, oldest thread first)
 
-4 posts: 2 Picks + 2 Clarity. Scheduled 10:00 run. All linked (`?src=threads`), each under 400 characters. Verified once each on the
+4 posts: 2 Picks + 2 Clarity. Scheduled 10:00 run. All linked (`?src=threads`), under 400 characters except the iPhone post (about 405
+with its link, counted after posting; left as is). Verified once each on the
 @offbahr profile (text matched by JS after scrolling). (Clarity's 2 posts are in `../vonguul-clarity/THREADS-POSTS.md`.) Composer focus
 confirmed as "Empty text field" before each post; the topic button sits at (661,179) once the link preview has loaded.
 
