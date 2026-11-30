@@ -736,3 +736,24 @@ Next oldest Picks TikToks: bookshelf (2026-11-08), then the 2026-11-09 round (di
 | gift-ideas-for-people-who-love-organizing.md | "The easy gift for the coffee person." | posted 2026-11-29 | motion-plain+voice |
 | recycling-trash-bin-organization-ideas.md | "A compost bin you have to scrub is one you stop using." | posted 2026-11-29 | motion-plain |
 | water-bottle-tumbler-organization-ideas.md | "Pull one water bottle and the rest fall like dominoes." | posted 2026-11-29 | motion-plain |
+
+## Daily round 2026-11-30 (Monday: informational post + repeats, oldest TikTok first: bookshelf, then the 2026-11-09 round)
+
+Scheduled 10:00 run. 5 posts: 1 informational (C1, Clarity) + 3 Picks + 1 Clarity (the info post and Kabbalah are in
+`../vonguul-clarity/TIKTOK-POSTS.md`). The bookshelf video carries the day's Picks voiceover ("Arthur", 161 credits, 11.8 s); Picks videos
+rendered `--bg none` (motion-plain, AI switch seen off under "Show more" on each post). No TikTok sound added, Now / Everyone. No pop-ups
+after upload. All 5 listed once in TikTok Studio's content list (Posts 461 -> 466, Drafts 0, the newest still "Content under review").
+Account confirmed as @offbahrvonguul (passport account-info username). Stale "A video you were editing wasn't saved" banner left alone.
+Two `file_upload` calls lost their connection and did not land; the page was checked and each retried once. After the first one the
+caption keystrokes ran on the empty upload page (nothing was created); since then the batch reads the caption editor before typing, so it
+stops if the upload has not landed. Captions: all 5 hashtags kept on every post (typed on the same line as the body, after a space, with
+a 2 s pause each; no line break before the hashtags). The bookshelf video also went to Pinterest (batch 160).
+"Show more" shows Audience control on: the account limits its profile and videos to viewers aged 18 and older (changed only in the
+mobile app; not touched).
+Next oldest Picks TikToks: garage (2026-11-09), then the 2026-11-10 round (small pantry, small closet, kitchen counter) onward.
+
+| Article | Title (first line) | Status | Format |
+|---|---|---|---|
+| bookshelf-home-library-organization-ideas.md | "Bookshelf full? You may not need a second one." | posted 2026-11-30 | motion-plain+voice |
+| digital-privacy-security-essentials.md | "Sweep the rental before you unpack." | posted 2026-11-30 | motion-plain |
+| indoor-growing-systems-guide.md | "Seeds sprout faster with warmth underneath." | posted 2026-11-30 | motion-plain |

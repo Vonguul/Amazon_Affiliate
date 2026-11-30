@@ -811,3 +811,21 @@ preview before Share. Each moved to the Planner with "story has been published".
 | home-office-organization-ideas.md | posted 2026-11-29 (repeat) | "Add a drawer, no drilling" | still (motion last frame) |
 
 **Never had a Story yet (0).** Next oldest: jewelry (2026-11-10), then the 2026-11-11 round onward.
+
+## Daily round 2026-11-30 (repeats, oldest Story first: jewelry, then the 2026-11-11 round)
+
+5 Stories: 3 Picks + 2 Clarity (Clarity rows in `../vonguul-clarity/INSTAGRAM-STORIES.md`). Scheduled 10:00 run. Picks stills
+rendered `--bg none`. Share to set to `offbahr` only (offbar1 unchecked at (410,168) each time; combobox text read as `offbahr` before
+upload and before Share). The 2026-10-26 coordinates fit (Share at (1243,532)). On the first two Stories the link form only opened after
+a click on the sticker on the canvas (1053,402); on the other three it opened by itself, so take a screenshot after adding the sticker
+and only click the canvas if the form is closed (a click there when it was open removed the sticker once, and it was re-added). Link and
+sticker values confirmed by reading the inputs, sticker checked on the preview before Share. Each moved to the Planner.
+instagram.com/archive/stories/ shows exactly 5 Stories dated 30 Nov, each with its link sticker.
+
+| Article | Posted | Link sticker text | Format |
+|---|---|---|---|
+| jewelry-organization-ideas.md | posted 2026-11-30 (repeat, oldest Story) | "Divide the drawer" | still (motion last frame) |
+| kids-toy-room-organization-ideas.md | posted 2026-11-30 (repeat) | "Hang the stuffed animals" | still (motion last frame) |
+| linen-closet-organization-ideas.md | posted 2026-11-30 (repeat) | "Divide the towel stacks" | still (motion last frame) |
+
+**Never had a Story yet (0).** Next oldest: makeup vanity (2026-11-11), then the 2026-11-12 round onward.

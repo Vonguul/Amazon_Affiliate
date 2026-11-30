@@ -594,3 +594,16 @@ confirmed as "Empty text field" before each post; the topic button sits at (661,
 | iphone-15-pro-max-cases.md | linked, fresh angle: ignore the maker's drop-test numbers and the pooled review count, check the exact model name instead | iPhone | 2026-11-29 |
 
 **Still never on Threads (0).** Next oldest Picks threads: stocking stuffers, winter gear (2026-10-30), then the 2026-10-31 round onward.
+
+## Daily round 2026-11-30 (fresh angles, oldest thread first)
+
+4 posts: 2 Picks + 2 Clarity. Scheduled 10:00 run. All linked (`?src=threads`), each under 400 characters. Verified once each on the
+@offbahr profile (text matched by JS after scrolling). (Clarity's 2 posts are in `../vonguul-clarity/THREADS-POSTS.md`.) Composer focus
+confirmed as "Empty text field" before each post; the topic button sits at (661,179) once the link preview has loaded.
+
+| Article | Type | Topic | Posted |
+|---|---|---|---|
+| stocking-stuffers-that-organize.md | linked, fresh angle: a magnetic wristband for the person who fixes everything; check the listed size, some won't fit a stocking | Organization | 2026-11-30 |
+| winter-gear-storage-ideas.md | linked, fresh angle: folded scarves eat a drawer and wrinkle; a multi-bar hanger on one bit of closet rod, spares in window bins | Organization | 2026-11-30 |
+
+**Still never on Threads (0).** Next oldest Picks threads: holiday decor, small pantry (2026-11-01), then the 2026-11-02 round (kitchen counter, entryway) onward.
