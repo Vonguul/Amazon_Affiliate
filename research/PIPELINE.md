@@ -71,6 +71,14 @@ Seasonal first, then evergreen. Skip anything an existing article already covers
 | The dark season: a gentle practice for low-energy winter days (Grok 2026-11-23 #5, 7 slots; health framing needed) | Clarity | Dec 21 to Feb 1 |
 | Starting a Book of Shadows (Grok 2026-11-23 #3, 8 slots) | Clarity | Dec gift spike, January |
 | Mala beads and mantra meditation (Grok 2026-11-23 #4, 7 slots; partial overlap: meditation-for-beginners already has a 108-bead mala) | Clarity | January |
+| Carbon monoxide and smoke alarms: the winter check (Grok 2026-11-30 #2, 8 slots; safety claims cite NFPA/USFA/CDC only) | Picks | Dec to Feb |
+| Mice moved in for winter: seal, trap, mouse-proof the pantry (Grok 2026-11-30 #1, 9 slots) | Picks | Dec to Feb |
+| Fireplace and wood stove season: firewood storage and hearth tools (Grok 2026-11-30 #3, 9 slots) | Picks | Dec to Feb |
+| Dryer taking forever: clean the vent (Grok 2026-11-30 #4, 8 slots; partial overlap: laundry article has only a lint bin) | Picks | Dec to Feb |
+| Yule simmer pots and kitchen witchery (Grok 2026-11-30 #1, 8 slots) | Clarity | publish by mid Dec |
+| Witchcraft books for beginners (Grok 2026-11-30 #2, 8 slots) | Clarity | Dec gift season, January |
+| How to spot fake or dyed crystals (Grok 2026-11-30 #3, 7 slots; partial overlap: crystals article already covers field guides) | Clarity | January |
+| A Valentine's self-love ritual (Grok 2026-11-30 #4, 8 slots; no love spells aimed at a person) | Clarity | publish by late Jan |
 | Camping and outdoor gear storage | Picks | Apr to Jun |
 
 ## Live
