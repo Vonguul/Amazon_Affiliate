@@ -607,3 +607,17 @@ confirmed as "Empty text field" before each post; the topic button sits at (661,
 | winter-gear-storage-ideas.md | linked, fresh angle: folded scarves eat a drawer and wrinkle; a multi-bar hanger on one bit of closet rod, spares in window bins | Organization | 2026-11-30 |
 
 **Still never on Threads (0).** Next oldest Picks threads: holiday decor, small pantry (2026-11-01), then the 2026-11-02 round (kitchen counter, entryway) onward.
+
+## Daily round 2026-12-01 (fresh angles, oldest thread first)
+
+4 posts: 2 Picks + 2 Clarity. Scheduled 10:00 run. All linked (`?src=threads`), each under 400 characters. Verified once each on the
+@offbahr profile (text matched by JS after scrolling). (Clarity's 2 posts are in `../vonguul-clarity/THREADS-POSTS.md`.) Composer focus
+confirmed as "Empty text field" before each post; topic button at (661,179), exact topic is the first option (about 694,198), checked
+on a screenshot before and after the click.
+
+| Article | Type | Topic | Posted |
+|---|---|---|---|
+| holiday-seasonal-decor-storage-ideas.md | linked, fresh angle: the tree's own box is built for one trip home; a bag with real handles, the cardboard gives up before the tree does | Organization | 2026-12-01 |
+| small-pantry-organization-ideas.md | linked, fresh angle: labels are the cheapest part and matter most; airtight containers only help if you can tell what's inside | Organization | 2026-12-01 |
+
+**Still never on Threads (0).** Next oldest Picks threads: kitchen counter, entryway (2026-11-02), then the 2026-11-03 round onward.

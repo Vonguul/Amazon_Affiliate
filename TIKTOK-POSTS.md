@@ -757,3 +757,19 @@ Next oldest Picks TikToks: garage (2026-11-09), then the 2026-11-10 round (small
 | bookshelf-home-library-organization-ideas.md | "Bookshelf full? You may not need a second one." | posted 2026-11-30 | motion-plain+voice |
 | digital-privacy-security-essentials.md | "Sweep the rental before you unpack." | posted 2026-11-30 | motion-plain |
 | indoor-growing-systems-guide.md | "Seeds sprout faster with warmth underneath." | posted 2026-11-30 | motion-plain |
+
+## Daily round 2026-12-01 (repeats, oldest TikTok first: garage, then the 2026-11-10 round)
+
+Scheduled 10:00 run (Tuesday, no informational post). 5 posts: 3 Picks + 2 Clarity (Clarity's 2 are in `../vonguul-clarity/TIKTOK-POSTS.md`).
+The garage video carries the day's Picks voiceover ("Arthur", 152 credits, 11.4 s); Picks videos rendered `--bg none` (motion-plain,
+AI switch read as off by JS before every post). No TikTok sound added, Now / Everyone. No pop-ups after upload, all uploads landed first
+time. All 5 listed once in TikTok Studio's content list (Posts 466 -> 471, Drafts 0, the newest still "Content under review"). Account
+confirmed as @offbahrvonguul (passport account-info username). Stale "A video you were editing wasn't saved" banner left alone. Captions:
+all 5 hashtags kept on every post (same line as the body, 2 s pause each; editor innerText read back before posting).
+Next oldest Picks TikToks: kitchen counter (2026-11-10), then the 2026-11-11 round (entryway, home office upgrade) onward.
+
+| Article | Title (first line) | Status | Format |
+|---|---|---|---|
+| garage-organization-ideas.md | "Sports balls always roll to the lowest spot in the garage." | posted 2026-12-01 | motion-plain+voice |
+| small-pantry-organization-ideas.md | "There's a spare layer hiding under your pantry shelf." | posted 2026-12-01 | motion-plain |
+| small-bedroom-closet-organization-ideas.md | "The gap under your hanging clothes is free storage." | posted 2026-12-01 | motion-plain |

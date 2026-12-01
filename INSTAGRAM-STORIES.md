@@ -829,3 +829,21 @@ instagram.com/archive/stories/ shows exactly 5 Stories dated 30 Nov, each with i
 | linen-closet-organization-ideas.md | posted 2026-11-30 (repeat) | "Divide the towel stacks" | still (motion last frame) |
 
 **Never had a Story yet (0).** Next oldest: makeup vanity (2026-11-11), then the 2026-11-12 round onward.
+
+## Daily round 2026-12-01 (repeats, oldest Story first: makeup vanity, then the 2026-11-12 round)
+
+5 Stories: 3 Picks + 2 Clarity (Clarity rows in `../vonguul-clarity/INSTAGRAM-STORIES.md`). Scheduled 10:00 run. Picks stills
+rendered `--bg none`. Share to set to `offbahr` only (offbar1 unchecked at (410,168) each time; combobox text read as `offbahr` before
+upload and before Share; it contains zero-width characters, so strip them when comparing). The 2026-10-26 coordinates fit (Add
+photo/video (601,336), Share (1243,532)). The link form opened by itself on all 5; a JS check for "Edit photo" and "Add link sticker" in
+the page text before typing stops the batch if it has not. Link and sticker values confirmed by reading the inputs, sticker checked on
+the preview before Share. Each moved to the Planner. instagram.com/archive/stories/ shows exactly 5 Stories dated 1 Dec, each with its
+link sticker.
+
+| Article | Posted | Link sticker text | Format |
+|---|---|---|---|
+| makeup-vanity-organization-ideas.md | posted 2026-12-01 (repeat, oldest Story) | "Spin the tray to you" | still (motion last frame) |
+| nursery-organization-ideas.md | posted 2026-12-01 (repeat) | "Give diapers a caddy" | still (motion last frame) |
+| refrigerator-organization-ideas.md | posted 2026-12-01 (repeat) | "Stack the eggs safely" | still (motion last frame) |
+
+**Never had a Story yet (0).** Next oldest: sock drawer (2026-11-12), then the 2026-11-13 round onward.
