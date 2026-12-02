@@ -773,3 +773,20 @@ Next oldest Picks TikToks: kitchen counter (2026-11-10), then the 2026-11-11 rou
 | garage-organization-ideas.md | "Sports balls always roll to the lowest spot in the garage." | posted 2026-12-01 | motion-plain+voice |
 | small-pantry-organization-ideas.md | "There's a spare layer hiding under your pantry shelf." | posted 2026-12-01 | motion-plain |
 | small-bedroom-closet-organization-ideas.md | "The gap under your hanging clothes is free storage." | posted 2026-12-01 | motion-plain |
+
+## Daily round 2026-12-02 (Wednesday: informational post P2 + repeats, oldest TikTok first: kitchen counter, then the 2026-11-11 round)
+
+Scheduled 10:00 run. 5 posts: 1 informational (P2, Picks) + 2 Picks + 2 Clarity (Clarity's 2 are in `../vonguul-clarity/TIKTOK-POSTS.md`).
+The info post (AI background, voiceover "Arthur", 11.5 s) has "AI-generated content" switched ON under "Show more" (seen on before
+posting) and is logged in `INFO-POSTS.md`. The kitchen counter video carries the day's Picks voiceover ("Arthur", 170 credits, 11.6 s);
+Picks videos rendered `--bg none` (motion-plain, AI switch seen off under "Show more"). No TikTok sound added, Now / Everyone. No pop-ups
+after upload, all uploads landed first time (the caption editor was read for the file name before typing). All 5 listed once in TikTok
+Studio's content list (Posts 471 -> 476). Account confirmed as @offbahrvonguul (passport account-info username). Captions: all 5
+hashtags kept on every post (same line as the body, 2 s pause each; editor innerText read back before posting).
+Next oldest Picks TikToks: home office upgrade (2026-11-11), then the 2026-11-12 round onward.
+
+| Article | Title (first line) | Status | Format |
+|---|---|---|---|
+| food-storage-container-organization-ideas.md (info post P2) | "The two-hour rule" | posted 2026-12-02 | info-ai (AI label on) |
+| kitchen-counter-organization-ideas.md | "Fruit spread across the counter takes more room than you think." | posted 2026-12-02 | motion-plain+voice |
+| entryway-organization-ideas.md | "A wet umbrella in the corner leaves a puddle every time it rains." | posted 2026-12-02 | motion-plain |

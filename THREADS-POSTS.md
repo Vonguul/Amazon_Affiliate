@@ -621,3 +621,17 @@ on a screenshot before and after the click.
 | small-pantry-organization-ideas.md | linked, fresh angle: labels are the cheapest part and matter most; airtight containers only help if you can tell what's inside | Organization | 2026-12-01 |
 
 **Still never on Threads (0).** Next oldest Picks threads: kitchen counter, entryway (2026-11-02), then the 2026-11-03 round onward.
+
+## Daily round 2026-12-02 (fresh angles, oldest thread first)
+
+4 posts: 2 Picks + 2 Clarity. Scheduled 10:00 run. All linked (`?src=threads`), each under 400 characters. Verified once each on the
+@offbahr profile (text matched by JS; the kitchen counter post only showed after scrolling). (Clarity's 2 posts are in
+`../vonguul-clarity/THREADS-POSTS.md`.) Composer focus confirmed as "Empty text field" before each post; topic options clicked by
+coordinate after a zoom showed the exact name first; Post button at (973,633) for Picks posts and (973,641) for Clarity (taller preview).
+
+| Article | Type | Topic | Posted |
+|---|---|---|---|
+| kitchen-counter-organization-ideas.md | linked, fresh angle: if you fix one thing, fix the coffee station; it grows one pod flavor or syrup at a time, one organizer stops the spread | Organization | 2026-12-02 |
+| entryway-organization-ideas.md | linked, fresh angle: shoes pile up because kicking them off is faster; a cubby bench makes putting away as fast as leaving out, and it's a seat | Organization | 2026-12-02 |
+
+**Still never on Threads (0).** Next oldest Picks threads: the 2026-11-03 round onward (check the dated tables above).
