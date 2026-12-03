@@ -635,3 +635,17 @@ coordinate after a zoom showed the exact name first; Post button at (973,633) fo
 | entryway-organization-ideas.md | linked, fresh angle: shoes pile up because kicking them off is faster; a cubby bench makes putting away as fast as leaving out, and it's a seat | Organization | 2026-12-02 |
 
 **Still never on Threads (0).** Next oldest Picks threads: the 2026-11-03 round onward (check the dated tables above).
+
+## Daily round 2026-12-03 (fresh angles, oldest thread first)
+
+4 posts: 2 Picks + 2 Clarity. Scheduled 10:00 run. All linked (`?src=threads`), each under 400 characters. Verified once each on the
+@offbahr profile (text matched by JS; the garage post only showed after scrolling). (Clarity's 2 posts are in
+`../vonguul-clarity/THREADS-POSTS.md`.) Composer focus confirmed as "Empty text field" before each post; topics chosen after a zoom
+showed the exact name; Post clicked via `find` ref.
+
+| Article | Type | Topic | Posted |
+|---|---|---|---|
+| garage-organization-ideas.md | linked, fresh angle: rakes and shovels fall over because pegboard hooks aren't built for them; a steel rail with locking hooks, screwed into studs | Organization | 2026-12-03 |
+| home-office-organization-ideas.md | linked, fresh angle: paper piles grow because nothing separates just arrived / to deal with / to file; stacked trays make the split physical | Organization | 2026-12-03 |
+
+**Still never on Threads (0).** Next oldest Picks threads: coat closet, small bathroom, small bedroom closet (2026-11-04), then the 2026-11-05 round onward.

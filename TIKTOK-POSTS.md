@@ -790,3 +790,21 @@ Next oldest Picks TikToks: home office upgrade (2026-11-11), then the 2026-11-12
 | food-storage-container-organization-ideas.md (info post P2) | "The two-hour rule" | posted 2026-12-02 | info-ai (AI label on) |
 | kitchen-counter-organization-ideas.md | "Fruit spread across the counter takes more room than you think." | posted 2026-12-02 | motion-plain+voice |
 | entryway-organization-ideas.md | "A wet umbrella in the corner leaves a puddle every time it rains." | posted 2026-12-02 | motion-plain |
+
+## Daily round 2026-12-03 (repeats, oldest TikTok first: home office upgrade, then the 2026-11-12 round)
+
+Scheduled 10:00 run (Thursday, no informational post). 5 posts: 3 Picks + 2 Clarity (Clarity's 2 are in `../vonguul-clarity/TIKTOK-POSTS.md`).
+The home office upgrade video carries the day's Picks voiceover ("Arthur", 168 credits, 12.6 s); Picks videos rendered `--bg none`
+(motion-plain, AI switch read as off by JS before every post). No TikTok sound added, Now / Everyone. No pop-ups after upload, all uploads
+landed first time (the caption editor was read for the file name before typing). All 5 listed once in TikTok Studio's content list
+(Posts 476 -> 481, Drafts 0; the counter lagged by one or two posts right after posting). Account confirmed as @offbahrvonguul (passport
+account-info username). Captions: the first hashtag was swallowed once (flameless candles, Clarity) and re-typed at the end; from then on a
+2 s pause after the body kept all 5. The home office upgrade and robot vacuum videos also went to Pinterest (batches 168 and 167) and the
+espresso video's still to an Instagram Story.
+Next oldest Picks TikToks: baking supplies (2026-11-12), then the 2026-11-13 round (car trunk, humidifiers) onward.
+
+| Article | Title (first line) | Status | Format |
+|---|---|---|---|
+| home-office-upgrade-chair-desk-guide.md | "A standing desk only helps if you actually change position." | posted 2026-12-03 | motion-plain+voice |
+| home-espresso-machine-and-gear-guide.md | "Knock the espresso puck into a box, not the sink." | posted 2026-12-03 | motion-plain |
+| robot-vacuum-buying-guide.md | "A robot vacuum won't replace your full-size vacuum." | posted 2026-12-03 | motion-plain |

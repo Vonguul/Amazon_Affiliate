@@ -864,3 +864,21 @@ instagram.com/archive/stories/ shows exactly 5 Stories dated 2 Dec, each with it
 | wine-bar-cart-organization-ideas.md | posted 2026-12-02 (repeat) | "Give bottles a rack" | still (motion last frame) |
 
 **Never had a Story yet (0).** Next oldest: home espresso (2026-11-13), then the 2026-11-14 round onward.
+
+## Daily round 2026-12-03 (repeats, oldest Story first: home espresso, then the 2026-11-14 round)
+
+5 Stories: 3 Picks + 2 Clarity (Clarity rows in `../vonguul-clarity/INSTAGRAM-STORIES.md`). Scheduled 10:00 run. Picks stills
+rendered `--bg none`. Share to set to `offbahr` only (offbar1 unchecked at (410,168) each time, checked on a zoom; combobox text read as
+`offbahr`, zero-width characters stripped, before upload and before Share). The 2026-10-26 coordinates fit (Add photo/video (601,336),
+Share (1243,531)). The link form opened by itself on all 5 (JS check for "Edit photo" + "Add link sticker" before typing). Link and
+sticker values confirmed by reading the inputs, sticker checked on the preview before Share. Each moved to the Planner with "being
+published". instagram.com/archive/stories/ shows exactly 5 Stories dated 3 Dec. Screenshots of the Instagram tab timed out, so the
+archive count was read by JS.
+
+| Article | Posted | Link sticker text | Format |
+|---|---|---|---|
+| home-espresso-machine-and-gear-guide.md | posted 2026-12-03 (repeat, oldest Story) | "Give the puck a home" | still (motion last frame) |
+| pots-and-pans-organization-and-cookware-guide.md | posted 2026-12-03 (repeat) | "Lids get their own rack" | still (motion last frame) |
+| kitchen-knives-and-knife-storage-guide.md | posted 2026-12-03 (repeat) | "Get knives out of drawers" | still (motion last frame) |
+
+**Never had a Story yet (0).** Next oldest: holiday travel packing (2026-11-14), then the 2026-11-15 round (humidifiers, holiday hosting, guest room) onward.
