@@ -649,3 +649,17 @@ showed the exact name; Post clicked via `find` ref.
 | home-office-organization-ideas.md | linked, fresh angle: paper piles grow because nothing separates just arrived / to deal with / to file; stacked trays make the split physical | Organization | 2026-12-03 |
 
 **Still never on Threads (0).** Next oldest Picks threads: coat closet, small bathroom, small bedroom closet (2026-11-04), then the 2026-11-05 round onward.
+
+## Daily round 2026-12-04 (fresh angles, oldest thread first)
+
+4 posts: 2 Picks + 2 Clarity. Scheduled 10:00 run. All linked (`?src=threads`), each under 400 characters. Verified once each on the
+@offbahr profile (text matched by JS; the coat closet post only showed after scrolling). (Clarity's 2 posts are in
+`../vonguul-clarity/THREADS-POSTS.md`.) Composer focus confirmed as "Empty text field" before each post; topics chosen after a zoom or
+`find` showed the exact name; Post clicked via `find` ref.
+
+| Article | Type | Topic | Posted |
+|---|---|---|---|
+| coat-closet-organization-ideas.md | linked, fresh angle: wet boots on the bare closet floor ruin what's stored there; a boot tray with a raised edge contains snowmelt and grit, rinses in the sink | Organization | 2026-12-04 |
+| small-bathroom-storage-ideas.md | linked, fresh angle: the gap between toilet and wall is where the trash can goes; a slim bin under six inches wide, measure the gap first | Organization | 2026-12-04 |
+
+**Still never on Threads (0).** Next oldest Picks threads: small bedroom closet (2026-11-04), then the 2026-11-05 round (kids toy room, cord management) onward.

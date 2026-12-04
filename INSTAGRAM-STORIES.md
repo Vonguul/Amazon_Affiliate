@@ -882,3 +882,21 @@ archive count was read by JS.
 | kitchen-knives-and-knife-storage-guide.md | posted 2026-12-03 (repeat) | "Get knives out of drawers" | still (motion last frame) |
 
 **Never had a Story yet (0).** Next oldest: holiday travel packing (2026-11-14), then the 2026-11-15 round (humidifiers, holiday hosting, guest room) onward.
+
+## Daily round 2026-12-04 (repeats, oldest Story first: holiday travel packing, then the 2026-11-15 round)
+
+5 Stories: 3 Picks + 2 Clarity (Clarity rows in `../vonguul-clarity/INSTAGRAM-STORIES.md`). Scheduled 10:00 run. Picks stills
+rendered `--bg none`. Share to set to `offbahr` only (offbar1 unchecked at (410,168) each time, checked on a zoom; combobox text read as
+`offbahr`, zero-width characters stripped, before upload and before Share). The link form did NOT open by itself today: each Story went
+Edit (717,213) -> More stickers (393,347) -> Link sticker (628,213) -> link field (628,358) / sticker text (610,428) -> Apply (727,468) ->
+editor Apply (1198,605); the page sits about 9 px higher than the 10-26 layout. Link and sticker values confirmed by reading the inputs,
+sticker checked on the preview before Share (1243,530). Each moved to the Planner with "being published". instagram.com/archive/stories/
+shows exactly 5 Stories dated 4 Dec, each with its link sticker.
+
+| Article | Posted | Link sticker text | Format |
+|---|---|---|---|
+| holiday-travel-packing-luggage-guide.md | posted 2026-12-04 (repeat, oldest Story) | "Weigh the bag at home" | still (motion last frame) |
+| humidifiers-by-room-size.md | posted 2026-12-04 (repeat) | "Measure humidity first" | still (motion last frame) |
+| holiday-hosting-seating-serving-storage.md | posted 2026-12-04 (repeat) | "Give the coats a rack" | still (motion last frame) |
+
+**Never had a Story yet (0).** Next oldest: guest room (2026-11-15), then the 2026-11-16 round onward.

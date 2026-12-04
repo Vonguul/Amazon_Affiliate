@@ -808,3 +808,21 @@ Next oldest Picks TikToks: baking supplies (2026-11-12), then the 2026-11-13 rou
 | home-office-upgrade-chair-desk-guide.md | "A standing desk only helps if you actually change position." | posted 2026-12-03 | motion-plain+voice |
 | home-espresso-machine-and-gear-guide.md | "Knock the espresso puck into a box, not the sink." | posted 2026-12-03 | motion-plain |
 | robot-vacuum-buying-guide.md | "A robot vacuum won't replace your full-size vacuum." | posted 2026-12-03 | motion-plain |
+
+## Daily round 2026-12-04 (Friday: informational post C2 (Clarity) + repeats, oldest TikTok first: baking supplies, then the 2026-11-13 round)
+
+Scheduled 10:00 run. 5 posts: 3 Picks + 2 Clarity incl. the informational post C2 (Clarity's 2 are in `../vonguul-clarity/TIKTOK-POSTS.md`).
+The baking supplies video carries the day's Picks voiceover ("Arthur", 155 credits, 10.4 s); Picks videos rendered `--bg none` (motion-plain,
+AI switch seen off under "Show more" before every post). No TikTok sound added, Now / Everyone. No pop-ups after upload, all uploads landed
+first time (the caption editor was read for the file name before typing). All 5 listed once in TikTok Studio's content list (Posts 481 -> 486,
+Drafts 0). Account confirmed as @offbahrvonguul (passport account-info username). Captions: all 5 hashtags kept on every post (same line as
+the body, 2 s pause; editor innerText read back before posting). First lines were changed from the video headlines where an older TikTok had
+nearly the same title (baking 10-20, humidifiers 10-21); the car trunk video was re-rendered with a new angle (emergency basics) because
+its first render repeated the 11-13 frozen-groceries angle. The humidifiers video's still also went to an Instagram Story.
+Next oldest Picks TikToks: the 2026-11-14 round onward.
+
+| Article | Title (first line) | Status | Format |
+|---|---|---|---|
+| baking-supplies-bakeware-organization-ideas.md | "Pulling out three baking pans to reach the one on the bottom?" | posted 2026-12-04 | motion-plain+voice |
+| humidifiers-by-room-size.md | "The EPA recommends keeping indoor humidity between 30% and 50%." | posted 2026-12-04 | motion-plain |
+| car-trunk-organization-ideas.md | "Neatly organized around jumper cables you don't have?" | posted 2026-12-04 | motion-plain |
