@@ -900,3 +900,22 @@ shows exactly 5 Stories dated 4 Dec, each with its link sticker.
 | holiday-hosting-seating-serving-storage.md | posted 2026-12-04 (repeat) | "Give the coats a rack" | still (motion last frame) |
 
 **Never had a Story yet (0).** Next oldest: guest room (2026-11-15), then the 2026-11-16 round onward.
+
+## Daily round 2026-12-05 (repeats, oldest Story first: guest room, then the 2026-11-16 round)
+
+5 Stories: 3 Picks + 2 Clarity (Clarity rows in `../vonguul-clarity/INSTAGRAM-STORIES.md`). Scheduled 10:00 run. Picks stills
+rendered `--bg none`. Business Suite screenshots timed out all run, so everything went by `find` refs and JS: Share to set to `offbahr`
+only (offbar1 unchecked at (410,168), combobox text read as `offbahr`, zero-width characters stripped, before upload and before Share).
+Refs were stable across all 5: Add photo/video ref_16 -> file input ref_118 -> Edit ref_121 -> More stickers ref_157 -> Create link
+sticker ref_183 -> link field (628,358) / sticker text (610,428) by coordinate -> sticker Apply ref_208/209 -> editor Apply ref_180 ->
+Share ref_30. Link and sticker values confirmed by reading the inputs, sticker text confirmed in the editor before Share. Each moved to the
+Planner with "being published". instagram.com/archive/stories/ shows exactly 5 Stories dated 5 Dec (grid position of the date labels,
+read by JS).
+
+| Article | Posted | Link sticker text | Format |
+|---|---|---|---|
+| guest-room-ready-for-holiday-visitors.md | posted 2026-12-05 (repeat, oldest Story) | "Top the air mattress" | still (motion last frame) |
+| thanksgiving-turkey-tools-roaster-thermometer.md | posted 2026-12-05 (repeat) | "Check 165°F in 3 spots" | still (motion last frame) |
+| holiday-baking-setup-mixer-tools-storage.md | posted 2026-12-05 (repeat) | "Use same-size scoops" | still (motion last frame) |
+
+**Never had a Story yet (0).** Next oldest: artificial trees, space heaters, home gym (2026-11-17), then the 2026-11-18 round onward.

@@ -826,3 +826,21 @@ Next oldest Picks TikToks: the 2026-11-14 round onward.
 | baking-supplies-bakeware-organization-ideas.md | "Pulling out three baking pans to reach the one on the bottom?" | posted 2026-12-04 | motion-plain+voice |
 | humidifiers-by-room-size.md | "The EPA recommends keeping indoor humidity between 30% and 50%." | posted 2026-12-04 | motion-plain |
 | car-trunk-organization-ideas.md | "Neatly organized around jumper cables you don't have?" | posted 2026-12-04 | motion-plain |
+
+## Daily round 2026-12-05 (repeats, oldest TikTok first: the 2026-11-14 round)
+
+Scheduled 10:00 run (Saturday, no informational post). 5 posts: 3 Picks + 2 Clarity (Clarity's 2 are in `../vonguul-clarity/TIKTOK-POSTS.md`).
+The air purifier video carries the day's Picks voiceover ("Arthur", 143 credits, 13.4 s video); Picks videos rendered `--bg none`
+(motion-plain, AI switch read as off by JS under "Show more" before every post). No TikTok sound added, Now / Everyone. No pop-ups after
+upload. The first air purifier `file_upload` reported a lost connection and had not landed (no form, nothing in Drafts); the retry worked.
+All 5 listed once in TikTok Studio's content list (Posts 486 -> 493, Drafts 0: the other 2 are TikTok "LIVE highlight" clips the account
+got at 2:54 AM, not from this routine). Account confirmed as @offbahrvonguul (passport account-info username). Captions: all 5 hashtags kept
+on every post (same line as the body, 2 s pause each; editor innerText read back before posting). The hosting video also went to Pinterest
+(batch 174) and the baking video's still to an Instagram Story.
+Next oldest Picks TikToks: the 2026-11-15 round (guest room, space heaters, artificial trees) onward.
+
+| Article | Title (first line) | Status | Format |
+|---|---|---|---|
+| air-purifiers-by-room-size.md | "That \"up to 1,748 sq ft\" on the box? Divide it by five." | posted 2026-12-05 | motion-plain+voice |
+| holiday-hosting-seating-serving-storage.md | "Oven full? Chafing dishes keep the holiday buffet warm." | posted 2026-12-05 | motion-plain |
+| holiday-baking-setup-mixer-tools-storage.md | "Half the cookies burnt, half still raw? Blame the scoop." | posted 2026-12-05 | motion-plain |

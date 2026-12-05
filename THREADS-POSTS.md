@@ -663,3 +663,17 @@ showed the exact name; Post clicked via `find` ref.
 | small-bathroom-storage-ideas.md | linked, fresh angle: the gap between toilet and wall is where the trash can goes; a slim bin under six inches wide, measure the gap first | Organization | 2026-12-04 |
 
 **Still never on Threads (0).** Next oldest Picks threads: small bedroom closet (2026-11-04), then the 2026-11-05 round (kids toy room, cord management) onward.
+
+## Daily round 2026-12-05 (fresh angles, oldest thread first)
+
+4 posts: 2 Picks + 2 Clarity. Scheduled 10:00 run. All linked (`?src=threads`), each under 400 characters. Verified once each on the
+@offbahr profile (text matched by JS; the closet post only showed after scrolling). (Clarity's 2 posts are in
+`../vonguul-clarity/THREADS-POSTS.md`.) Composer focus confirmed as "Empty text field" before each post; topics chosen via `find` on the exact
+name, checked on a screenshot before Post (973,633 Picks / 973,641 Clarity).
+
+| Article | Type | Topic | Posted |
+|---|---|---|---|
+| small-bedroom-closet-organization-ideas.md | linked, fresh angle: a second hanging rod that hooks over the existing one adds a tier for shirts and skirts, no drilling; long dresses stay on the main rod | Organization | 2026-12-05 |
+| kids-toy-room-organization-ideas.md | linked, fresh angle: one-motion cleanup with a drawstring play mat that closes into a bag; good for building sets, less for bulky toys | Organization | 2026-12-05 |
+
+**Still never on Threads (0).** Next oldest Picks threads: cord management (2026-11-05), then the 2026-11-06 round onward.
