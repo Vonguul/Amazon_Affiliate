@@ -1,6 +1,6 @@
 # Daily social routine (Threads, Instagram Stories, Pinterest, TikTok)
 
-Runs every day at 10:00 AM as the scheduled task `vonguul-daily-social`. Owner: offbahr@vonguul.com.
+Runs every day at 1:00 PM (changed from 10:00 AM on 2026-12-06) as the scheduled task `vonguul-daily-social`. Owner: offbahr@vonguul.com.
 Sites: Vonguul Picks (`C:\Users\laker\Downloads\vonguul-picks`, https://vonguul-picks.vercel.app)
 and Vonguul Clarity (`C:\Users\laker\Downloads\vonguul-clarity`, https://vonguulian-clarity.vercel.app).
 Browser: Claude in Chrome (the user's Chrome, already signed in to Threads, Instagram and Meta
@@ -39,7 +39,7 @@ Keep Bash for the allowed forms above, one simple command per call.
    **Monday, Wednesday and Friday** (check with `date +%a`), one of the day's TikTok videos is replaced by an
    informational post, and it also takes one of the day's pin slots (see "Informational posts" below).
 5. The quota is per calendar day. Before posting, count rows already logged with today's date in
-   the trackers (Threads, Stories, Pinterest PIN-BATCH status lines, TikTok) and post only the remainder, so a manual "Run now" plus the 10:00 run never
+   the trackers (Threads, Stories, Pinterest PIN-BATCH status lines, TikTok) and post only the remainder, so a manual "Run now" plus the 1:00 PM run never
    doubles a day.
 
 ## Content rules (non-negotiable)
