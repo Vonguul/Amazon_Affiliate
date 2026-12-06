@@ -677,3 +677,17 @@ name, checked on a screenshot before Post (973,633 Picks / 973,641 Clarity).
 | kids-toy-room-organization-ideas.md | linked, fresh angle: one-motion cleanup with a drawstring play mat that closes into a bag; good for building sets, less for bulky toys | Organization | 2026-12-05 |
 
 **Still never on Threads (0).** Next oldest Picks threads: cord management (2026-11-05), then the 2026-11-06 round onward.
+
+## Daily round 2026-12-06 (fresh angles, oldest thread first)
+
+4 posts: 2 Picks + 2 Clarity. Scheduled 1:00 PM run (first run at the new time). All linked (`?src=threads`), each under 400 characters.
+Verified once each on the @offbahr profile (text matched by JS while scrolling; the cord post only showed after scrolling). (Clarity's 2
+posts are in `../vonguul-clarity/THREADS-POSTS.md`.) Composer focus confirmed as "Empty text field" before each post; topics chosen via
+`find` on the exact name and checked on a screenshot or zoom before Post.
+
+| Article | Type | Topic | Posted |
+|---|---|---|---|
+| cord-cable-management-ideas.md | linked, fresh angle: a wall-mounted TV's wires hang straight down the wall; an adhesive raceway snaps over 3-4 wires, cuts to length, paints to match; don't run a power cord inside the wall yourself | Organization | 2026-12-06 |
+| junk-drawer-organization-ideas.md | linked, fresh angle: anything longer than it is wide disappears in a square bin; a slotted expandable tray fits the drawer width, small stuff gets its own little bins | Organization | 2026-12-06 |
+
+**Still never on Threads (0).** Next oldest Picks threads: laundry room (2026-11-06), then the 2026-11-07 round (under sink, freezer) onward.

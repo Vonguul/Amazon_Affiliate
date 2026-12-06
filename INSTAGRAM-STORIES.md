@@ -919,3 +919,21 @@ read by JS).
 | holiday-baking-setup-mixer-tools-storage.md | posted 2026-12-05 (repeat) | "Use same-size scoops" | still (motion last frame) |
 
 **Never had a Story yet (0).** Next oldest: artificial trees, space heaters, home gym (2026-11-17), then the 2026-11-18 round onward.
+
+## Daily round 2026-12-06 (repeats, oldest Story first: the 2026-11-17 round)
+
+5 Stories: 3 Picks + 2 Clarity (Clarity rows in `../vonguul-clarity/INSTAGRAM-STORIES.md`). Scheduled 1:00 PM run. Picks stills
+rendered `--bg none`. Share to set to `offbahr` only (offbar1 unchecked at (410,168) each time, checked on a zoom; combobox text read as
+`offbahr`, zero-width characters stripped, before upload and before Share). The link form did not open by itself; each Story went
+Edit (715,214) -> More stickers (393,347) -> Link sticker (628,213) -> link field (628,358) / sticker text (610,428) -> Apply (727,468) ->
+editor Apply (1198,607) -> Share (1243,531). Screenshots worked all run. Link values confirmed by reading the inputs, sticker checked on
+a zoom of the preview before Share. Each moved to the Planner with "being published". instagram.com/archive/stories/ shows exactly 5
+Stories under 6 Dec, each with its link sticker.
+
+| Article | Posted | Link sticker text | Format |
+|---|---|---|---|
+| artificial-christmas-trees-and-tree-storage.md | posted 2026-12-06 (repeat, oldest Story) | "Hinged branches save time" | still (motion last frame) |
+| space-heaters-heated-throws-warm-one-room.md | posted 2026-12-06 (repeat) | "Skip the power strip" | still (motion last frame) |
+| home-gym-equipment-for-small-spaces.md | posted 2026-12-06 (repeat) | "Gear that folds away" | still (motion last frame) |
+
+**Never had a Story yet (0).** Next oldest: the 2026-11-18 round onward.

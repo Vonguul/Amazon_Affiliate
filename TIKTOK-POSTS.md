@@ -844,3 +844,20 @@ Next oldest Picks TikToks: the 2026-11-15 round (guest room, space heaters, arti
 | air-purifiers-by-room-size.md | "That \"up to 1,748 sq ft\" on the box? Divide it by five." | posted 2026-12-05 | motion-plain+voice |
 | holiday-hosting-seating-serving-storage.md | "Oven full? Chafing dishes keep the holiday buffet warm." | posted 2026-12-05 | motion-plain |
 | holiday-baking-setup-mixer-tools-storage.md | "Half the cookies burnt, half still raw? Blame the scoop." | posted 2026-12-05 | motion-plain |
+
+## Daily round 2026-12-06 (repeats, oldest TikTok first: the 2026-11-15 round)
+
+Scheduled 1:00 PM run (Sunday, no informational post). 5 posts: 3 Picks + 2 Clarity (Clarity's 2 are in `../vonguul-clarity/TIKTOK-POSTS.md`).
+The guest room video carries the day's Picks voiceover ("Arthur", 132 credits, 10.0 s video); Picks videos rendered `--bg none` (motion-plain,
+AI switch seen off under "Show more" before every post). No TikTok sound added, Now / Everyone. No pop-ups after upload; every upload landed
+first time. The upload page showed "A video you were editing wasn't saved. Continue editing?" each time; it was left alone (neither
+Continue nor Discard) and Drafts stayed 0. All 5 listed once in TikTok Studio's content list (Posts 493 -> 498, Drafts 0). Account confirmed
+as @offbahrvonguul (passport account-info username). Captions: all 5 hashtags kept on every post (2 s pause; editor innerText read back
+before posting). The heater and tree videos also went to Pinterest (batches 177, 178) and their stills to Instagram Stories.
+Next oldest Picks TikToks: the 2026-11-16 round (home gym) onward.
+
+| Article | Title (first line) | Status | Format |
+|---|---|---|---|
+| guest-room-ready-for-holiday-visitors.md | "A suitcase on the floor takes over a guest room within a day." | posted 2026-12-06 | motion-plain+voice |
+| space-heaters-heated-throws-warm-one-room.md | "Never plug a space heater into a power strip or extension cord." | posted 2026-12-06 | motion-plain |
+| artificial-christmas-trees-and-tree-storage.md | "Fluffing an artificial tree takes longer than putting it together." | posted 2026-12-06 | motion-plain |
