@@ -691,3 +691,17 @@ posts are in `../vonguul-clarity/THREADS-POSTS.md`.) Composer focus confirmed as
 | junk-drawer-organization-ideas.md | linked, fresh angle: anything longer than it is wide disappears in a square bin; a slotted expandable tray fits the drawer width, small stuff gets its own little bins | Organization | 2026-12-06 |
 
 **Still never on Threads (0).** Next oldest Picks threads: laundry room (2026-11-06), then the 2026-11-07 round (under sink, freezer) onward.
+
+## Daily round 2026-12-07 (fresh angles, oldest thread first)
+
+4 posts: 2 Picks + 2 Clarity. Scheduled 1:00 PM run. All linked (`?src=threads`), each under 400 characters. Verified once each on the
+@offbahr profile (text matched by JS; the laundry post only showed after scrolling). (Clarity's 2 posts are in
+`../vonguul-clarity/THREADS-POSTS.md`.) Composer focus confirmed as "Empty text field" before each post; topics clicked by `find` ref on the
+exact option and checked on a screenshot before Post (972,640 for 3-line posts, 972,648 for a 4-line post).
+
+| Article | Type | Topic | Posted |
+|---|---|---|---|
+| laundry-room-organization-ideas.md | linked, fresh angle: bras, tights and knits come out tangled or stretched with jeans; zippered mesh bags in a few sizes sort delicates before the machine, saves clothes more than time | Organization | 2026-12-07 |
+| under-sink-organization-ideas.md | linked, fresh angle: spare trash bags live as a wad of loose rolls; a clear front-opening dispenser keeps the roll contained, pulls one-handed, shows when the last roll is low | Organization | 2026-12-07 |
+
+**Still never on Threads (0).** Next oldest Picks threads: freezer (2026-11-07), then the 2026-11-08 round (shoe storage, coffee bar) onward.

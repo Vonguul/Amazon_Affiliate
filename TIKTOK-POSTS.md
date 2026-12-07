@@ -861,3 +861,21 @@ Next oldest Picks TikToks: the 2026-11-16 round (home gym) onward.
 | guest-room-ready-for-holiday-visitors.md | "A suitcase on the floor takes over a guest room within a day." | posted 2026-12-06 | motion-plain+voice |
 | space-heaters-heated-throws-warm-one-room.md | "Never plug a space heater into a power strip or extension cord." | posted 2026-12-06 | motion-plain |
 | artificial-christmas-trees-and-tree-storage.md | "Fluffing an artificial tree takes longer than putting it together." | posted 2026-12-06 | motion-plain |
+
+## Daily round 2026-12-07 (info post P3, then repeats, oldest TikTok first: the 2026-11-16 round)
+
+Scheduled 1:00 PM run (Monday: informational post P3 replaced one Picks video). 5 posts: info P3 + 2 Picks + 2 Clarity (Clarity's 2 are in
+`../vonguul-clarity/TIKTOK-POSTS.md`). The info post carries "AI-generated content" ON (switch read as checked by JS after the click and seen
+on a screenshot). The home gym video carries the day's Picks voiceover ("Arthur", 161 credits, 12.1 s video); Picks videos rendered `--bg none`
+(motion-plain, AI switch read as off by JS under "Show more" before every post). No TikTok sound added, Now / Everyone. No pop-ups after
+upload; every upload landed first time ("A video you were editing wasn't saved" banner left alone). One hashtag (#homegym) was dropped while
+typing and re-added at the end; editor innerText read back before every post. All 5 listed once in TikTok Studio's content list (Posts 500 -> 505,
+Drafts 0). Account confirmed as @offbahrvonguul (passport account-info username). The home gym and info videos also went to Pinterest
+(batches 179, 180).
+Next oldest Picks TikToks: pots and pans (2026-11-16), then the 2026-11-17 round (kitchen knives, holiday travel, winter gear) onward.
+
+| Article | Title (first line) | Status | Format |
+|---|---|---|---|
+| freezer-organization-ideas.md (info post P3) | "Frozen food doesn't spoil. It fades." | posted 2026-12-07 | info-ai (AI label on) |
+| home-gym-equipment-for-small-spaces.md | "One pair of dumbbells can replace a whole rack." | posted 2026-12-07 | motion-plain+voice |
+| spice-rack-organization-ideas.md | "Can't tell cumin from coriander? Label the jars first." | posted 2026-12-07 | motion-plain |
