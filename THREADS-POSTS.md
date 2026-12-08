@@ -705,3 +705,17 @@ exact option and checked on a screenshot before Post (972,640 for 3-line posts, 
 | under-sink-organization-ideas.md | linked, fresh angle: spare trash bags live as a wad of loose rolls; a clear front-opening dispenser keeps the roll contained, pulls one-handed, shows when the last roll is low | Organization | 2026-12-07 |
 
 **Still never on Threads (0).** Next oldest Picks threads: freezer (2026-11-07), then the 2026-11-08 round (shoe storage, coffee bar) onward.
+
+## Daily round 2026-12-08 (fresh angles, oldest thread first)
+
+4 posts: 2 Picks + 2 Clarity. Scheduled 1:00 PM run. All linked (`?src=threads`), each under 400 characters. Verified once each on the
+@offbahr profile (text matched by JS; the freezer post only showed after scrolling). (Clarity's 2 posts are in
+`../vonguul-clarity/THREADS-POSTS.md`.) Composer focus confirmed as "Empty text field" before each post; topics clicked by `find` ref on the
+exact option and checked on a screenshot before Post (972,633 for 4-line posts, 973,649 for a 5-line post).
+
+| Article | Type | Topic | Posted |
+|---|---|---|---|
+| freezer-organization-ideas.md | linked, fresh angle: soup frozen as one big block means thawing all of it for one bowl; one-cup portions thaw on their own and the same shape stacks flat | Organization | 2026-12-08 |
+| shoe-storage-organization-ideas.md | linked, fresh angle: the back of the closet door holds nothing; a hanging organizer holds 20-30 pairs with zero floor space, off-season pairs go flat under the bed | Organization | 2026-12-08 |
+
+**Still never on Threads (0).** Next oldest Picks threads: coffee bar (2026-11-08), then the 2026-11-09 round onward.

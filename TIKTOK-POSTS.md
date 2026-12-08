@@ -879,3 +879,20 @@ Next oldest Picks TikToks: pots and pans (2026-11-16), then the 2026-11-17 round
 | freezer-organization-ideas.md (info post P3) | "Frozen food doesn't spoil. It fades." | posted 2026-12-07 | info-ai (AI label on) |
 | home-gym-equipment-for-small-spaces.md | "One pair of dumbbells can replace a whole rack." | posted 2026-12-07 | motion-plain+voice |
 | spice-rack-organization-ideas.md | "Can't tell cumin from coriander? Label the jars first." | posted 2026-12-07 | motion-plain |
+
+## Daily round 2026-12-08 (repeats, oldest TikTok first: pots and pans, then the 2026-11-17 round)
+
+Scheduled 1:00 PM run (Tuesday, no informational post). 5 posts: 3 Picks + 2 Clarity (Clarity's 2 are in `../vonguul-clarity/TIKTOK-POSTS.md`).
+The pots and pans video carries the day's Picks voiceover ("Arthur", 148 credits, 11.3 s video); Picks videos rendered `--bg none` (motion-plain,
+AI switch read as off by JS under "Show more" before every post). No TikTok sound added, Now / Everyone. No pop-ups after upload ("A video you
+were editing wasn't saved" banner left alone). The first pots and pans `file_upload` reported a lost connection and had not landed (screenshot
+showed the empty upload page); the retry worked. Editor innerText read back before every post (all 5 hashtags kept). All 5 listed once in TikTok
+Studio's content list (Posts 505 -> 510, Drafts 0). Account confirmed as @offbahrvonguul (passport account-info username). The pots and pans video
+also went to Pinterest (batch 183).
+Next oldest Picks TikToks: winter gear (2026-11-17), then the 2026-11-18 round onward.
+
+| Article | Title (first line) | Status | Format |
+|---|---|---|---|
+| pots-and-pans-organization-and-cookware-guide.md | "Stacked pans? The one you want is always at the bottom." | posted 2026-12-08 | motion-plain+voice |
+| kitchen-knives-and-knife-storage-guide.md | "One good chef's knife beats a block full of knives nobody uses." | posted 2026-12-08 | motion-plain |
+| holiday-travel-packing-luggage-guide.md | "Packing cubes don't make clothes smaller. They turn a suitcase into drawers." | posted 2026-12-08 | motion-plain |

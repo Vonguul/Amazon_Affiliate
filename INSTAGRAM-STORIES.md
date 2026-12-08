@@ -955,3 +955,20 @@ instagram.com/archive/stories/ shows exactly 5 Stories under 7 Dec (grid positio
 | under-sink-organization-ideas.md | posted 2026-12-07 (repeat) | "Protect the cabinet floor" | still (motion last frame) |
 
 **Never had a Story yet (0).** Next oldest: the 2026-11-19 round (craft room, small bathroom, small bedroom closet) onward.
+
+## Daily round 2026-12-08 (repeats, oldest Story first: the 2026-11-19 round)
+
+5 Stories: 3 Picks + 2 Clarity (Clarity rows in `../vonguul-clarity/INSTAGRAM-STORIES.md`). Scheduled 1:00 PM run. Picks stills
+rendered `--bg none`. Share to set to `offbahr` only (offbar1 unchecked at (410,168) each time, checked on a zoom; combobox text read as
+`offbahr`, zero-width characters stripped, before upload and before Share). The page sat about 9 px higher, same as 12-04: Edit (717,213) ->
+More stickers (393,347) -> Link sticker (628,213) -> link field (628,358) / sticker text (610,428) -> Apply (727,468) -> editor Apply
+(1198,605) -> Share (1243,530). Link values confirmed by reading the inputs, sticker checked on the preview before Share. Each moved to the
+Planner. instagram.com/stories/offbahr/ shows 10 progress segments afterwards (the 5 from 12-07, still inside 24 hours, plus today's 5).
+
+| Article | Posted | Link sticker text | Format |
+|---|---|---|---|
+| craft-room-organization-ideas.md | posted 2026-12-08 (repeat, oldest Story) | "Put the kit on wheels" | still (motion last frame) |
+| small-bathroom-storage-ideas.md | posted 2026-12-08 (repeat) | "Start under the sink" | still (motion last frame) |
+| small-bedroom-closet-organization-ideas.md | posted 2026-12-08 (repeat) | "Slim hangers first" | still (motion last frame) |
+
+**Never had a Story yet (0).** Next oldest: the 2026-11-20 round onward.
