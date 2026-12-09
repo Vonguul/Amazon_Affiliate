@@ -18,6 +18,8 @@ social routine on **Tuesday, Thursday and Saturday** (one post each), on top of 
     to the public yet"; the testing process is private);
   - money, sharing proceeds, profits, returns, investing or trading;
   - G&B Taxes' finances, partners' names, or anything about individual members;
+  - game nights, Discord servers, room codes or private links (not public yet; the owner will add them
+    alongside other approved community servers later);
   - religion or politics as topics to argue (only "we don't care about your religion or politics").
 - No hashtags, no replies, no DMs, no tagging people.
 
