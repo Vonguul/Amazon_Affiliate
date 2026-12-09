@@ -18,8 +18,9 @@ social routine on **Tuesday, Thursday and Saturday** (one post each), on top of 
     to the public yet"; the testing process is private);
   - money, sharing proceeds, profits, returns, investing or trading;
   - G&B Taxes' finances, partners' names, or anything about individual members;
-  - game nights, Discord servers, room codes or private links (not public yet; the owner will add them
-    alongside other approved community servers later);
+  - game nights, room codes, private links, or any Discord server other than the Vonguul server (the owner
+    will add those later alongside other approved community servers). The Vonguul Discord invite
+    `https://discord.gg/QgKhgTJsZC` IS allowed since 2026-12-09 (theme 9);
   - religion or politics as topics to argue (only "we don't care about your religion or politics").
 - No hashtags, no replies, no DMs, no tagging people.
 
@@ -46,6 +47,10 @@ social routine on **Tuesday, Thursday and Saturday** (one post each), on top of 
    member should remember to leave this place greater than they found it.
 8. **Stay connected.** The Vonguul newsletter carries the updates, including when testing opens. No set
    schedule, no spam. Sign up at vonguul.com.
+9. **Join the conversation (added 2026-12-09).** The Vonguul Discord is where the community talks: the five
+   pillars, business, culture, and The Alignment Zone. **This theme links to `https://discord.gg/QgKhgTJsZC`
+   instead of vonguul.com** (Threads link, Story link sticker with the text `Join the Discord`, and the
+   TikTok caption says "Discord link at vonguul.com"). Use it about once every three weeks, not more.
 
 ## Instagram Story (same days, same theme; added 2026-12-09, owner-approved)
 
@@ -72,6 +77,22 @@ Movement Story costs no credits. Never generate new Movement images in the routi
 | 6 | Leaders | We are creating leaders, not workers who can only follow instruction. | Learn more at vonguul.com |
 | 7 | The name | From a negative place, that the people made great. | Learn more at vonguul.com |
 | 8 | Stay connected | Hear first when testing opens. | Subscribe at vonguul.com |
+| 9 | Join the conversation | Join the conversation on the Vonguul Discord. | discord.gg/QgKhgTJsZC |
+
+Theme 9 reuses the theme 8 art (`theme-8.png`, the constellation network); there is no `theme-9.png`.
+
+## Discord #movement (same days, same theme; added 2026-12-09, owner-approved)
+
+The same render also posts the card to the read-only **#movement** channel on the Vonguul Discord. Add these two
+options to the render command in step 1 above. They are part of the same pre-approved `render_info.py` command,
+so they don't need a separate approval:
+
+`--discord-channel 1580170224685027439 --discord-text "**<headline>** <one sentence from the theme's approved message> <https://vonguul.com>"`
+
+- For theme 9, end the text with `<https://discord.gg/QgKhgTJsZC>` instead.
+- The script refuses any other channel, and it never mentions anyone.
+- It prints `posted to Discord #movement (message <id>)`. Log `yes` in the Discord column. If it fails, carry on
+  with the other platforms and report the error.
 
 ## TikTok (same days, same theme; added 2026-12-09, owner-approved)
 
@@ -92,5 +113,6 @@ Post it with the TikTok procedure in DAILY-ROUTINE.md (@offbahrvonguul):
 
 ## Posted
 
-| Date | Theme | First words (Threads) | Topic | Story | TikTok |
-|---|---|---|---|---|---|
+| Date | Theme | First words (Threads) | Topic | Story | TikTok | Discord |
+|---|---|---|---|---|---|---|
+| 2026-12-09 | 1 (first #movement post, by hand) | - | - | - | - | yes |

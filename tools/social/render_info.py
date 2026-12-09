@@ -114,6 +114,46 @@ def render(site, bg, out, title, lines, voice=None, music=None, ai_label=False, 
     print(f'wrote {out} ({seconds:.1f} s) and {still}')
 
 
+
+# The only channel this script may post to: #movement on the Vonguul Discord (read-only feed).
+DISCORD_MOVEMENT_CHANNEL = '1580170224685027439'
+
+
+def post_to_discord(channel_id, png_path, text):
+    """Post the rendered still to Discord #movement through the Vonguul bot (official bot API).
+    The bot token is read from the user environment (DISCORD_BOT_TOKEN_CLAUDE) and never printed."""
+    import json as _json
+    import urllib.error
+    import uuid
+    if channel_id != DISCORD_MOVEMENT_CHANNEL:
+        sys.exit('refusing to post: only the #movement channel is allowed')
+    token = os.environ.get('DISCORD_BOT_TOKEN_CLAUDE')
+    if not token:
+        import winreg
+        with winreg.OpenKey(winreg.HKEY_CURRENT_USER, 'Environment') as h:
+            token, _ = winreg.QueryValueEx(h, 'DISCORD_BOT_TOKEN_CLAUDE')
+    boundary = uuid.uuid4().hex
+    nl = chr(13) + chr(10)
+    payload = _json.dumps({'content': text[:1900], 'allowed_mentions': {'parse': []}})
+    name = os.path.basename(png_path)
+    head_json = (f'--{boundary}{nl}Content-Disposition: form-data; name="payload_json"{nl}'
+                 f'Content-Type: application/json{nl}{nl}')
+    head_file = (f'--{boundary}{nl}Content-Disposition: form-data; name="files[0]"; filename="{name}"{nl}'
+                 f'Content-Type: image/png{nl}{nl}')
+    body = (head_json.encode() + payload.encode() + nl.encode()
+            + head_file.encode() + open(png_path, 'rb').read() + nl.encode()
+            + f'--{boundary}--{nl}'.encode())
+    req = urllib.request.Request(f'https://discord.com/api/v10/channels/{channel_id}/messages', data=body, method='POST',
+                                 headers={'Authorization': 'Bot ' + token.strip(),
+                                          'Content-Type': f'multipart/form-data; boundary={boundary}',
+                                          'User-Agent': 'DiscordBot (https://vonguul.com, 1.0)'})
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            msg = _json.loads(r.read())
+        print(f'posted to Discord #movement (message {msg["id"]})')
+    except urllib.error.HTTPError as e:
+        sys.exit(f'Discord post failed: {e.code} {e.read()[:300]!r}')
+
 if __name__ == '__main__':
     ap = argparse.ArgumentParser()
     ap.add_argument('site', choices=['picks', 'clarity', 'vonguul'])
@@ -125,6 +165,10 @@ if __name__ == '__main__':
     ap.add_argument('--music')
     ap.add_argument('--ai-label', action='store_true')
     ap.add_argument('--title-y', type=int, default=210, help='top of the title (move it down when the picture has its subject up top)')
+    ap.add_argument('--discord-channel', help='after rendering, post the still to this Discord channel (only #movement is allowed)')
+    ap.add_argument('--discord-text', default='', help='message text for the Discord post')
     a = ap.parse_args()
     OUT_HINT.append(a.out)  # a downloaded background is also kept as <out>-bg.png
     render(a.site, a.background, a.out, a.title, a.line, a.voice, a.music, a.ai_label, a.title_y)
+    if a.discord_channel:
+        post_to_discord(a.discord_channel, os.path.splitext(a.out)[0] + '.png', a.discord_text)

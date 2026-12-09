@@ -50,6 +50,9 @@ Keep Bash for the allowed forms above, one simple command per call.
    Then post the MP4 from that same render to **TikTok** as one of the day's 5 TikTok videos (it replaces an
    article video, like the Mon/Wed/Fri info post), with the caption and AI-generated label from "TikTok" in
    MOVEMENT-POSTS.md. Log `yes` in the TikTok column.
+   The same `render_info.py` command also posts the card to the Vonguul Discord's read-only **#movement**
+   channel, using the `--discord-channel` / `--discord-text` options from "Discord #movement" in
+   MOVEMENT-POSTS.md (no browser, no extra command). Log `yes` in the Discord column.
 6. The quota is per calendar day. Before posting, count rows already logged with today's date in
    the trackers (Threads, Stories, Pinterest PIN-BATCH status lines, TikTok) and post only the remainder, so a manual "Run now" plus the 1:00 PM run never
    doubles a day.
