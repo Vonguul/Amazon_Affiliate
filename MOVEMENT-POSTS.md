@@ -71,7 +71,24 @@ Movement Story costs no credits. Never generate new Movement images in the routi
 | 7 | The name | From a negative place, that the people made great. | Learn more at vonguul.com |
 | 8 | Stay connected | Hear first when testing opens. | Subscribe at vonguul.com |
 
+## TikTok (same days, same theme; added 2026-12-09, owner-approved)
+
+`render_info.py vonguul` also writes `<scratchpad>/movement-<N>.mp4`, an 8-second video with the Grimoire
+soundscape from The Alignment Zone (`tools/social/audio/vonguul-bed.mp3`). On Tue/Thu/Sat that video **replaces one
+of the day's 5 TikTok videos**, the same way the Mon/Wed/Fri informational post does, so the upload count doesn't
+go up.
+
+Post it with the TikTok procedure in DAILY-ROUTINE.md (@offbahrvonguul):
+- Description:
+  - first line: the theme's headline;
+  - then one sentence from the theme's approved message;
+  - then `Learn more at vonguul.com.`;
+  - then these 5 hashtags: `#Vonguul #VonguulianMovement #Community #Mindset #Culture`.
+- **AI-generated content ON** (under "Show more"), because the background is ElevenLabs art.
+- Do not add a TikTok sound.
+- Log `yes` in the TikTok column.
+
 ## Posted
 
-| Date | Theme | First words (Threads) | Topic | Story |
-|---|---|---|---|---|
+| Date | Theme | First words (Threads) | Topic | Story | TikTok |
+|---|---|---|---|---|---|

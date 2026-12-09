@@ -47,6 +47,9 @@ Keep Bash for the allowed forms above, one simple command per call.
    the pre-made ElevenLabs art with `render_info.py vonguul ...` exactly as "Instagram Story" in
    MOVEMENT-POSTS.md says, and post the PNG with a `https://vonguul.com` link sticker. It doesn't count
    toward the 6 article Stories and costs no ElevenLabs credits. Log `yes` in the Story column.
+   Then post the MP4 from that same render to **TikTok** as one of the day's 5 TikTok videos (it replaces an
+   article video, like the Mon/Wed/Fri info post), with the caption and AI-generated label from "TikTok" in
+   MOVEMENT-POSTS.md. Log `yes` in the TikTok column.
 6. The quota is per calendar day. Before posting, count rows already logged with today's date in
    the trackers (Threads, Stories, Pinterest PIN-BATCH status lines, TikTok) and post only the remainder, so a manual "Run now" plus the 1:00 PM run never
    doubles a day.
