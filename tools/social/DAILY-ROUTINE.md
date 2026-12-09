@@ -38,7 +38,13 @@ Keep Bash for the allowed forms above, one simple command per call.
    repeat pin; never reuse the same title or text.
    **Monday, Wednesday and Friday** (check with `date +%a`), one of the day's TikTok videos is replaced by an
    informational post, and it also takes one of the day's pin slots (see "Informational posts" below).
-5. The quota is per calendar day. Before posting, count rows already logged with today's date in
+5. **Movement post (Tuesday, Thursday and Saturday, added 2026-12-09, owner-approved).** One Threads
+   post from @offbahr for the Vonguul Movement, pointing to `https://vonguul.com`, on top of the
+   quota above. Follow `vonguul-picks/MOVEMENT-POSTS.md` exactly (approved themes, voice, the never-post
+   list), pick the theme least recently used and not the same as the last one, post it with the Threads
+   procedure below (topic `Community`), and log it in that file's "Posted" table. Skip it if a row with
+   today's date is already there.
+6. The quota is per calendar day. Before posting, count rows already logged with today's date in
    the trackers (Threads, Stories, Pinterest PIN-BATCH status lines, TikTok) and post only the remainder, so a manual "Run now" plus the 1:00 PM run never
    doubles a day.
 
@@ -55,6 +61,7 @@ Keep Bash for the allowed forms above, one simple command per call.
 - Links: Picks Threads `?src=threads`; Clarity Threads `?src=instagram`; every Story link
   sticker `?src=instagram`. Format: `https://<site>/articles/<slug>/?src=...`
 - Do not post Support Vonguul posts, replies, DMs or anything else. Those need the user's approval.
+  The only exception is the Tue/Thu/Sat Movement post from `MOVEMENT-POSTS.md` (quota item 5).
 
 ## Videos (since 2026-10-25: TikTok and Pinterest use motion videos; Stories use the video's still last frame, since 2026-10-26)
 
