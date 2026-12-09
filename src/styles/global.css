@@ -89,6 +89,8 @@ p { margin: 0 0 1em; }
   font-weight: 600;
 }
 .site-footer__support:hover { text-decoration: underline; }
+.site-footer__vonguul a { color: var(--color-accent); font-weight: 600; text-decoration: none; }
+.site-footer__vonguul a:hover { text-decoration: underline; }
 
 /* ---------- Homepage ---------- */
 .hero-intro {
