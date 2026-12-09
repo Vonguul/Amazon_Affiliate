@@ -116,7 +116,7 @@ def render(site, bg, out, title, lines, voice=None, music=None, ai_label=False, 
 
 if __name__ == '__main__':
     ap = argparse.ArgumentParser()
-    ap.add_argument('site', choices=['picks', 'clarity'])
+    ap.add_argument('site', choices=['picks', 'clarity', 'vonguul'])
     ap.add_argument('background')
     ap.add_argument('out')
     ap.add_argument('--title', required=True)

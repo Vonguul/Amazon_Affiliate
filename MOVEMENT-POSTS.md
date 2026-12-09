@@ -45,7 +45,33 @@ social routine on **Tuesday, Thursday and Saturday** (one post each), on top of 
 8. **Stay connected.** The Vonguul newsletter carries the updates, including when testing opens. No set
    schedule, no spam. Sign up at vonguul.com.
 
+## Instagram Story (same days, same theme; added 2026-12-09, owner-approved)
+
+After the Threads post, post one Instagram Story for the same theme from `offbahr`. It uses the pre-made
+ElevenLabs artwork in `tools/social/movement/theme-<N>.png`. The images were made once on 2026-12-09, so a
+Movement Story costs no credits. Never generate new Movement images in the routine.
+
+1. Render the card (Bash timeout 300000). The headline and line come from the table below:
+   `python /c/Users/laker/Downloads/vonguul-picks/tools/social/render_info.py vonguul /c/Users/laker/Downloads/vonguul-picks/tools/social/movement/theme-<N>.png <scratchpad>/movement-<N>.mp4 --title "<headline>" --line "<line>" --ai-label`
+2. Read `<scratchpad>/movement-<N>.png` and check that the headline is readable and doesn't cover the artwork's
+   centre. If it does, re-render with `--title-y 140` (rendering is free).
+3. Post the PNG (not the MP4) with the Instagram Stories procedure in DAILY-ROUTINE.md:
+   - Share to `offbahr` only.
+   - Link sticker URL `https://vonguul.com`, sticker text `Visit vonguul.com`.
+   - The card already says "AI-generated image". If Business Suite shows an AI label option, turn it on.
+
+| N | Theme | Headline (`--title`) | Line (`--line`) |
+|---|---|---|---|
+| 1 | The one rule | Our one rule: do not impose yourself onto others without their consent. | Learn more at vonguul.com |
+| 2 | Mindset | We don't care about your religion, your politics or your affiliations. We care about your mindset. | Learn more at vonguul.com |
+| 3 | Five pillars | Administration. Technology. Education. Private Security. Medicine. | Learn more at vonguul.com |
+| 4 | Everyone is tested | Everyone is tested. Even the founders. | Subscribe at vonguul.com |
+| 5 | Culture | Not just another community. A culture designed to thrive. | Learn more at vonguul.com |
+| 6 | Leaders | We are creating leaders, not workers who can only follow instruction. | Learn more at vonguul.com |
+| 7 | The name | From a negative place, that the people made great. | Learn more at vonguul.com |
+| 8 | Stay connected | Hear first when testing opens. | Subscribe at vonguul.com |
+
 ## Posted
 
-| Date | Theme | First words | Topic |
-|---|---|---|---|
+| Date | Theme | First words (Threads) | Topic | Story |
+|---|---|---|---|---|

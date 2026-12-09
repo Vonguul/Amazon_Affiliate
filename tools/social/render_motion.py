@@ -38,6 +38,8 @@ GOLD = (222, 190, 120)
 THEME = {
     'picks':   dict(acc=(242, 190, 92), brand='VONGUUL PICKS', head='segoeuib.ttf', cta='Full guide on Vonguul Picks · link in bio'),
     'clarity': dict(acc=GOLD, brand='VONGUUL CLARITY', head='georgiab.ttf', cta='Full guide on Vonguul Clarity · link in bio'),
+    # Vonguul Movement Stories (render_info.py only, since 2026-12-09)
+    'vonguul': dict(acc=(217, 165, 32), brand='VONGUUL', head='georgiab.ttf', cta='vonguul.com'),
 }
 
 # ---------------------------------------------------------------- geometry
@@ -373,7 +375,8 @@ def shadow_text(base, xy, text, font, fill, anchor='la', blur=6):
 # Since 2026-11-26 every video carries sound: the site's music bed (made once with ElevenLabs, reused for free) and,
 # on the voiced posts, an ElevenLabs voiceover. Nothing is added in TikTok's own sound picker any more.
 AUDIO_DIR = os.path.join(HERE, 'audio')
-MUSIC_BED = {'picks': os.path.join(AUDIO_DIR, 'picks-bed.mp3'), 'clarity': os.path.join(AUDIO_DIR, 'clarity-bed.mp3')}
+MUSIC_BED = {'picks': os.path.join(AUDIO_DIR, 'picks-bed.mp3'), 'clarity': os.path.join(AUDIO_DIR, 'clarity-bed.mp3'),
+             'vonguul': os.path.join(AUDIO_DIR, 'vonguul-bed.mp3')}  # no vonguul bed yet: Stories use the still
 VOICE_LEAD = 0.3  # the voice starts this long after the picture
 
 

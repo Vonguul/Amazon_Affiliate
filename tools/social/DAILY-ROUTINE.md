@@ -43,7 +43,10 @@ Keep Bash for the allowed forms above, one simple command per call.
    quota above. Follow `vonguul-picks/MOVEMENT-POSTS.md` exactly (approved themes, voice, the never-post
    list), pick the theme least recently used and not the same as the last one, post it with the Threads
    procedure below (topic `Community`), and log it in that file's "Posted" table. Skip it if a row with
-   today's date is already there.
+   today's date is already there. Then post the same theme as an **Instagram Story**: render the card from
+   the pre-made ElevenLabs art with `render_info.py vonguul ...` exactly as "Instagram Story" in
+   MOVEMENT-POSTS.md says, and post the PNG with a `https://vonguul.com` link sticker. It doesn't count
+   toward the 6 article Stories and costs no ElevenLabs credits. Log `yes` in the Story column.
 6. The quota is per calendar day. Before posting, count rows already logged with today's date in
    the trackers (Threads, Stories, Pinterest PIN-BATCH status lines, TikTok) and post only the remainder, so a manual "Run now" plus the 1:00 PM run never
    doubles a day.
