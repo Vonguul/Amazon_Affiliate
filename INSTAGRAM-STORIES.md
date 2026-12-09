@@ -972,3 +972,22 @@ Planner. instagram.com/stories/offbahr/ shows 10 progress segments afterwards (t
 | small-bedroom-closet-organization-ideas.md | posted 2026-12-08 (repeat) | "Slim hangers first" | still (motion last frame) |
 
 **Never had a Story yet (0).** Next oldest: the 2026-11-20 round onward.
+
+## Daily round 2026-12-09 (repeats, oldest Story first: the 2026-11-20 round)
+
+5 Stories: 3 Picks + 2 Clarity (Clarity rows in `../vonguul-clarity/INSTAGRAM-STORIES.md`). Scheduled 1:00 PM run. Picks stills
+rendered `--bg none`. Share to set to `offbahr` only (offbar1 unchecked at (410,168) each time, checked on a zoom; combobox text read as
+`offbahr`, zero-width characters stripped, before upload and before Share). The viewport dropped from 779 to 737 px tall partway through
+(after the 3rd Story), which moved the editor dialog about 16 px up: link field (628,343), sticker text (628,412), Apply (727,452), editor
+Apply (1198,590), Share (1243,547). Before that was noticed, keystrokes for the 4th Story landed on the page and opened Facebook's
+keyboard-shortcuts dialog; nothing was shared, the draft was discarded and that Story redone. Use `find` refs or a screenshot after any
+viewport change. Link values confirmed by reading the inputs, sticker checked on the preview before Share. Each moved to the Planner.
+instagram.com/stories/offbahr/ shows 10 progress segments afterwards (12-08's 5, still inside 24 hours, plus today's 5).
+
+| Article | Posted | Link sticker text | Format |
+|---|---|---|---|
+| stocking-stuffers-that-organize.md | posted 2026-12-09 (repeat, oldest Story) | "Gifts they won't buy" | still (motion last frame) |
+| entryway-organization-ideas.md | posted 2026-12-09 (repeat) | "Catch dirt at the door" | still (motion last frame) |
+| kitchen-counter-organization-ideas.md | posted 2026-12-09 (repeat) | "Fix the coffee spot first" | still (motion last frame) |
+
+**Never had a Story yet (0).** Next oldest: the 2026-11-21 round (shoe storage, coffee bar, freezer) onward.

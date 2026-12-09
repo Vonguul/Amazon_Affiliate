@@ -719,3 +719,17 @@ exact option and checked on a screenshot before Post (972,633 for 4-line posts, 
 | shoe-storage-organization-ideas.md | linked, fresh angle: the back of the closet door holds nothing; a hanging organizer holds 20-30 pairs with zero floor space, off-season pairs go flat under the bed | Organization | 2026-12-08 |
 
 **Still never on Threads (0).** Next oldest Picks threads: coffee bar (2026-11-08), then the 2026-11-09 round onward.
+
+## Daily round 2026-12-09 (fresh angles, oldest thread first)
+
+4 posts: 2 Picks + 2 Clarity. Scheduled 1:00 PM run. All linked (`?src=threads`), each under 400 characters. Verified once each on the
+@offbahr profile (text matched by JS; the coffee bar post only showed after scrolling). (Clarity's 2 posts are in
+`../vonguul-clarity/THREADS-POSTS.md`.) Composer focus confirmed as "Empty text field" before each post; topics clicked by `find` ref and
+checked on a screenshot before Post (972,633). The pet post used the suggested "Pets" community, a closer fit than Organization.
+
+| Article | Type | Topic | Posted |
+|---|---|---|---|
+| coffee-bar-station-organization-ideas.md | linked, fresh angle: a folded-over bag of beans lets air in and tips over; airtight canister with a window, small rack for tall syrup bottles | Organization | 2026-12-09 |
+| pet-supplies-organization-ideas.md | linked, fresh angle: treats, poop bags and clicker end up in three pockets; a clip-on pouch with a built-in bag holder, hangs by the leash hooks between walks | Pets (community) | 2026-12-09 |
+
+**Still never on Threads (0).** Next oldest Picks threads: dorm room (2026-11-09), then the 2026-11-10 round (board games, bookshelf) onward.

@@ -896,3 +896,21 @@ Next oldest Picks TikToks: winter gear (2026-11-17), then the 2026-11-18 round o
 | pots-and-pans-organization-and-cookware-guide.md | "Stacked pans? The one you want is always at the bottom." | posted 2026-12-08 | motion-plain+voice |
 | kitchen-knives-and-knife-storage-guide.md | "One good chef's knife beats a block full of knives nobody uses." | posted 2026-12-08 | motion-plain |
 | holiday-travel-packing-luggage-guide.md | "Packing cubes don't make clothes smaller. They turn a suitcase into drawers." | posted 2026-12-08 | motion-plain |
+
+## Daily round 2026-12-09 (Wednesday: informational post C3 + repeats, oldest TikTok first: winter gear, then the 2026-11-18 round)
+
+Scheduled 1:00 PM run. 5 posts: 3 Picks + 2 Clarity (Clarity's 2, including informational post C3, are in `../vonguul-clarity/TIKTOK-POSTS.md`).
+The winter gear video carries the day's Picks voiceover ("Arthur", 159 credits, 12.0 s video); Picks videos rendered `--bg none` (motion-plain,
+AI switch read as off by JS under "Show more" before every post). No TikTok sound added, Now / Everyone. No pop-ups after upload ("A video you
+were editing wasn't saved" banner left alone). Editor innerText read back before every post (all 5 hashtags kept). All 5 listed once in TikTok
+Studio's content list (Posts 510 -> 515, Drafts 0). Account confirmed as @offbahrvonguul (passport account-info username).
+Thanksgiving (2026-11-18) was skipped as out of season; winter car was re-rendered with a new headline (ice melt) because its last TikTok used
+the roof-snow angle. The Picks pins today were kitchen knives and holiday travel (batches 184-185), not these videos.
+Next oldest Picks TikToks: Thanksgiving (2026-11-18, seasonal; consider skipping until next fall), then the 2026-11-19 round (laundry, under
+sink, craft room) onward.
+
+| Article | Title (first line) | Status | Format |
+|---|---|---|---|
+| winter-gear-storage-ideas.md | "Wet boots on a tray are still wet in the morning." | posted 2026-12-09 | motion-plain+voice |
+| winter-car-driveway-snow-tools.md | "Rock salt can pit your concrete." | posted 2026-12-09 | motion-plain |
+| air-fryers-by-household-size.md | "A single layer crisps better than a bigger basket piled high." | posted 2026-12-09 | motion-plain |
