@@ -733,3 +733,18 @@ checked on a screenshot before Post (972,633). The pet post used the suggested "
 | pet-supplies-organization-ideas.md | linked, fresh angle: treats, poop bags and clicker end up in three pockets; a clip-on pouch with a built-in bag holder, hangs by the leash hooks between walks | Pets (community) | 2026-12-09 |
 
 **Still never on Threads (0).** Next oldest Picks threads: dorm room (2026-11-09), then the 2026-11-10 round (board games, bookshelf) onward.
+
+## Daily round 2026-12-10 (fresh angles, oldest thread first; Thursday Movement post)
+
+4 posts: 2 Picks + 2 Clarity, plus the Movement post (theme 2, logged in `MOVEMENT-POSTS.md`). Scheduled 1:00 PM run. All linked
+(`?src=threads`), each under 400 characters. Verified once each on the @offbahr profile (text matched by JS; dorm and planners only showed
+after scrolling). (Clarity's 2 posts are in `../vonguul-clarity/THREADS-POSTS.md`.) Composer focus confirmed as "Empty text field" before each
+post. The first `type` call reported a 30 s CDP timeout but the whole text had landed (length checked by JS before Post). The board game post
+used the suggested "Board Game Threads" community, a closer fit than Organization.
+
+| Article | Type | Topic | Posted |
+|---|---|---|---|
+| dorm-room-organization-ideas.md | linked, fresh angle: dorm closet is one rod and a bare floor; a hanging organizer uses the rod as support, six shelves, no wall holes, down in a minute at move-out | Organization | 2026-12-10 |
+| board-game-puzzle-storage-ideas.md | linked, fresh angle: an unfinished puzzle holds the table hostage; a roll-up mat rolls up intact and unrolls where you left off | Board Game Threads (community) | 2026-12-10 |
+
+**Still never on Threads (0).** Next oldest Picks threads: bookshelf (2026-11-10), then the 2026-11-11 round onward.

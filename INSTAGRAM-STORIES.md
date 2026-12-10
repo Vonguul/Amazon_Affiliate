@@ -991,3 +991,21 @@ instagram.com/stories/offbahr/ shows 10 progress segments afterwards (12-08's 5,
 | kitchen-counter-organization-ideas.md | posted 2026-12-09 (repeat) | "Fix the coffee spot first" | still (motion last frame) |
 
 **Never had a Story yet (0).** Next oldest: the 2026-11-21 round (shoe storage, coffee bar, freezer) onward.
+
+## Daily round 2026-12-10 (repeats, oldest Story first: the 2026-11-21 round; Thursday Movement Story)
+
+5 article Stories: 3 Picks + 2 Clarity (Clarity rows in `../vonguul-clarity/INSTAGRAM-STORIES.md`), plus the Movement Story (theme 2,
+`movement-2.png`, link sticker `https://vonguul.com` "Visit vonguul.com", logged in `MOVEMENT-POSTS.md`; no AI label option was shown,
+the card itself says "AI-generated image"). Scheduled 1:00 PM run. Picks stills rendered `--bg none`. Share to set to `offbahr` only
+(offbar1 unchecked at (410,168) each time, checked on a zoom; combobox text read as `offbahr` before upload and before Share). Viewport stayed
+1568x779 all round. `find` refs change between page loads (ref_16/128/131/167/193 on most loads, ref_118/121/157/183 on one), so find them
+each time. Link values confirmed by reading the inputs, sticker checked on the preview before Share. Each moved to the Planner.
+instagram.com/stories/offbahr/ shows 9 progress segments afterwards (3 older ones still inside 24 hours, then today's Movement Story and 5).
+
+| Article | Posted | Link sticker text | Format |
+|---|---|---|---|
+| shoe-storage-organization-ideas.md | posted 2026-12-10 (repeat, oldest Story) | "Stack pairs, not shelves" | still (motion last frame) |
+| coffee-bar-station-organization-ideas.md | posted 2026-12-10 (repeat) | "Give coffee its own spot" | still (motion last frame) |
+| freezer-organization-ideas.md | posted 2026-12-10 (repeat) | "Label before it freezes" | still (motion last frame) |
+
+**Never had a Story yet (0).** Next oldest: the 2026-11-22 round onward.

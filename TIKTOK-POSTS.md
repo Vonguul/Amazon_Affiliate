@@ -914,3 +914,20 @@ sink, craft room) onward.
 | winter-gear-storage-ideas.md | "Wet boots on a tray are still wet in the morning." | posted 2026-12-09 | motion-plain+voice |
 | winter-car-driveway-snow-tools.md | "Rock salt can pit your concrete." | posted 2026-12-09 | motion-plain |
 | air-fryers-by-household-size.md | "A single layer crisps better than a bigger basket piled high." | posted 2026-12-09 | motion-plain |
+
+## Daily round 2026-12-10 (Thursday: Movement video + repeats, oldest TikTok first: the 2026-11-19 round)
+
+Scheduled 1:00 PM run. 5 posts: the Movement video (theme 2), 2 Picks and 2 Clarity (Clarity's 2 are in `../vonguul-clarity/TIKTOK-POSTS.md`).
+**No voiceovers today:** ElevenLabs had 18,796 credits left this month, under the 20,000 floor, so every video carries the music bed only.
+Thanksgiving (2026-11-18) skipped again as out of season. Picks videos rendered `--bg none` (motion-plain, AI switch seen off under "Show more"
+before posting). The Movement video (`movement-2.mp4`, 8.0 s, Alignment Zone soundscape) has "AI-generated content" switched ON (read as on by
+JS, confirmed on a screenshot); caption from MOVEMENT-POSTS.md with the 5 Movement hashtags. No TikTok sound added, Now / Everyone. No pop-ups
+after upload ("A video you were editing wasn't saved" banner left alone). Editor innerText read back before every post (all 5 hashtags kept).
+All 5 listed once in TikTok Studio's content list (Posts 518 -> 523, Drafts 0). Account confirmed as @offbahrvonguul (passport account-info username).
+Next oldest Picks TikToks: craft room (2026-11-19), then the 2026-11-20 round onward (Thanksgiving still skipped).
+
+| Article | Title (first line) | Status | Format |
+|---|---|---|---|
+| Movement theme 2 (Mindset) | "We don't care about your religion, your politics or your affiliations. We care about your mindset." | posted 2026-12-10 | movement-ai (AI label on) |
+| laundry-room-organization-ideas.md | "A drying rack you only use some days shouldn't live on the floor." | posted 2026-12-10 | motion-plain |
+| under-sink-organization-ideas.md | "Under the sink, a small leak damages the cabinet floor first." | posted 2026-12-10 | motion-plain |

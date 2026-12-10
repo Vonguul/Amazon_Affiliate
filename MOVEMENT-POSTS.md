@@ -119,3 +119,4 @@ Post it with the TikTok procedure in DAILY-ROUTINE.md (@offbahrvonguul):
 | Date | Theme | First words (Threads) | Topic | Story | TikTok | Discord |
 |---|---|---|---|---|---|---|
 | 2026-12-09 | 1 (first #movement post, by hand) | - | - | - | - | yes |
+| 2026-12-10 | 2 (Mindset) | "We do not discriminate against anyone for anything other than your mindset..." | Community | yes | yes | yes (message 1580662943014584424) |
