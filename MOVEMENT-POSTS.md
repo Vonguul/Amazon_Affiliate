@@ -19,8 +19,8 @@ social routine on **Tuesday, Thursday and Saturday** (one post each), on top of 
   - money, sharing proceeds, profits, returns, investing or trading;
   - G&B Taxes' finances, partners' names, or anything about individual members;
   - game nights, room codes, private links, or any Discord server other than the Vonguul server (the owner
-    will add those later alongside other approved community servers). The Vonguul Discord invite
-    `https://discord.gg/QgKhgTJsZC` IS allowed since 2026-12-09 (theme 9);
+    will add those later alongside other approved community servers). The Vonguul Discord invites ARE
+    allowed since 2026-12-09 (theme 9). Use the tracked link for each platform (see theme 9);
   - religion or politics as topics to argue (only "we don't care about your religion or politics").
 - No hashtags, no replies, no DMs, no tagging people.
 
@@ -48,9 +48,11 @@ social routine on **Tuesday, Thursday and Saturday** (one post each), on top of 
 8. **Stay connected.** The Vonguul newsletter carries the updates, including when testing opens. No set
    schedule, no spam. Sign up at vonguul.com.
 9. **Join the conversation (added 2026-12-09).** The Vonguul Discord is where the community talks: the five
-   pillars, business, culture, and The Alignment Zone. **This theme links to `https://discord.gg/QgKhgTJsZC`
-   instead of vonguul.com** (Threads link, Story link sticker with the text `Join the Discord`, and the
-   TikTok caption says "Discord link at vonguul.com"). Use it about once every three weeks, not more.
+   pillars, business, culture, and The Alignment Zone. **This theme links to the Discord instead of
+   vonguul.com, with a tracked invite per platform (2026-12-10) so the weekly scoreboard shows which platform
+   brings members:** Threads link `https://discord.gg/zh6F8ZJWEk`; Story link sticker (text `Join the
+   Discord`) `https://discord.gg/uXhHBBfkYz`; the TikTok caption says "Discord link at vonguul.com". Never
+   use one platform's link on another. Use this theme about once every three weeks, not more.
 
 ## Instagram Story (same days, same theme; added 2026-12-09, owner-approved)
 
@@ -77,7 +79,7 @@ Movement Story costs no credits. Never generate new Movement images in the routi
 | 6 | Leaders | We are creating leaders, not workers who can only follow instruction. | Learn more at vonguul.com |
 | 7 | The name | From a negative place, that the people made great. | Learn more at vonguul.com |
 | 8 | Stay connected | Hear first when testing opens. | Subscribe at vonguul.com |
-| 9 | Join the conversation | Join the conversation on the Vonguul Discord. | discord.gg/QgKhgTJsZC |
+| 9 | Join the conversation | Join the conversation on the Vonguul Discord. | Threads: discord.gg/zh6F8ZJWEk; Story: discord.gg/uXhHBBfkYz |
 
 Theme 9 reuses the theme 8 art (`theme-8.png`, the constellation network); there is no `theme-9.png`.
 
@@ -89,7 +91,8 @@ so they don't need a separate approval:
 
 `--discord-channel 1580170224685027439 --discord-text "**<headline>** <one sentence from the theme's approved message> <https://vonguul.com>"`
 
-- For theme 9, end the text with `<https://discord.gg/QgKhgTJsZC>` instead.
+- For theme 9 (readers are already in the server), end the text with "Invite someone:
+  <https://discord.gg/gySXrzQF3M>" instead (the tracked members invite).
 - The script refuses any other channel, and it never mentions anyone.
 - It prints `posted to Discord #movement (message <id>)`. Log `yes` in the Discord column. If it fails, carry on
   with the other platforms and report the error.
