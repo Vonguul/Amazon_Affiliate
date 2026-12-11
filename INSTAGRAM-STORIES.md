@@ -1009,3 +1009,22 @@ instagram.com/stories/offbahr/ shows 9 progress segments afterwards (3 older one
 | freezer-organization-ideas.md | posted 2026-12-10 (repeat) | "Label before it freezes" | still (motion last frame) |
 
 **Never had a Story yet (0).** Next oldest: the 2026-11-22 round onward.
+
+## Daily round 2026-12-11 (repeats, oldest Story first: the 2026-11-22 round)
+
+5 Stories: 3 Picks + 2 Clarity (Clarity rows in `../vonguul-clarity/INSTAGRAM-STORIES.md`). Scheduled 1:00 PM run. Picks stills rendered
+`--bg none`. Share to set to `offbahr` only (offbar1 unchecked at (410,168) each time, checked on a zoom; combobox text read as `offbahr` before
+upload and before Share). Viewport 1568x779 all round, same coordinates as 12-10. `find` refs shift between loads (More stickers was ref_167 on
+most loads, ref_169 on one, which opened the Mention panel instead; nothing was added), so clicking More stickers at (393,347) and the Link
+sticker at (628,214) by coordinate was more reliable. On the first Story the outer preview did not draw the sticker; reopening Edit showed it
+was there, and it appeared after closing the editor. Link values confirmed by reading the inputs, sticker checked on the editor preview before
+Share. Each moved to the Planner. instagram.com/stories/offbahr/ shows 9 segments afterwards (4 older ones still inside 24 hours, then today's 5,
+each opened and checked).
+
+| Article | Posted | Link sticker text | Format |
+|---|---|---|---|
+| board-game-puzzle-storage-ideas.md | posted 2026-12-11 (repeat, oldest Story) | "Trays for the tokens" | still (motion last frame) |
+| recycling-trash-bin-organization-ideas.md | posted 2026-12-11 (repeat) | "Two bins, one cabinet" | still (motion last frame) |
+| water-bottle-tumbler-organization-ideas.md | posted 2026-12-11 (repeat) | "Dry them upside down" | still (motion last frame) |
+
+**Never had a Story yet (0).** Next oldest: the 2026-11-23 round (bookshelf, coat closet, baking) onward.

@@ -36,3 +36,4 @@ Format value: `info-ai`.
 | 2026-12-09 | C3 | clarity | "The Moon moves the oceans" (AI-generated content ON) | Clarity PIN-BATCH-132 (Moon Phases, Mark as AI-modified ON, pin page shows "AI modified") | info-ai | 338 (image 185 + voiceover 153); first image accepted (full moon rising over the sea at dusk, no text, people or brands; empty sky at the top), default title position. Source: NASA, "Tides" https://science.nasa.gov/moon/tides/ |
 
 **Queue empty after C3 (2026-12-09).** No verified topics remain for either site; the next Mon/Wed/Fri runs post a regular video instead until the owner adds rows.
+2026-12-11 (Fri): skipped, queue empty and ElevenLabs under the 20,000-credit floor (18,725 left); a regular video was posted instead.

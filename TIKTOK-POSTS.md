@@ -931,3 +931,20 @@ Next oldest Picks TikToks: craft room (2026-11-19), then the 2026-11-20 round on
 | Movement theme 2 (Mindset) | "We don't care about your religion, your politics or your affiliations. We care about your mindset." | posted 2026-12-10 | movement-ai (AI label on) |
 | laundry-room-organization-ideas.md | "A drying rack you only use some days shouldn't live on the floor." | posted 2026-12-10 | motion-plain |
 | under-sink-organization-ideas.md | "Under the sink, a small leak damages the cabinet floor first." | posted 2026-12-10 | motion-plain |
+
+## Daily round 2026-12-11 (Friday: repeats, oldest TikTok first: craft room, then the 2026-11-20 round; informational post skipped)
+
+Scheduled 1:00 PM run. 5 posts: 3 Picks + 2 Clarity (Clarity's 2 are in `../vonguul-clarity/TIKTOK-POSTS.md`).
+**No voiceovers and no informational post today:** ElevenLabs had 18,725 credits left this month, under the 20,000 floor, so every video
+carries the music bed only and the Friday info post (which needs an ElevenLabs image) was skipped; all 5 slots went to article videos.
+Thanksgiving (2026-11-18) still skipped as out of season. Picks videos rendered `--bg none` (motion-plain, AI switch seen off under "Show more"
+before every post). No TikTok sound added, Now / Everyone. No pop-ups after upload ("A video you were editing wasn't saved" banner left alone).
+Editor innerText read back before every post (all 5 hashtags kept). All 5 listed once in TikTok Studio's content list (Posts 523 -> 527,
+Drafts 0). Account confirmed as @offbahrvonguul (passport account-info username).
+Next oldest Picks TikToks: the 2026-11-21 round (stocking stuffers, linen closet, nursery) onward (Thanksgiving still skipped).
+
+| Article | Title (first line) | Status | Format |
+|---|---|---|---|
+| craft-room-organization-ideas.md | "Half-finished projects are what make a craft room look messy." | posted 2026-12-11 | motion-plain |
+| home-office-organization-ideas.md | "Most desk clutter you notice is the cable tangle under the desk." | posted 2026-12-11 | motion-plain |
+| small-bathroom-storage-ideas.md | "The wall above the toilet is free storage in a small bathroom." | posted 2026-12-11 | motion-plain |

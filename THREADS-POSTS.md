@@ -748,3 +748,17 @@ used the suggested "Board Game Threads" community, a closer fit than Organizatio
 | board-game-puzzle-storage-ideas.md | linked, fresh angle: an unfinished puzzle holds the table hostage; a roll-up mat rolls up intact and unrolls where you left off | Board Game Threads (community) | 2026-12-10 |
 
 **Still never on Threads (0).** Next oldest Picks threads: bookshelf (2026-11-10), then the 2026-11-11 round onward.
+
+## Daily round 2026-12-11 (fresh angles, oldest thread first)
+
+4 posts: 2 Picks + 2 Clarity. Scheduled 1:00 PM run (Friday, no Movement post). All linked (`?src=threads`), each under 400 characters.
+Verified once each on the @offbahr profile (text matched by JS; bookshelf and car trunk only showed after scrolling). (Clarity's 2 posts are
+in `../vonguul-clarity/THREADS-POSTS.md`.) Composer focus confirmed as "Empty text field" before each post; topics clicked by `find` ref and
+checked on a screenshot before Post. The bookshelf post used the suggested "Book Threads" community, a closer fit than Organization.
+
+| Article | Type | Topic | Posted |
+|---|---|---|---|
+| bookshelf-home-library-organization-ideas.md | linked, fresh angle: anchor a tall shelf to the wall before you load it; a tall narrow shelf is the right shape for a small room and the shape most likely to tip, especially with kids or pets; a metal anti-tip strap takes a few minutes | Book Threads (community) | 2026-12-11 |
+| car-trunk-organization-ideas.md | linked, fresh angle: a regular compartment just holds the grocery bag while frozen food thaws; an organizer with its own insulated, leakproof cooler section lives in the trunk for good | Organization | 2026-12-11 |
+
+**Still never on Threads (0).** Next oldest Picks threads: cleaning supplies (2026-11-11), then the 2026-11-12 round onward.
