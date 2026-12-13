@@ -762,3 +762,18 @@ checked on a screenshot before Post. The bookshelf post used the suggested "Book
 | car-trunk-organization-ideas.md | linked, fresh angle: a regular compartment just holds the grocery bag while frozen food thaws; an organizer with its own insulated, leakproof cooler section lives in the trunk for good | Organization | 2026-12-11 |
 
 **Still never on Threads (0).** Next oldest Picks threads: cleaning supplies (2026-11-11), then the 2026-11-12 round onward.
+
+## Daily round 2026-12-13 (fresh angles, oldest thread first)
+
+4 posts: 2 Picks + 2 Clarity. Scheduled 1:00 PM run (Sunday, no Movement post). No 2026-12-12 round exists: the @offbahr profile showed nothing
+from this routine between 12-11 19:05 UTC and today (the two 12-13 Alignment Zone posts at 15:19/15:40 UTC belong to the AZ Sunday rotation, not
+this routine). All linked (`?src=threads`), each under 400 characters. Verified once each on the @offbahr profile (text matched by JS; the cleaning
+post only showed after scrolling). (Clarity's 2 posts are in `../vonguul-clarity/THREADS-POSTS.md`.) Composer focus confirmed as "Empty text field"
+before each post; topics clicked by `find` ref and checked on a screenshot before Post (972,641 for 4-line posts, 972,633 for 3-line).
+
+| Article | Type | Topic | Posted |
+|---|---|---|---|
+| cleaning-supplies-closet-organization-ideas.md | linked, fresh angle: spray bottles on a shelf take more room than they need and tip over when bumped; mount them on the wall, the shelf goes back to the bulky stuff | Organization | 2026-12-13 |
+| craft-room-organization-ideas.md | linked, fresh angle: scissors and tape get used on nearly every project, so they shouldn't be buried in a drawer; a pegboard keeps the everyday tools in view and in reach | Organization | 2026-12-13 |
+
+**Still never on Threads (0).** Next oldest Picks threads: home espresso (2026-11-12), then the 2026-11-13 round (digital privacy, food storage) onward.

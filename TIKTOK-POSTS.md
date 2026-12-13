@@ -948,3 +948,19 @@ Next oldest Picks TikToks: the 2026-11-21 round (stocking stuffers, linen closet
 | craft-room-organization-ideas.md | "Half-finished projects are what make a craft room look messy." | posted 2026-12-11 | motion-plain |
 | home-office-organization-ideas.md | "Most desk clutter you notice is the cable tangle under the desk." | posted 2026-12-11 | motion-plain |
 | small-bathroom-storage-ideas.md | "The wall above the toilet is free storage in a small bathroom." | posted 2026-12-11 | motion-plain |
+
+## Daily round 2026-12-13 (Sunday: repeats, oldest TikTok first: the 2026-11-21 round)
+
+Scheduled 1:00 PM run (no 2026-12-12 round was run). 5 posts: 3 Picks + 2 Clarity (Clarity's 2 are in `../vonguul-clarity/TIKTOK-POSTS.md`).
+**No voiceovers today:** ElevenLabs had 18,725 credits left this month, under the 20,000 floor, so every video carries the music bed only.
+Picks videos rendered `--bg none` (motion-plain, AI switch seen off under "Show more" before every post). No TikTok sound added, Now / Everyone.
+No pop-ups after upload ("A video you were editing wasn't saved" banner left alone). Editor innerText read back before every post (all 5 hashtags
+kept). All 5 listed once in TikTok Studio's content list (Posts 529 -> 534, Drafts 0; 529 includes the 12-13 Alignment Zone post from the AZ
+rotation). Account confirmed as @offbahrvonguul (passport account-info username). Post button at (364,700) after scrolling.
+Next oldest Picks TikToks: the 2026-11-22 round onward (Thanksgiving still skipped).
+
+| Article | Title (first line) | Status | Format |
+|---|---|---|---|
+| stocking-stuffers-that-organize.md | "Necklaces tangled after every trip? Gift a travel case." | posted 2026-12-13 | motion-plain |
+| linen-closet-organization-ideas.md | "A dark top shelf is where linens get forgotten." | posted 2026-12-13 | motion-plain |
+| nursery-organization-ideas.md | "Stuffed animals can't be binned. Hang them in a corner." | posted 2026-12-13 | motion-plain |

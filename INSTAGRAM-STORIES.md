@@ -1028,3 +1028,21 @@ each opened and checked).
 | water-bottle-tumbler-organization-ideas.md | posted 2026-12-11 (repeat) | "Dry them upside down" | still (motion last frame) |
 
 **Never had a Story yet (0).** Next oldest: the 2026-11-23 round (bookshelf, coat closet, baking) onward.
+
+## Daily round 2026-12-13 (repeats, oldest Story first: the 2026-11-23 round)
+
+5 Stories: 3 Picks + 2 Clarity (Clarity rows in `../vonguul-clarity/INSTAGRAM-STORIES.md`). Scheduled 1:00 PM run (Sunday; no 2026-12-12 round
+was run). Picks stills rendered `--bg none`. Share to set to `offbahr` only (offbar1 unchecked at (410,168) each time, checked on a zoom; combobox
+text read as `offbahr` before upload and before Share). Viewport 1568x779 all round, same coordinates as 12-11 (Edit (715,214), More stickers
+(393,347), Link sticker (628,214), link field (627,359), sticker text (610,429), Apply (727,468), editor Apply (1198,606), Share (1243,530)).
+Link values confirmed by reading the inputs, sticker checked on the preview before Share. Each moved to the Planner.
+instagram.com/stories/offbahr/ shows 6 segments afterwards (1 older one still inside 24 hours, then today's 5; the bookshelf and meditation
+Stories were opened and checked).
+
+| Article | Posted | Link sticker text | Format |
+|---|---|---|---|
+| bookshelf-home-library-organization-ideas.md | posted 2026-12-13 (repeat, oldest Story) | "Face a favorite out" | still (motion last frame) |
+| coat-closet-organization-ideas.md | posted 2026-12-13 (repeat) | "Start with the hangers" | still (motion last frame) |
+| baking-supplies-bakeware-organization-ideas.md | posted 2026-12-13 (repeat) | "Divide the measuring cups" | still (motion last frame) |
+
+**Never had a Story yet (0).** Next oldest: the 2026-11-24 round onward.
