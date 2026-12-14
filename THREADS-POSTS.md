@@ -777,3 +777,17 @@ before each post; topics clicked by `find` ref and checked on a screenshot befor
 | craft-room-organization-ideas.md | linked, fresh angle: scissors and tape get used on nearly every project, so they shouldn't be buried in a drawer; a pegboard keeps the everyday tools in view and in reach | Organization | 2026-12-13 |
 
 **Still never on Threads (0).** Next oldest Picks threads: home espresso (2026-11-12), then the 2026-11-13 round (digital privacy, food storage) onward.
+
+## Daily round 2026-12-14 (fresh angles, oldest thread first)
+
+4 posts: 2 Picks + 2 Clarity. Scheduled 1:00 PM run (Monday, no Movement post). All linked (`?src=threads`), each under 400 characters
+(392 and 395). Composer focus confirmed as "Empty text field" before each post; topics picked by `find` ref and checked on a screenshot before Post.
+Verified once each on the @offbahr profile (text matched by JS; the espresso post only showed after scrolling). (Clarity's 2 posts are in
+`../vonguul-clarity/THREADS-POSTS.md`.)
+
+| Article | Type | Topic | Posted |
+|---|---|---|---|
+| home-espresso-machine-and-gear-guide.md | linked, fresh angle: the grinder decides as much as the machine; fine, repeatable adjustment is what lets you dial in a new bag of beans; tight counter, an all-in-one skips the second appliance | Espresso | 2026-12-14 |
+| digital-privacy-security-essentials.md | linked, fresh angle: public USB charging ports can carry data, not just power; a USB data blocker breaks the data pins so the port only charges; tradeoff is slower charging for some | Cybersecurity (community) | 2026-12-14 |
+
+**Still never on Threads (0).** Next oldest Picks threads: food storage (2026-11-13), then the 2026-11-14 round onward.

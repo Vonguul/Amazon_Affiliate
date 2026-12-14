@@ -964,3 +964,19 @@ Next oldest Picks TikToks: the 2026-11-22 round onward (Thanksgiving still skipp
 | stocking-stuffers-that-organize.md | "Necklaces tangled after every trip? Gift a travel case." | posted 2026-12-13 | motion-plain |
 | linen-closet-organization-ideas.md | "A dark top shelf is where linens get forgotten." | posted 2026-12-13 | motion-plain |
 | nursery-organization-ideas.md | "Stuffed animals can't be binned. Hang them in a corner." | posted 2026-12-13 | motion-plain |
+
+## Daily round 2026-12-14 (Monday: repeats, oldest TikTok first: the 2026-11-22 round)
+
+Scheduled 1:00 PM run. 5 posts: 3 Picks + 2 Clarity (Clarity's 2 are in `../vonguul-clarity/TIKTOK-POSTS.md`).
+**No info post today:** INFO-POSTS.md has no verified topics left (queue empty since C3, 12-09), so a regular video took its slot.
+**No voiceovers today:** ElevenLabs had 18,725 credits left this month (unchanged since 12-11), under the 20,000 floor, so every video carries the
+music bed only. Picks videos rendered `--bg none` (motion-plain, AI switch read as off before every post). No TikTok sound added, Now / Everyone.
+No pop-ups after upload. Editor innerText read back before every post (all 5 hashtags kept). All 5 listed once in TikTok Studio's content list
+(Posts 534 -> 539, Drafts 0). Account confirmed as @offbahrvonguul (passport account-info username). Post button at (364,701) after scrolling.
+Next oldest Picks TikToks: the 2026-11-23 round (food storage, cleaning supplies, under-bed) onward (Thanksgiving still skipped).
+
+| Article | Title (first line) | Status | Format |
+|---|---|---|---|
+| dorm-room-organization-ideas.md | "Dorm closet is one rod? Hang six shelves from it." | posted 2026-12-14 | motion-plain |
+| home-gym-organization-ideas.md | "Weight plates on the floor? Hang them on the wall." | posted 2026-12-14 | motion-plain |
+| jewelry-organization-ideas.md | "No dividers? Your jewelry drawer is one big tangle." | posted 2026-12-14 | motion-plain |
