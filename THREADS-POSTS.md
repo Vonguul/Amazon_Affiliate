@@ -791,3 +791,18 @@ Verified once each on the @offbahr profile (text matched by JS; the espresso pos
 | digital-privacy-security-essentials.md | linked, fresh angle: public USB charging ports can carry data, not just power; a USB data blocker breaks the data pins so the port only charges; tradeoff is slower charging for some | Cybersecurity (community) | 2026-12-14 |
 
 **Still never on Threads (0).** Next oldest Picks threads: food storage (2026-11-13), then the 2026-11-14 round onward.
+
+## Daily round 2026-12-15 (fresh angles, oldest thread first; Tuesday Movement post)
+
+4 posts: 2 Picks + 2 Clarity, plus the Movement post (theme 3, logged in `MOVEMENT-POSTS.md`). Scheduled 1:00 PM run. All linked (`?src=threads`),
+each under 400 characters. Threads loaded at a 2048x1018 viewport, so the composer, topic field, options and Post button were all clicked by `find`
+ref (no coordinates). Composer focus confirmed as "Empty text field" before each post; text and topic checked on a zoom before Post. Verified once
+each on the @offbahr profile (text matched by JS; food storage and home gym only showed after scrolling). (Clarity's 2 posts are in
+`../vonguul-clarity/THREADS-POSTS.md`.)
+
+| Article | Type | Topic | Posted |
+|---|---|---|---|
+| food-storage-container-organization-ideas.md | linked, fresh angle: the mess isn't a space problem, it's a dozen sets that don't stack or share lids; one set built to stack fixes the cause, a bin corrals the odd pieces | Organization | 2026-12-15 |
+| home-gym-organization-ideas.md | linked, fresh angle: the hardest clutter is the growing pile of fixed weights; one dial-adjustable kettlebell (8 to 40 lb), nothing to rack; bigger upfront cost, makes sense if you'd buy the set | Organization | 2026-12-15 |
+
+**Still never on Threads (0).** Next oldest Picks threads: jewelry (2026-11-14), then the 2026-11-15 round (linen closet, makeup vanity) onward.

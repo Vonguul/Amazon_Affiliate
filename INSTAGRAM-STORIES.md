@@ -1063,3 +1063,21 @@ then today's 5; the car trunk Story was opened and checked mid-row, the feng shu
 | cleaning-supplies-closet-organization-ideas.md | posted 2026-12-14 (repeat) | "Bin the small stuff" | still (motion last frame) |
 
 **Never had a Story yet (0).** Next oldest: the 2026-11-25 round (cord/cable, dorm, holiday decor) onward.
+
+## Daily round 2026-12-15 (repeats, oldest Story first: the 2026-11-25 round; Tuesday Movement Story)
+
+5 Stories: 3 Picks + 2 Clarity (Clarity rows in `../vonguul-clarity/INSTAGRAM-STORIES.md`), plus the Movement Story (theme 3, logged in
+`MOVEMENT-POSTS.md`, link sticker `https://vonguul.com` "Visit vonguul.com"). Scheduled 1:00 PM run. Picks stills rendered `--bg none`. Share to set to
+`offbahr` only (offbar1 unchecked at (410,168) each time, checked on a zoom; combobox text read as `offbahr` before upload and before Share). The
+composer first loaded under a faint overlay; one click on Share to cleared it. Same coordinates as 12-14 (More stickers (393,347), Link sticker
+(628,214), link field (627,359), sticker text (610,429), Apply (727,468), editor Apply (1198,606), Share (1243,545)); Edit clicked by `find` ref.
+Link values confirmed by reading the inputs, sticker checked on the preview before Share. Each moved to the Planner. instagram.com/stories/offbahr/
+shows 6 segments, all today's (Movement first, oracle cards last; both opened and checked).
+
+| Article | Posted | Link sticker text | Format |
+|---|---|---|---|
+| cord-cable-management-ideas.md | posted 2026-12-15 (repeat, oldest Story) | "Box the power strip" | still (motion last frame) |
+| dorm-room-organization-ideas.md | posted 2026-12-15 (repeat) | "Storage under the bed" | still (motion last frame) |
+| holiday-seasonal-decor-storage-ideas.md | posted 2026-12-15 (repeat) | "One wrapping station" | still (motion last frame) |
+
+**Never had a Story yet (0).** Next oldest: the 2026-11-26 round onward.

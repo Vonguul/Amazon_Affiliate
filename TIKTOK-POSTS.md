@@ -980,3 +980,20 @@ Next oldest Picks TikToks: the 2026-11-23 round (food storage, cleaning supplies
 | dorm-room-organization-ideas.md | "Dorm closet is one rod? Hang six shelves from it." | posted 2026-12-14 | motion-plain |
 | home-gym-organization-ideas.md | "Weight plates on the floor? Hang them on the wall." | posted 2026-12-14 | motion-plain |
 | jewelry-organization-ideas.md | "No dividers? Your jewelry drawer is one big tangle." | posted 2026-12-14 | motion-plain |
+
+## Daily round 2026-12-15 (Tuesday: Movement video + repeats, oldest TikTok first: the 2026-11-23 round)
+
+Scheduled 1:00 PM run. 5 posts: the Movement video (theme 3, logged in `MOVEMENT-POSTS.md`, AI-generated content ON, seen on before posting) + 2 Picks
++ 2 Clarity (Clarity's 2 are in `../vonguul-clarity/TIKTOK-POSTS.md`). The Movement video took the third Picks slot, so under-bed waits for the next run.
+**No voiceovers today:** ElevenLabs had 18,725 credits left this month (unchanged), under the 20,000 floor, so every video carries the music bed only.
+Picks videos rendered `--bg none` (motion-plain, AI switch seen off before posting). No TikTok sound added, Now / Everyone. No pop-ups after upload
+(the upload page showed an old "A video you were editing wasn't saved" banner; left alone). Editor innerText read back before every post (all 5
+hashtags kept). All 5 listed once in TikTok Studio's content list (Posts 541 -> 546, Drafts 0). Account confirmed as @offbahrvonguul (passport
+account-info username). Post button at (364,700) after scrolling to it.
+Next oldest Picks TikToks: under-bed (2026-11-23), then the 2026-11-24 round onward (Thanksgiving still skipped).
+
+| Article | Title (first line) | Status | Format |
+|---|---|---|---|
+| food-storage-container-organization-ideas.md | "Mismatched containers are the real reason the cabinet is a mess." | posted 2026-12-15 | motion-plain |
+| cleaning-supplies-closet-organization-ideas.md | "The back of the closet door is the space nobody uses." | posted 2026-12-15 | motion-plain |
+| Vonguul Movement theme 3 (not an article) | "Administration. Technology. Education. Private Security. Medicine." | posted 2026-12-15 | movement-ai (AI label on) |
