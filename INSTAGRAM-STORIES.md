@@ -1081,3 +1081,20 @@ shows 6 segments, all today's (Movement first, oracle cards last; both opened an
 | holiday-seasonal-decor-storage-ideas.md | posted 2026-12-15 (repeat) | "One wrapping station" | still (motion last frame) |
 
 **Never had a Story yet (0).** Next oldest: the 2026-11-26 round onward.
+
+## Daily round 2026-12-16 (repeats, oldest Story first: the 2026-11-26 round)
+
+5 Stories: 3 Picks + 2 Clarity (Clarity rows in `../vonguul-clarity/INSTAGRAM-STORIES.md`). Scheduled 1:00 PM run (Wednesday). Picks stills rendered
+`--bg none`. Share to set to `offbahr` only (offbar1 unchecked at (410,168) each time, checked on a zoom; combobox text read as `offbahr` before
+upload and before Share). Same coordinates as 12-15 (More stickers (393,347), Link sticker (628,214), link field (627,358), sticker text (610,429),
+Apply (727,468), editor Apply (1198,606), Share (1243,545)); Edit clicked by `find` ref. Link values confirmed by reading the inputs, sticker checked
+on the preview before Share. Each moved to the Planner ("being published"). instagram.com/stories/offbahr/ shows 5 segments, all today's (indoor
+growing first, runes last; both opened and checked, organizing gifts checked mid-row).
+
+| Article | Posted | Link sticker text | Format |
+|---|---|---|---|
+| indoor-growing-systems-guide.md | posted 2026-12-16 (repeat, oldest Story) | "Check the refill pods" | still (motion last frame) |
+| iphone-15-pro-max-cases.md | posted 2026-12-16 (repeat) | "Pick a coated clear case" | still (motion last frame) |
+| gift-ideas-for-people-who-love-organizing.md | posted 2026-12-16 (repeat) | "For the one who labels" | still (motion last frame) |
+
+**Never had a Story yet (0).** Next oldest: the 2026-11-27 round (winter gear, junk drawer, laundry room) onward.

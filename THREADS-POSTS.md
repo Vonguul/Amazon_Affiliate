@@ -806,3 +806,18 @@ each on the @offbahr profile (text matched by JS; food storage and home gym only
 | home-gym-organization-ideas.md | linked, fresh angle: the hardest clutter is the growing pile of fixed weights; one dial-adjustable kettlebell (8 to 40 lb), nothing to rack; bigger upfront cost, makes sense if you'd buy the set | Organization | 2026-12-15 |
 
 **Still never on Threads (0).** Next oldest Picks threads: jewelry (2026-11-14), then the 2026-11-15 round (linen closet, makeup vanity) onward.
+
+## Daily round 2026-12-16 (fresh angles, oldest thread first)
+
+4 posts: 2 Picks + 2 Clarity. Scheduled 1:00 PM run (Wednesday, no Movement post). All linked (`?src=threads`), each under 400 characters.
+Composer focus confirmed as "Empty text field" before each post; composer, topic field and Post clicked by `find` ref, options by coordinate after a
+screenshot (a JS click on the option did not take); text and topic checked on a zoom before Post. Verified once each on the @offbahr profile (text
+matched by JS; jewelry only showed after scrolling). (Clarity's 2 posts are in `../vonguul-clarity/THREADS-POSTS.md`.) Threads suggested a "Jewelry
+Threads" community for the jewelry post; Organization was used per the routine.
+
+| Article | Type | Topic | Posted |
+|---|---|---|---|
+| jewelry-organization-ideas.md | linked, fresh angle: necklaces knot because they're piled; a tree with one hook per chain keeps each hanging free, and turning it shows the whole collection, the fastest way to notice what you never wear | Organization | 2026-12-16 |
+| linen-closet-organization-ideas.md | linked, fresh angle: stacks are fine until one leans and drags its neighbors down; clear acrylic dividers give each stack its own section, so pulling one towel doesn't collapse the shelf | Organization | 2026-12-16 |
+
+**Still never on Threads (0).** Next oldest Picks threads: makeup vanity (2026-11-15), then the 2026-11-16 round onward.

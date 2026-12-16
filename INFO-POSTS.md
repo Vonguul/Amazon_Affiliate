@@ -38,3 +38,4 @@ Format value: `info-ai`.
 **Queue empty after C3 (2026-12-09).** No verified topics remain for either site; the next Mon/Wed/Fri runs post a regular video instead until the owner adds rows.
 2026-12-11 (Fri): skipped, queue empty and ElevenLabs under the 20,000-credit floor (18,725 left); a regular video was posted instead.
 2026-12-14 (Mon): skipped, queue still empty and ElevenLabs still under the floor (18,725 left, resets about 2026-12-26); a regular video and a regular pin took the slots.
+2026-12-16 (Wed): skipped, queue still empty and ElevenLabs still under the floor (18,725 left); a regular video took the slot (Pinterest was skipped today, wrong account).

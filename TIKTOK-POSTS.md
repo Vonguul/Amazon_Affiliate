@@ -997,3 +997,20 @@ Next oldest Picks TikToks: under-bed (2026-11-23), then the 2026-11-24 round onw
 | food-storage-container-organization-ideas.md | "Mismatched containers are the real reason the cabinet is a mess." | posted 2026-12-15 | motion-plain |
 | cleaning-supplies-closet-organization-ideas.md | "The back of the closet door is the space nobody uses." | posted 2026-12-15 | motion-plain |
 | Vonguul Movement theme 3 (not an article) | "Administration. Technology. Education. Private Security. Medicine." | posted 2026-12-15 | movement-ai (AI label on) |
+
+## Daily round 2026-12-16 (Wednesday: repeats, oldest TikTok first: under-bed, then the 2026-11-24 round)
+
+Scheduled 1:00 PM run. 5 posts: 3 Picks + 2 Clarity (Clarity's 2 are in `../vonguul-clarity/TIKTOK-POSTS.md`).
+**No info post today:** INFO-POSTS.md still has no verified topics, so a regular video took its slot.
+**No voiceovers today:** ElevenLabs had 18,725 credits left this month (unchanged), under the 20,000 floor, so every video carries the music bed only.
+Picks videos rendered `--bg none` (motion-plain, AI switch read as off before every post). No TikTok sound added, Now / Everyone. No pop-ups after
+upload (the old "A video you were editing wasn't saved" banner was still there; left alone). Editor innerText read back before every post (all 5
+hashtags kept). All 5 listed once in TikTok Studio's content list (Posts 548 -> 553, Drafts 0). Account confirmed as @offbahrvonguul (passport
+account-info username). Post button at (364,700) after scrolling to it.
+Next oldest Picks TikToks: junk drawer (2026-11-24), then the 2026-11-25 round onward (Thanksgiving still skipped).
+
+| Article | Title (first line) | Status | Format |
+|---|---|---|---|
+| under-bed-storage-organization-ideas.md | "Under the bed is where dust collects. Latch what you keep there." | posted 2026-12-16 | motion-plain |
+| sock-drawer-organization-ideas.md | "Drawer organizers creep every time it opens. Line it first." | posted 2026-12-16 | motion-plain |
+| cord-cable-management-ideas.md | "Get cords off the floor before you bundle them." | posted 2026-12-16 | motion-plain |
