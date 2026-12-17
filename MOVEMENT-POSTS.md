@@ -121,3 +121,4 @@ Post it with the TikTok procedure in DAILY-ROUTINE.md (@offbahrvonguul):
 | 2026-12-09 | 1 (first #movement post, by hand) | - | - | - | - | yes |
 | 2026-12-10 | 2 (Mindset) | "We do not discriminate against anyone for anything other than your mindset..." | Community | yes | yes | yes (message 1580662943014584424) |
 | 2026-12-15 | 3 (Five pillars) | "Five pillars: Administration, Technology, Education, Private Security and Medicine. A structured approach to all five..." | Community | yes | yes | yes (message 1582474635155611648) |
+| 2026-12-17 | 4 (Everyone is tested) | "You can't join Vonguul just by saying you want to be part of it. Everyone is tested, even the founders..." | Community | yes | yes | yes (message 1583199050583511050) |

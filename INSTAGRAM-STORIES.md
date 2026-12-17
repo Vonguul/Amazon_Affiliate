@@ -1098,3 +1098,21 @@ growing first, runes last; both opened and checked, organizing gifts checked mid
 | gift-ideas-for-people-who-love-organizing.md | posted 2026-12-16 (repeat) | "For the one who labels" | still (motion last frame) |
 
 **Never had a Story yet (0).** Next oldest: the 2026-11-27 round (winter gear, junk drawer, laundry room) onward.
+
+## Daily round 2026-12-17 (repeats, oldest Story first: the 2026-11-27 round; Thursday Movement Story)
+
+5 Stories: 3 Picks + 2 Clarity (Clarity rows in `../vonguul-clarity/INSTAGRAM-STORIES.md`), plus the Movement Story (theme 4, logged in
+`MOVEMENT-POSTS.md`, link sticker `https://vonguul.com` "Visit vonguul.com"). Scheduled 1:00 PM run. Picks stills rendered `--bg none`. Share to set to
+`offbahr` only (offbar1 unchecked at (410,168) each time, checked on a zoom; combobox text read as `offbahr` before upload and before Share). A "Content
+creation tools" tip popup showed once and was closed. Same coordinates as 12-16 (More stickers (393,347), Link sticker (628,214), link field (627,358),
+sticker text (610,429), Apply (727,468), editor Apply (1198,606), Share (1243,545)); Add photo/video, file input and Edit by `find` ref. Link values
+confirmed by reading the inputs, sticker checked on the preview before Share. Each moved to the Planner. instagram.com/stories/offbahr/ shows 6 segments,
+all today's (Movement first, aura last; Movement, junk drawer and aura opened and checked).
+
+| Article | Posted | Link sticker text | Format |
+|---|---|---|---|
+| winter-gear-storage-ideas.md | posted 2026-12-17 (repeat, oldest Story) | "Dry boots from inside" | still (motion last frame) |
+| junk-drawer-organization-ideas.md | posted 2026-12-17 (repeat) | "Slots for long items" | still (motion last frame) |
+| laundry-room-organization-ideas.md | posted 2026-12-17 (repeat) | "Sort as you go" | still (motion last frame) |
+
+**Never had a Story yet (0).** Next oldest: the 2026-11-28 round onward.

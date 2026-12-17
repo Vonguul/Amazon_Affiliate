@@ -821,3 +821,18 @@ Threads" community for the jewelry post; Organization was used per the routine.
 | linen-closet-organization-ideas.md | linked, fresh angle: stacks are fine until one leans and drags its neighbors down; clear acrylic dividers give each stack its own section, so pulling one towel doesn't collapse the shelf | Organization | 2026-12-16 |
 
 **Still never on Threads (0).** Next oldest Picks threads: makeup vanity (2026-11-15), then the 2026-11-16 round onward.
+
+## Daily round 2026-12-17 (fresh angles, oldest thread first; Thursday Movement post)
+
+4 posts: 2 Picks + 2 Clarity, plus the Movement post (theme 4, logged in `MOVEMENT-POSTS.md`). Scheduled 1:00 PM run. All linked (`?src=threads`),
+each under 400 characters (375 and about 350). Composer focus confirmed as "Empty text field" before each post; topic field by `find` ref, options by
+coordinate after a screenshot; text and topic checked on a zoom/screenshot before Post. Verified once each on the @offbahr profile (text matched by JS;
+makeup vanity and nursery only showed after scrolling). (Clarity's 2 posts are in `../vonguul-clarity/THREADS-POSTS.md`.) Threads suggested "Makeup
+Threads" and "Parenting Threads"; Organization was used per the routine.
+
+| Article | Type | Topic | Posted |
+|---|---|---|---|
+| makeup-vanity-organization-ideas.md | linked, fresh angle: the back of a flat tray is where products get forgotten; reaching past the front row is just enough effort that you stop; a rotating tray with a brush holder brings the whole layout to the front in one spin | Organization | 2026-12-17 |
+| nursery-organization-ideas.md | linked, fresh angle: baby clothes move through sizes every couple of months; one crowded rod makes it easy to keep reaching for things that stopped fitting; closet dividers labeled by age | Organization | 2026-12-17 |
+
+**Still never on Threads (0).** Next oldest Picks threads: recycling/trash bins (2026-11-16), then the 2026-11-17 round onward.

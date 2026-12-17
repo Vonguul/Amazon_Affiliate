@@ -1014,3 +1014,20 @@ Next oldest Picks TikToks: junk drawer (2026-11-24), then the 2026-11-25 round o
 | under-bed-storage-organization-ideas.md | "Under the bed is where dust collects. Latch what you keep there." | posted 2026-12-16 | motion-plain |
 | sock-drawer-organization-ideas.md | "Drawer organizers creep every time it opens. Line it first." | posted 2026-12-16 | motion-plain |
 | cord-cable-management-ideas.md | "Get cords off the floor before you bundle them." | posted 2026-12-16 | motion-plain |
+
+## Daily round 2026-12-17 (Thursday: Movement video + repeats, oldest TikTok first: junk drawer, then the 2026-11-25 round)
+
+Scheduled 1:00 PM run. 5 posts: the Movement video (theme 4, logged in `MOVEMENT-POSTS.md`, AI-generated content ON, zoomed on before posting) + 2 Picks
++ 2 Clarity (Clarity's 2 are in `../vonguul-clarity/TIKTOK-POSTS.md`). The Movement video took the third Picks slot.
+**No voiceovers today:** ElevenLabs had 18,725 credits left this month (unchanged), under the 20,000 floor, so every video carries the music bed only.
+Picks videos rendered `--bg none` (motion-plain, AI switch seen off before posting). No TikTok sound added, Now / Everyone. No pop-ups after upload (the
+old "A video you were editing wasn't saved" banner was still there; left alone). Editor innerText read back before every post (all 5 hashtags kept). All
+5 listed once in TikTok Studio's content list (Posts 559 afterwards, Drafts 0). Account confirmed as @offbahrvonguul (passport account-info username).
+Post button at (364,700) after scrolling to it.
+Next oldest Picks TikToks: wine/bar cart and shoe storage (2026-11-25), then the 2026-11-26 round onward (Thanksgiving still skipped).
+
+| Article | Title (first line) | Status | Format |
+|---|---|---|---|
+| junk-drawer-organization-ideas.md | "Long items get lost in square bins. Give them slots." | posted 2026-12-17 | motion-plain |
+| coat-closet-organization-ideas.md | "Thin hangers drop winter coats on the floor. Swap them all." | posted 2026-12-17 | motion-plain |
+| Vonguul Movement theme 4 (not an article) | "Everyone is tested. Even the founders." | posted 2026-12-17 | movement-ai (AI label on) |

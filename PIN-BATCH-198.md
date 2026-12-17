@@ -21,4 +21,4 @@ Fresh pin for an article last pinned in batch 135 (November 22). New angle: clos
 
 ## Status
 - [x] Pin video rendered — render_motion.py, real product photos, plain background, music bed
-- [ ] Pins posted — NOT posted 2026-12-15: the Pinterest pin builder was signed in as "Mind Your Brandness", not @lakeramw (wrong-account stop condition; the account was not switched). Draft ready: post it on the next run. NOT posted 2026-12-16 either: the pin builder was still signed in as "Mind Your Brandness" (not switched).
+- [ ] Pins posted — NOT posted 2026-12-15: the Pinterest pin builder was signed in as "Mind Your Brandness", not @lakeramw (wrong-account stop condition; the account was not switched). Draft ready: post it on the next run. NOT posted 2026-12-16 either: the pin builder was still signed in as "Mind Your Brandness" (not switched). NOT posted 2026-12-17 either: still "Mind Your Brandness" (third day; not switched).
