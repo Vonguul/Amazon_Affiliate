@@ -836,3 +836,17 @@ Threads" and "Parenting Threads"; Organization was used per the routine.
 | nursery-organization-ideas.md | linked, fresh angle: baby clothes move through sizes every couple of months; one crowded rod makes it easy to keep reaching for things that stopped fitting; closet dividers labeled by age | Organization | 2026-12-17 |
 
 **Still never on Threads (0).** Next oldest Picks threads: recycling/trash bins (2026-11-16), then the 2026-11-17 round onward.
+
+## Daily round 2026-12-18 (fresh angles, oldest thread first)
+
+4 posts: 2 Picks + 2 Clarity. Scheduled 1:00 PM run (Friday, no Movement post). All linked (`?src=threads`), each under 400 characters (368 and
+364). Composer focus confirmed as "Empty text field" before each post; composer and topic field by `find` ref, options by coordinate after a screenshot;
+text and topic checked on a zoom/screenshot before Post. Verified once each on the @offbahr profile (text matched by JS; recycling only showed after
+scrolling). (Clarity's 2 posts are in `../vonguul-clarity/THREADS-POSTS.md`.)
+
+| Article | Type | Topic | Posted |
+|---|---|---|---|
+| recycling-trash-bin-organization-ideas.md | linked, fresh angle: most cabinets are built around one trash can, so recycling becomes a pile sorted "later"; a double pull-out slider puts two bins side by side in the same cabinet, no new footprint | Organization | 2026-12-18 |
+| sock-drawer-organization-ideas.md | linked, fresh angle: socks and underwear are too small and too many to stay separated; individual fabric boxes keep pairs matched and stop things migrating into the wrong pile | Organization | 2026-12-18 |
+
+**Still never on Threads (0).** Next oldest Picks threads: under-bed (2026-11-17), then the 2026-11-18 round onward.

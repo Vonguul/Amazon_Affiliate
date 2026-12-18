@@ -1116,3 +1116,20 @@ all today's (Movement first, aura last; Movement, junk drawer and aura opened an
 | laundry-room-organization-ideas.md | posted 2026-12-17 (repeat) | "Sort as you go" | still (motion last frame) |
 
 **Never had a Story yet (0).** Next oldest: the 2026-11-28 round onward.
+
+## Daily round 2026-12-18 (repeats, oldest Story first: the 2026-11-28 round)
+
+5 Stories: 3 Picks + 2 Clarity (Clarity rows in `../vonguul-clarity/INSTAGRAM-STORIES.md`). Scheduled 1:00 PM run (Friday). Picks stills rendered
+`--bg none`. Share to set to `offbahr` only (offbar1 unchecked at (410,168) each time, checked on a zoom; combobox text read as `offbahr` before
+upload and before Share). Same coordinates as 12-17 (More stickers (393,347), Link sticker (628,214), link field (627,358), sticker text (610,429),
+Apply (727,468), editor Apply (1198,606), Share (1243,545)); Add photo/video, file input and Edit by `find` ref. Link values confirmed by reading the
+inputs, sticker checked on the preview before Share. Each moved to the Planner ("being published"). instagram.com/stories/offbahr/ shows 5 segments,
+all today's (pet supplies first, I Ching last; pet supplies, candle magic and I Ching opened and checked).
+
+| Article | Posted | Link sticker text | Format |
+|---|---|---|---|
+| pet-supplies-organization-ideas.md | posted 2026-12-18 (repeat, oldest Story) | "Carry one walk kit" | still (motion last frame) |
+| digital-privacy-security-essentials.md | posted 2026-12-18 (repeat) | "Stop phishing at the key" | still (motion last frame) |
+| food-storage-container-organization-ideas.md | posted 2026-12-18 (repeat) | "Use the air above stacks" | still (motion last frame) |
+
+**Never had a Story yet (0).** Next oldest: the 2026-11-29 round (garage, home gym, home office) onward.

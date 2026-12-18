@@ -1031,3 +1031,21 @@ Next oldest Picks TikToks: wine/bar cart and shoe storage (2026-11-25), then the
 | junk-drawer-organization-ideas.md | "Long items get lost in square bins. Give them slots." | posted 2026-12-17 | motion-plain |
 | coat-closet-organization-ideas.md | "Thin hangers drop winter coats on the floor. Swap them all." | posted 2026-12-17 | motion-plain |
 | Vonguul Movement theme 4 (not an article) | "Everyone is tested. Even the founders." | posted 2026-12-17 | movement-ai (AI label on) |
+
+## Daily round 2026-12-18 (Friday: repeats, oldest TikTok first: wine/bar cart and shoe storage, then the 2026-11-26 round)
+
+Scheduled 1:00 PM run. 5 posts: 3 Picks + 2 Clarity (Clarity's 2 are in `../vonguul-clarity/TIKTOK-POSTS.md`).
+**No info post today:** INFO-POSTS.md still has no verified topics, so a regular video took its slot.
+**No voiceovers today:** ElevenLabs had only 1,186 credits left this month (down from 18,725; used elsewhere), under the 20,000 floor, so every video
+carries the music bed only. Picks videos rendered `--bg none` (motion-plain, AI switch seen off before every post). No TikTok sound added, Now / Everyone.
+No pop-ups after upload (the old "A video you were editing wasn't saved" banner was still there; left alone). The shoe storage `file_upload` lost its
+connection once; a screenshot showed it had not landed, so it was uploaded again (one post). Editor innerText read back before every post (all 5
+hashtags kept). All 5 listed once in TikTok Studio's content list (Posts 559 -> 564, Drafts 0). Account confirmed as @offbahrvonguul (passport
+account-info username). Post button at (364,701) after scrolling to it.
+Next oldest Picks TikToks: freezer and coffee bar (2026-11-26), then the 2026-11-27 round onward (Thanksgiving still skipped).
+
+| Article | Title (first line) | Status | Format |
+|---|---|---|---|
+| wine-bar-cart-organization-ideas.md | "Stemmed glasses standing up? Hang them stem-down." | posted 2026-12-18 | motion-plain |
+| shoe-storage-organization-ideas.md | "Empty air above your shoes? Stack a second pair." | posted 2026-12-18 | motion-plain |
+| refrigerator-organization-ideas.md | "Cans are the one thing in a fridge that rolls." | posted 2026-12-18 | motion-plain |

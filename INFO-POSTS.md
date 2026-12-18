@@ -39,3 +39,4 @@ Format value: `info-ai`.
 2026-12-11 (Fri): skipped, queue empty and ElevenLabs under the 20,000-credit floor (18,725 left); a regular video was posted instead.
 2026-12-14 (Mon): skipped, queue still empty and ElevenLabs still under the floor (18,725 left, resets about 2026-12-26); a regular video and a regular pin took the slots.
 2026-12-16 (Wed): skipped, queue still empty and ElevenLabs still under the floor (18,725 left); a regular video took the slot (Pinterest was skipped today, wrong account).
+2026-12-18 (Fri): skipped, queue still empty and ElevenLabs further under the floor (1,186 left); a regular video took the slot (Pinterest skipped, still the wrong account).
