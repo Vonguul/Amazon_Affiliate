@@ -850,3 +850,17 @@ scrolling). (Clarity's 2 posts are in `../vonguul-clarity/THREADS-POSTS.md`.)
 | sock-drawer-organization-ideas.md | linked, fresh angle: socks and underwear are too small and too many to stay separated; individual fabric boxes keep pairs matched and stop things migrating into the wrong pile | Organization | 2026-12-18 |
 
 **Still never on Threads (0).** Next oldest Picks threads: under-bed (2026-11-17), then the 2026-11-18 round onward.
+
+## Daily round 2026-12-19 (fresh angles, oldest thread first; Saturday Movement post)
+
+4 posts: 2 Picks + 2 Clarity, plus the Movement post (theme 5, logged in `MOVEMENT-POSTS.md`). Scheduled 1:00 PM run. All linked (`?src=threads`),
+each under 400 characters. Composer focus confirmed as "Empty text field" before each post; topic options by coordinate after a screenshot, Post by
+`find` ref; text and topic checked on a zoom before Post. Verified once each on the @offbahr profile (text matched by JS). (Clarity's 2 posts are in
+`../vonguul-clarity/THREADS-POSTS.md`.)
+
+| Article | Type | Topic | Posted |
+|---|---|---|---|
+| under-bed-storage-organization-ideas.md | linked, fresh angle: shoes tossed into a general under-bed bin lose their pairs and get crushed; an organizer with separate compartments and a clear cover keeps each pair apart and visible | Organization | 2026-12-19 |
+| water-bottle-tumbler-organization-ideas.md | linked, fresh angle: the cabinet is short on structure, not space; lids and straws come off for washing and end up in another drawer; an organizer with its own accessory compartment keeps each bottle's parts together | Organization | 2026-12-19 |
+
+**Still never on Threads (0).** Next oldest Picks threads: the 2026-11-19 round onward.

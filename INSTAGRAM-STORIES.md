@@ -1133,3 +1133,20 @@ all today's (pet supplies first, I Ching last; pet supplies, candle magic and I 
 | food-storage-container-organization-ideas.md | posted 2026-12-18 (repeat) | "Use the air above stacks" | still (motion last frame) |
 
 **Never had a Story yet (0).** Next oldest: the 2026-11-29 round (garage, home gym, home office) onward.
+
+## Daily round 2026-12-19 (Saturday: Movement Story + repeats, oldest Story first: the 2026-11-29 round)
+
+6 Stories: the Movement Story (theme 5, logged in `MOVEMENT-POSTS.md`) + 3 Picks + 2 Clarity (Clarity rows in
+`../vonguul-clarity/INSTAGRAM-STORIES.md`). Scheduled 1:00 PM run. Picks stills rendered `--bg none`. Share to set to `offbahr` only (offbar1
+unchecked at (410,168) each time, checked on a zoom; combobox text read as `offbahr` before upload and before Share). Same coordinates as 12-18;
+after choosing the Link sticker, the "Add link sticker" form only opened after clicking the sticker on the preview (1048,402). Link values confirmed
+by reading the inputs, sticker checked on the preview before Share. Each moved to the Planner ("being published"). instagram.com/stories/offbahr/
+shows 6 segments, all today's (Movement first, home office last; Movement, sacred geometry, astrology and home office opened and checked).
+
+| Article | Posted | Link sticker text | Format |
+|---|---|---|---|
+| garage-organization-ideas.md | posted 2026-12-19 (repeat, oldest Story) | "Store it overhead" | still (motion last frame) |
+| home-gym-organization-ideas.md | posted 2026-12-19 (repeat) | "Tiles that stack away" | still (motion last frame) |
+| home-office-organization-ideas.md | posted 2026-12-19 (repeat) | "Label it so it lasts" | still (motion last frame) |
+
+**Never had a Story yet (0).** Next oldest: the 2026-11-30 round onward.

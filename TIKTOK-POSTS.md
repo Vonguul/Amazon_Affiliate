@@ -1049,3 +1049,20 @@ Next oldest Picks TikToks: freezer and coffee bar (2026-11-26), then the 2026-11
 | wine-bar-cart-organization-ideas.md | "Stemmed glasses standing up? Hang them stem-down." | posted 2026-12-18 | motion-plain |
 | shoe-storage-organization-ideas.md | "Empty air above your shoes? Stack a second pair." | posted 2026-12-18 | motion-plain |
 | refrigerator-organization-ideas.md | "Cans are the one thing in a fridge that rolls." | posted 2026-12-18 | motion-plain |
+
+## Daily round 2026-12-19 (Saturday: Movement video + repeats, oldest TikTok first: freezer and coffee bar)
+
+Scheduled 1:00 PM run. 5 posts: 2 Picks + the Movement video (theme 5) + 2 Clarity (Clarity's 2 are in `../vonguul-clarity/TIKTOK-POSTS.md`).
+**No voiceovers today:** ElevenLabs had only 1,186 credits left this month (unchanged), under the 20,000 floor, so every video carries the music bed
+only. Picks videos rendered `--bg none` (motion-plain, AI switch read as off before posting). Movement video: AI-generated content switched ON and read
+back as on. No TikTok sound added, Now / Everyone. No pop-ups after upload (the old "A video you were editing wasn't saved" banner was still there; left
+alone). Two `file_upload` calls (coffee bar, Akashic) lost their connection; screenshots showed they had not landed, so each was uploaded again (one
+post each). Editor innerText read back before every post (all 5 hashtags kept). All 5 listed once in TikTok Studio's content list (Posts 564 -> 569,
+Drafts 0). Account confirmed as @offbahrvonguul (passport account-info username). Post button at (364,701) after scrolling to it.
+Next oldest Picks TikToks: the 2026-11-27 round onward (Thanksgiving still skipped).
+
+| Article | Title (first line) | Status | Format |
+|---|---|---|---|
+| freezer-organization-ideas.md | "Chest or upright? Freezers fail in opposite ways." | posted 2026-12-19 | motion-plain |
+| coffee-bar-station-organization-ideas.md | "Your coffee station is really four jobs in one spot." | posted 2026-12-19 | motion-plain |
+| Vonguul Movement theme 5 (not an article) | "Not just another community. A culture designed to thrive." | posted 2026-12-19 | movement-ai (AI label on) |
