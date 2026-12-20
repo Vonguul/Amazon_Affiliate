@@ -864,3 +864,17 @@ each under 400 characters. Composer focus confirmed as "Empty text field" before
 | water-bottle-tumbler-organization-ideas.md | linked, fresh angle: the cabinet is short on structure, not space; lids and straws come off for washing and end up in another drawer; an organizer with its own accessory compartment keeps each bottle's parts together | Organization | 2026-12-19 |
 
 **Still never on Threads (0).** Next oldest Picks threads: the 2026-11-19 round onward.
+
+## Daily round 2026-12-20 (fresh angles, oldest thread first)
+
+4 posts: 2 Picks + 2 Clarity. Scheduled 1:00 PM run (Sunday, no Movement post). All linked (`?src=threads`), each under 400 characters (386 and
+384). Composer focus confirmed as "Empty text field" before each post; topic options by coordinate after a screenshot, Post by `find` ref; text and topic
+checked on a zoom before Post. Verified once each on the @offbahr profile (text matched by JS; bar cart only showed after scrolling). (Clarity's 2 posts
+are in `../vonguul-clarity/THREADS-POSTS.md`.)
+
+| Article | Type | Topic | Posted |
+|---|---|---|---|
+| wine-bar-cart-organization-ideas.md | linked, fresh angle: a shaker and jigger kept in a kitchen drawer turn every drink into a trip; a tool set with its own stand gives each piece a spot on the cart, an insulated ice bucket removes the last reason to leave it | Organization | 2026-12-20 |
+| robot-vacuum-buying-guide.md | linked, fresh angle: the feature that decides whether you keep using a robot isn't suction, it's the dock; self-emptying holds dust for weeks, self-washing handles mop pads; still not a replacement for a full vacuum | Cleaning | 2026-12-20 |
+
+**Still never on Threads (0).** Next oldest Picks threads: home office upgrade (2026-11-19), then the 2026-11-20 round (air purifiers, humidifiers) onward.

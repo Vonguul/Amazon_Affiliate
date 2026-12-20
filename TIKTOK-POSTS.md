@@ -1066,3 +1066,19 @@ Next oldest Picks TikToks: the 2026-11-27 round onward (Thanksgiving still skipp
 | freezer-organization-ideas.md | "Chest or upright? Freezers fail in opposite ways." | posted 2026-12-19 | motion-plain |
 | coffee-bar-station-organization-ideas.md | "Your coffee station is really four jobs in one spot." | posted 2026-12-19 | motion-plain |
 | Vonguul Movement theme 5 (not an article) | "Not just another community. A culture designed to thrive." | posted 2026-12-19 | movement-ai (AI label on) |
+
+## Daily round 2026-12-20 (Sunday: repeats, oldest TikTok first: the 2026-11-27/28 rounds)
+
+Scheduled 1:00 PM run. 5 posts: 3 Picks + 2 Clarity (Clarity's 2 are in `../vonguul-clarity/TIKTOK-POSTS.md`). **No voiceovers today:** ElevenLabs had
+only 1,186 credits left this month (unchanged; resets about 2026-12-25), under the 20,000 floor, so every video carries the music bed only. Picks videos
+rendered `--bg none` (motion-plain); the AI-generated content switch was read as off by JS before each post. No TikTok sound added, Now / Everyone. No
+pop-ups after upload; every `file_upload` landed first time. Description innerText read back before every post (all 5 hashtags kept); the pet caption was
+retyped once to match the article's wording. Post clicked by `find` ref after `scroll_to`. All 5 listed once in TikTok Studio's content list (Posts 570 ->
+575, Drafts 0; one Alignment Zone post from another routine also appeared today). Account confirmed as @offbahrvonguul (passport account-info username).
+Next oldest Picks TikToks: iPhone cases, board games (2026-11-28), then the 2026-11-29 round onward (Thanksgiving still skipped).
+
+| Article | Title (first line) | Status | Format |
+|---|---|---|---|
+| makeup-vanity-organization-ideas.md | "A pile of palettes hides all but the top one." | posted 2026-12-20 | motion-plain |
+| holiday-seasonal-decor-storage-ideas.md | "Ornaments chip by touching, not by the box." | posted 2026-12-20 | motion-plain |
+| pet-supplies-organization-ideas.md | "A chip-clipped treat bag goes stale fast." | posted 2026-12-20 | motion-plain |

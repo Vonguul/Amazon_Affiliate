@@ -1150,3 +1150,21 @@ shows 6 segments, all today's (Movement first, home office last; Movement, sacre
 | home-office-organization-ideas.md | posted 2026-12-19 (repeat) | "Label it so it lasts" | still (motion last frame) |
 
 **Never had a Story yet (0).** Next oldest: the 2026-11-30 round onward.
+
+## Daily round 2026-12-20 (Sunday: repeats, oldest Story first: the 2026-11-30 round)
+
+5 Stories: 3 Picks + 2 Clarity (Clarity rows in `../vonguul-clarity/INSTAGRAM-STORIES.md`). Scheduled 1:00 PM run. Picks stills rendered `--bg none`.
+Share to set to `offbahr` only (offbar1 unchecked at (410,168) each time, checked on a zoom; combobox text read as `offbahr` before upload and before
+Share). Same coordinates as 12-18 (More stickers (393,347), Link sticker (628,214), link field (627,358), sticker text (610,429), Apply (727,468),
+editor Apply (1198,606), Share (1243,545)); Add photo/video, file input and Edit by `find` ref. The link form opened directly after choosing the Link
+sticker today. Link values confirmed by reading the inputs, sticker checked on the preview before Share. Each moved to the Planner ("being published").
+instagram.com/stories/offbahr/ shows all 5 of today's after the Alignment Zone routine's earlier Stories (manifestation first, linen closet last; all 5
+opened and checked).
+
+| Article | Posted | Link sticker text | Format |
+|---|---|---|---|
+| jewelry-organization-ideas.md | posted 2026-12-20 (repeat, oldest Story) | "Hang every chain free" | still (motion last frame) |
+| kids-toy-room-organization-ideas.md | posted 2026-12-20 (repeat) | "Art supplies on wheels" | still (motion last frame) |
+| linen-closet-organization-ideas.md | posted 2026-12-20 (repeat) | "Light up the top shelf" | still (motion last frame) |
+
+**Never had a Story yet (0).** Next oldest: makeup vanity (2026-12-01), then the 2026-12-01/02 rounds onward.
