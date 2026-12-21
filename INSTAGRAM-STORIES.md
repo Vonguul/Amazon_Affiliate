@@ -1168,3 +1168,20 @@ opened and checked).
 | linen-closet-organization-ideas.md | posted 2026-12-20 (repeat) | "Light up the top shelf" | still (motion last frame) |
 
 **Never had a Story yet (0).** Next oldest: makeup vanity (2026-12-01), then the 2026-12-01/02 rounds onward.
+
+## Daily round 2026-12-21 (Monday: repeats, oldest Story first: the 2026-12-01 round)
+
+5 Stories: 3 Picks + 2 Clarity (Clarity rows in `../vonguul-clarity/INSTAGRAM-STORIES.md`). Scheduled 1:00 PM run. Picks stills rendered `--bg none`.
+Share to set to `offbahr` only (offbar1 unchecked at (410,168) each time, checked on a zoom; combobox text read as `offbahr` before upload and before
+Share). Same coordinates as 12-20 (Edit by `find` ref, More stickers (393,347), Link sticker (628,214), link field (627,358), sticker text (610,429),
+Apply (727,468), editor Apply (1198,606), Share (1243,545)); Add photo/video at (601,336) when its ref went stale. Link values confirmed by reading the
+inputs, sticker checked on the preview before Share. Each moved to the Planner ("being published"). instagram.com/stories/offbahr/ shows 10 segments:
+yesterday's 5, then today's 5 in order (makeup, moon, nursery, Clarity gifts, refrigerator; all opened and checked).
+
+| Article | Posted | Link sticker text | Format |
+|---|---|---|---|
+| makeup-vanity-organization-ideas.md | posted 2026-12-21 (repeat, oldest Story) | "Line up every lipstick" | still (motion last frame) |
+| nursery-organization-ideas.md | posted 2026-12-21 (repeat) | "Lift toys off the floor" | still (motion last frame) |
+| refrigerator-organization-ideas.md | posted 2026-12-21 (repeat) | "Give herbs a keeper" | still (motion last frame) |
+
+**Never had a Story yet (0).** Next oldest: the 2026-12-02 round (sock drawer, under-bed, wine/bar cart) onward.

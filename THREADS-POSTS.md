@@ -878,3 +878,18 @@ are in `../vonguul-clarity/THREADS-POSTS.md`.)
 | robot-vacuum-buying-guide.md | linked, fresh angle: the feature that decides whether you keep using a robot isn't suction, it's the dock; self-emptying holds dust for weeks, self-washing handles mop pads; still not a replacement for a full vacuum | Cleaning | 2026-12-20 |
 
 **Still never on Threads (0).** Next oldest Picks threads: home office upgrade (2026-11-19), then the 2026-11-20 round (air purifiers, humidifiers) onward.
+
+## Daily round 2026-12-21 (fresh angles, oldest thread first)
+
+4 posts: 2 Picks + 2 Clarity. Scheduled 1:00 PM run (Monday, no Movement post). All linked (`?src=threads`), each under 400 characters (376 and
+382). Threads loaded at a 2048x1018 viewport; the composer at (680,87) and the topic "+" at (661,160) worked by coordinate, options by coordinate after a
+screenshot, Post by `find` ref. Composer focus confirmed as "Empty text field" before each post; text and topic checked on a zoom before Post. Verified
+once each on the @offbahr profile (text matched by JS; home office only showed after scrolling). (Clarity's 2 posts are in
+`../vonguul-clarity/THREADS-POSTS.md`.)
+
+| Article | Type | Topic | Posted |
+|---|---|---|---|
+| home-office-upgrade-chair-desk-guide.md | linked, fresh angle: a monitor on its own stand is almost never at the right height; an arm sets the screen at eye level, then pushes it out of the way to free the desk; check the weight limit and mount pattern first | Home Office | 2026-12-21 |
+| air-purifiers-by-room-size.md | linked, fresh angle: before picking one, look up what replacement filters cost and how often the maker says to swap them, the ongoing cost nobody checks; it filters what passes through it, it doesn't fix the source | Air Quality | 2026-12-21 |
+
+**Still never on Threads (0).** Next oldest Picks threads: humidifiers (2026-11-20), then the 2026-11-21 round onward.

@@ -1082,3 +1082,20 @@ Next oldest Picks TikToks: iPhone cases, board games (2026-11-28), then the 2026
 | makeup-vanity-organization-ideas.md | "A pile of palettes hides all but the top one." | posted 2026-12-20 | motion-plain |
 | holiday-seasonal-decor-storage-ideas.md | "Ornaments chip by touching, not by the box." | posted 2026-12-20 | motion-plain |
 | pet-supplies-organization-ideas.md | "A chip-clipped treat bag goes stale fast." | posted 2026-12-20 | motion-plain |
+
+## Daily round 2026-12-21 (Monday: repeats, oldest TikTok first: iPhone cases, board games, then the 2026-11-29 round)
+
+Scheduled 1:00 PM run. 5 posts: 3 Picks + 2 Clarity (Clarity's 2 are in `../vonguul-clarity/TIKTOK-POSTS.md`).
+**No info post today:** INFO-POSTS.md still has no verified topics, so a regular video took its slot. **No voiceovers today:** ElevenLabs had only
+1,157 credits left this month (resets about 2026-12-25), under the 20,000 floor, so every video carries the music bed only. Picks videos rendered
+`--bg none` (motion-plain); the AI-generated content switch was read as off by JS before each post. No TikTok sound added, Now / Everyone. No pop-ups
+after upload; every `file_upload` landed first time. Description innerText read back before every post (all 5 hashtags kept on all 5, each typed
+separately with a 2 s pause). Post clicked by `find` ref after `scroll_to`. All 5 listed once in TikTok Studio's content list (Posts 575 -> 580,
+Drafts 0). Account confirmed as @offbahrvonguul (passport account-info username).
+Next oldest Picks TikToks: recycling and water bottle (2026-11-29), then the 2026-11-30 round onward (Thanksgiving still skipped).
+
+| Article | Title (first line) | Status | Format |
+|---|---|---|---|
+| iphone-15-pro-max-cases.md | "A 16 Pro Max case won't fit a 15 Pro Max. Check the listing." | posted 2026-12-21 | motion-plain |
+| board-game-puzzle-storage-ideas.md | "Loose tokens outlive sandwich bags. Give them trays." | posted 2026-12-21 | motion-plain |
+| gift-ideas-for-people-who-love-organizing.md | "New driver on your list? A tire inflator gets used, not stored." | posted 2026-12-21 | motion-plain |
