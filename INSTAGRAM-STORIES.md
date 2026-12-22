@@ -1185,3 +1185,22 @@ yesterday's 5, then today's 5 in order (makeup, moon, nursery, Clarity gifts, re
 | refrigerator-organization-ideas.md | posted 2026-12-21 (repeat) | "Give herbs a keeper" | still (motion last frame) |
 
 **Never had a Story yet (0).** Next oldest: the 2026-12-02 round (sock drawer, under-bed, wine/bar cart) onward.
+
+## Daily round 2026-12-22 (Tuesday: Movement Story + repeats, oldest Story first: the 2026-12-02 round)
+
+6 Stories: the Movement Story (theme 6, logged in `MOVEMENT-POSTS.md`) + 3 Picks + 2 Clarity (Clarity rows in
+`../vonguul-clarity/INSTAGRAM-STORIES.md`). Scheduled 1:00 PM run. Picks stills rendered `--bg none`. Share to set to `offbahr` only (offbar1
+unchecked at (410,168) each time, checked on a zoom; combobox text read as `offbahr` before upload and before Share). The composer loads under a pale
+overlay: one click on empty space (1100,600) clears it, then the Share to dropdown opens on the first click. Coordinates: Add photo/video (601,336),
+Edit (715,215), More stickers (393,347), Link sticker (628,214), link field (627,359), sticker text (610,429), Apply (727,468), editor Apply (1198,606),
+Share (1243,532); the file input was `ref_123` on every load. Link values confirmed by reading the inputs, sticker checked on the preview before Share.
+Each moved to the Planner. instagram.com/stories/offbahr/ shows 7 segments: one Support Vonguul Story from the evening before (not from this routine),
+then today's 6 (Movement, sock drawer, pendulum, under-bed, Kabbalah, bar cart; all opened and checked).
+
+| Article | Posted | Link sticker text | Format |
+|---|---|---|---|
+| sock-drawer-organization-ideas.md | posted 2026-12-22 (repeat, oldest Story) | "Split it into sections" | still (motion last frame) |
+| under-bed-storage-organization-ideas.md | posted 2026-12-22 (repeat) | "Roll it, don't drag it" | still (motion last frame) |
+| wine-bar-cart-organization-ideas.md | posted 2026-12-22 (repeat) | "See every label" | still (motion last frame) |
+
+**Never had a Story yet (0).** Next oldest: the 2026-12-03 round (home espresso, pots and pans, kitchen knives) onward.

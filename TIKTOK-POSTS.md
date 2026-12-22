@@ -1099,3 +1099,19 @@ Next oldest Picks TikToks: recycling and water bottle (2026-11-29), then the 202
 | iphone-15-pro-max-cases.md | "A 16 Pro Max case won't fit a 15 Pro Max. Check the listing." | posted 2026-12-21 | motion-plain |
 | board-game-puzzle-storage-ideas.md | "Loose tokens outlive sandwich bags. Give them trays." | posted 2026-12-21 | motion-plain |
 | gift-ideas-for-people-who-love-organizing.md | "New driver on your list? A tire inflator gets used, not stored." | posted 2026-12-21 | motion-plain |
+
+## Daily round 2026-12-22 (Tuesday: Movement video + repeats, oldest TikTok first: recycling and water bottle)
+
+Scheduled 1:00 PM run. 5 posts: the Movement video (theme 6, AI-generated content ON, seen on before posting) + 2 Picks + 2 Clarity (Clarity's 2 are in
+`../vonguul-clarity/TIKTOK-POSTS.md`). **No voiceovers today:** ElevenLabs had only 1,098 credits left this month (resets about 2026-12-25), under the
+20,000 floor, so every video carries the music bed only. Picks videos rendered `--bg none` (motion-plain, AI switch seen off under "Show more" before each
+post). No TikTok sound added, Now / Everyone. No pop-ups after upload; every `file_upload` landed first time (file input was `ref_99` on every load).
+Description innerText read back before every post (all 5 hashtags kept). Post button at (364,702) after scrolling. All 5 listed once in TikTok Studio's
+content list as "Everyone" (Posts 587, Drafts 0). Account confirmed as @offbahrvonguul (passport account-info username).
+Next oldest Picks TikToks: the 2026-11-30 round (bookshelf, digital privacy, indoor growing) onward (Thanksgiving still skipped).
+
+| Article | Title (first line) | Status | Format |
+|---|---|---|---|
+| recycling-trash-bin-organization-ideas.md | "No cabinet space? Give recycling a corner instead." | posted 2026-12-22 | motion-plain |
+| water-bottle-tumbler-organization-ideas.md | "Too many straws? Use the inside of the cabinet door." | posted 2026-12-22 | motion-plain |
+| Vonguul Movement theme 6 (not an article) | "We are creating leaders, not workers who can only follow instruction." | posted 2026-12-22 | movement-ai (AI label on) |

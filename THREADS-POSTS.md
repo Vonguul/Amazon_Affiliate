@@ -893,3 +893,17 @@ once each on the @offbahr profile (text matched by JS; home office only showed a
 | air-purifiers-by-room-size.md | linked, fresh angle: before picking one, look up what replacement filters cost and how often the maker says to swap them, the ongoing cost nobody checks; it filters what passes through it, it doesn't fix the source | Air Quality | 2026-12-21 |
 
 **Still never on Threads (0).** Next oldest Picks threads: humidifiers (2026-11-20), then the 2026-11-21 round onward.
+
+## Daily round 2026-12-22 (fresh angles, oldest thread first; Tuesday Movement post)
+
+4 posts: 2 Picks + 2 Clarity, plus the Movement post (theme 6, logged in `MOVEMENT-POSTS.md`). Scheduled 1:00 PM run. All linked (`?src=threads`),
+each under 400 characters (about 350 and 378; the hosting post first came to 423 and was retyped shorter before Post). Composer focus confirmed as "Empty
+text field" before each post; topic "+" at (661,161), options by coordinate after a screenshot; text and topic checked on a screenshot before Post.
+Verified once each on the @offbahr profile (matched by JS while scrolling). (Clarity's 2 posts are in `../vonguul-clarity/THREADS-POSTS.md`.)
+
+| Article | Type | Topic | Posted |
+|---|---|---|---|
+| humidifiers-by-room-size.md | linked, fresh angle: standing water is where the problems start; EPA advice: empty, dry and refill daily, clean every few days; a top-fill unit makes that easier | Humidifiers | 2026-12-22 |
+| holiday-hosting-seating-serving-storage.md | linked, fresh angle: good china breaks in storage, not at dinner; padded cases with felt separators, and the set is easy to carry to the table; measure the biggest platter first | Organization | 2026-12-22 |
+
+**Still never on Threads (0).** Next oldest Picks threads: guest room (2026-11-21), then the 2026-11-22 round (holiday baking, space heaters) onward.
