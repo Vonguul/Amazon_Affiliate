@@ -907,3 +907,17 @@ Verified once each on the @offbahr profile (matched by JS while scrolling). (Cla
 | holiday-hosting-seating-serving-storage.md | linked, fresh angle: good china breaks in storage, not at dinner; padded cases with felt separators, and the set is easy to carry to the table; measure the biggest platter first | Organization | 2026-12-22 |
 
 **Still never on Threads (0).** Next oldest Picks threads: guest room (2026-11-21), then the 2026-11-22 round (holiday baking, space heaters) onward.
+
+## Daily round 2026-12-23 (fresh angles, oldest thread first)
+
+4 posts: 2 Picks + 2 Clarity. Scheduled 1:00 PM run (Wednesday, no Movement post). All linked (`?src=threads`), each under 400 characters (387 and
+389). Composer focus confirmed as "Empty text field" before each post; topic "+" at (661,153-161), options by coordinate after a screenshot; text and
+topic checked on a screenshot before Post. Verified once each on the @offbahr profile (matched by JS while scrolling). (Clarity's 2 posts are in
+`../vonguul-clarity/THREADS-POSTS.md`.)
+
+| Article | Type | Topic | Posted |
+|---|---|---|---|
+| guest-room-ready-for-holiday-visitors.md | linked, fresh angle: guests hate asking where the towels are; one set that belongs to the room on the end of the bed, a charging station on the nightstand | Organization | 2026-12-23 |
+| holiday-baking-setup-mixer-tools-storage.md | linked, fresh angle: some cookies burnt, some raw is about dough size; same-size scoops bake in the same time, weigh the flour | Baking | 2026-12-23 |
+
+**Still never on Threads (0).** Next oldest Picks threads: space heaters (2026-11-22), then the 2026-11-23 round (artificial trees, home gym equipment) onward.

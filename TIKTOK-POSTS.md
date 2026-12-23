@@ -1115,3 +1115,20 @@ Next oldest Picks TikToks: the 2026-11-30 round (bookshelf, digital privacy, ind
 | recycling-trash-bin-organization-ideas.md | "No cabinet space? Give recycling a corner instead." | posted 2026-12-22 | motion-plain |
 | water-bottle-tumbler-organization-ideas.md | "Too many straws? Use the inside of the cabinet door." | posted 2026-12-22 | motion-plain |
 | Vonguul Movement theme 6 (not an article) | "We are creating leaders, not workers who can only follow instruction." | posted 2026-12-22 | movement-ai (AI label on) |
+
+## Daily round 2026-12-23 (Wednesday: repeats, oldest TikTok first: the 2026-11-30 round)
+
+Scheduled 1:00 PM run. 5 posts: 3 Picks + 2 Clarity (Clarity's 2 are in `../vonguul-clarity/TIKTOK-POSTS.md`).
+**No info post today:** INFO-POSTS.md still has no verified topics, so a regular video took its slot. **No voiceovers today:** ElevenLabs had only
+1,087 credits left this month (resets about 2026-12-25), under the 20,000 floor, so every video carries the music bed only. Picks videos rendered
+`--bg none` (motion-plain, AI switch seen off under "Show more" before each post). No TikTok sound added, Now / Everyone. No pop-ups after upload;
+every `file_upload` landed first time (file input `ref_99`, "Show more" `ref_198` on every load). Description innerText read back before every post (all
+5 hashtags kept). Post button at (364,702) after scrolling. All 5 listed once in TikTok Studio's content list (Posts 593, Drafts 0; oracle cards still
+"Content under review" at check time). Account confirmed as @offbahrvonguul (passport account-info username).
+Next oldest Picks TikToks: the 2026-12-01 round (garage, small pantry, small bedroom closet) onward (Thanksgiving still skipped).
+
+| Article | Title (first line) | Status | Format |
+|---|---|---|---|
+| bookshelf-home-library-organization-ideas.md | "Even a two-thirds-full shelf lets books lean and warp." | posted 2026-12-23 | motion-plain |
+| digital-privacy-security-essentials.md | "The webcam light isn't proof the camera is off." | posted 2026-12-23 | motion-plain |
+| indoor-growing-systems-guide.md | "Water garden stalled? Check the pH first." | posted 2026-12-23 | motion-plain |

@@ -1204,3 +1204,18 @@ then today's 6 (Movement, sock drawer, pendulum, under-bed, Kabbalah, bar cart; 
 | wine-bar-cart-organization-ideas.md | posted 2026-12-22 (repeat) | "See every label" | still (motion last frame) |
 
 **Never had a Story yet (0).** Next oldest: the 2026-12-03 round (home espresso, pots and pans, kitchen knives) onward.
+
+## Daily round 2026-12-23 (Wednesday: repeats, oldest Story first: the 2026-12-03 round)
+
+5 Stories: 3 Picks + 2 Clarity (Clarity rows in `../vonguul-clarity/INSTAGRAM-STORIES.md`). Scheduled 1:00 PM run. Picks stills rendered `--bg none`.
+Share to set to `offbahr` only (offbar1 unchecked at (410,168) each time; combobox text read as `offbahr` before upload and before Share). Same
+coordinates as 12-22, Share at (1243,531), file input `ref_123` on every load. Link values confirmed by reading the inputs, sticker checked on the
+preview before Share. Each moved to the Planner. instagram.com/stories/offbahr/ shows 5 segments, all today's (all 5 opened and checked).
+
+| Article | Posted | Link sticker text | Format |
+|---|---|---|---|
+| home-espresso-machine-and-gear-guide.md | posted 2026-12-23 (repeat, oldest Story) | "Weigh dose and shot" | still (motion last frame) |
+| pots-and-pans-organization-and-cookware-guide.md | posted 2026-12-23 (repeat) | "Pad it if you stack" | still (motion last frame) |
+| kitchen-knives-and-knife-storage-guide.md | posted 2026-12-23 (repeat) | "Hand wash your knives" | still (motion last frame) |
+
+**Never had a Story yet (0).** Next oldest: the 2026-12-04 round (holiday travel packing, humidifiers, holiday hosting) onward.
