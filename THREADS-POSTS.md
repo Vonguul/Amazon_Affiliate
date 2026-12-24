@@ -921,3 +921,18 @@ topic checked on a screenshot before Post. Verified once each on the @offbahr pr
 | holiday-baking-setup-mixer-tools-storage.md | linked, fresh angle: some cookies burnt, some raw is about dough size; same-size scoops bake in the same time, weigh the flour | Baking | 2026-12-23 |
 
 **Still never on Threads (0).** Next oldest Picks threads: space heaters (2026-11-22), then the 2026-11-23 round (artificial trees, home gym equipment) onward.
+
+## Daily round 2026-12-24 (fresh angles, oldest thread first; Thursday Movement post)
+
+4 posts: 2 Picks + 2 Clarity, plus the Movement post (theme 7, logged in `MOVEMENT-POSTS.md`). Scheduled 1:00 PM run. All linked (`?src=threads`),
+each under 400 characters (375 and 386). Composer focus confirmed as "Empty text field" before each post; topic "+" at (661,157), options by coordinate
+after a screenshot; text and topic checked on a screenshot before Post. Verified once each on the @offbahr profile (matched by JS while scrolling).
+(Clarity's 2 posts are in `../vonguul-clarity/THREADS-POSTS.md`.) A Q&A question post and a pinned "Why I started Vonguul" also went up on the profile
+today, from another session on the owner's OK; not part of this routine.
+
+| Article | Type | Topic | Posted |
+|---|---|---|---|
+| space-heaters-heated-throws-warm-one-room.md | linked, fresh angle: a heater warms the room, a throw only warms you and uses a small fraction of the power; often enough for an evening on the couch; don't fold or bunch it while it's on | Space Heaters | 2026-12-24 |
+| artificial-christmas-trees-and-tree-storage.md | linked, fresh angle: decide on storage before the tree comes down; the cardboard box rarely survives a second year; an upright bag skips assembly and most of the fluffing, a wheeled duffel holds it in pieces | Christmas Tree | 2026-12-24 |
+
+**Still never on Threads (0).** Next oldest Picks threads: home gym equipment (2026-11-23), then the 2026-11-24 round onward.

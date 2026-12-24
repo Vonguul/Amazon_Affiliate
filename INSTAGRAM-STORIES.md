@@ -1219,3 +1219,21 @@ preview before Share. Each moved to the Planner. instagram.com/stories/offbahr/ 
 | kitchen-knives-and-knife-storage-guide.md | posted 2026-12-23 (repeat) | "Hand wash your knives" | still (motion last frame) |
 
 **Never had a Story yet (0).** Next oldest: the 2026-12-04 round (holiday travel packing, humidifiers, holiday hosting) onward.
+
+## Daily round 2026-12-24 (Thursday: Movement Story + repeats, oldest Story first: the 2026-12-04 round)
+
+6 Stories: the Movement Story (theme 7, logged in `MOVEMENT-POSTS.md`) + 3 Picks + 2 Clarity (Clarity rows in
+`../vonguul-clarity/INSTAGRAM-STORIES.md`). Scheduled 1:00 PM run. Picks stills rendered `--bg none`. Share to set to `offbahr` only (offbar1 unchecked
+at (410,168) each time; combobox text read as `offbahr` before upload and before Share). Same coordinates as 12-23 (Share (1243,531), file input
+`ref_123`). Two `file_upload` calls lost their connection and had not landed. After the first, the sticker text was typed onto the page and opened
+Facebook's keyboard-shortcuts dialog; nothing was shared, the page was reloaded and that Story redone. Take a screenshot after every upload, before
+typing. Link values confirmed by reading the inputs, sticker checked on the preview before Share. instagram.com/stories/offbahr/ shows today's 6 once
+yesterday's expired (Movement, humidifiers, astral projection, travel, numerology, hosting; all opened and checked).
+
+| Article | Posted | Link sticker text | Format |
+|---|---|---|---|
+| humidifiers-by-room-size.md | posted 2026-12-24 (repeat, oldest Story) | "Stop the white dust" | still (motion last frame) |
+| holiday-travel-packing-luggage-guide.md | posted 2026-12-24 (repeat) | "Compare the 4 carry-ons" | still (motion last frame) |
+| holiday-hosting-seating-serving-storage.md | posted 2026-12-24 (repeat) | "Seat six to eight" | still (motion last frame) |
+
+**Never had a Story yet (0).** Next oldest: the 2026-12-05 round (guest room, Thanksgiving (out of season), holiday baking) onward.

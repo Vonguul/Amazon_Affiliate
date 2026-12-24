@@ -1132,3 +1132,21 @@ Next oldest Picks TikToks: the 2026-12-01 round (garage, small pantry, small bed
 | bookshelf-home-library-organization-ideas.md | "Even a two-thirds-full shelf lets books lean and warp." | posted 2026-12-23 | motion-plain |
 | digital-privacy-security-essentials.md | "The webcam light isn't proof the camera is off." | posted 2026-12-23 | motion-plain |
 | indoor-growing-systems-guide.md | "Water garden stalled? Check the pH first." | posted 2026-12-23 | motion-plain |
+
+## Daily round 2026-12-24 (Thursday: Movement video + repeats, oldest TikTok first: garage, small pantry)
+
+Scheduled 1:00 PM run. 5 posts: the Movement video (theme 7, AI-generated content ON, seen on before posting) + 2 Picks + 2 Clarity (Clarity's 2 are in
+`../vonguul-clarity/TIKTOK-POSTS.md`). **No voiceovers today:** ElevenLabs had only 1,087 credits left this month (unchanged), under the 20,000 floor,
+so every video carries the music bed only. Picks videos rendered `--bg none` (motion-plain, AI switch seen off under "Show more" before each post). The
+videos show the first 4 products in the article, so pick a headline about one of those (pantry was re-rendered for this). No TikTok sound added, Now /
+Everyone. No pop-ups after upload; every `file_upload` landed first time (file input `ref_99`). Description innerText read back before every post (all 5
+hashtags kept). Post button at (364,702) after scrolling. A new post can take a minute to show in the list. All 5 listed once in TikTok Studio's content
+list as "Everyone" (Posts 598, Drafts 0). Account confirmed as @offbahrvonguul (passport account-info username). "Show more" also says the account is
+limited to viewers aged 18 and older (Audience control, an account setting in the mobile app); left alone, reported to the owner.
+Next oldest Picks TikToks: small bedroom closet (2026-12-01), then the 2026-12-02 round (kitchen counter, entryway) onward (Thanksgiving still skipped).
+
+| Article | Title (first line) | Status | Format |
+|---|---|---|---|
+| Vonguul Movement theme 7 (not an article) | "From a negative place, that the people made great." | posted 2026-12-24 | movement-ai (AI label on) |
+| garage-organization-ideas.md | "Four bikes, almost no floor. Hang them flat on the wall." | posted 2026-12-24 | motion-plain |
+| small-pantry-organization-ideas.md | "Short cans, tall shelf? A riser doubles the surface." | posted 2026-12-24 | motion-plain |
