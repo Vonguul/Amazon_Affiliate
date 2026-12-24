@@ -28,7 +28,7 @@ products:
   - name: "OXO Good Grips Aluminum Frame Bottle Drying Rack"
     asin: "B09B1CL7HY"
     image: "/images/products/oxo-bottle-drying-rack-1.jpg"
-    note: "Most of the mess starts with where a bottle sits to dry. This rack holds four bottles or mugs upside down, has raised edges so lids don't roll off, and a separate holder for up to four straws. It disassembles and snaps into its base for storage. The listing showed only about 10 left in stock when I checked."
+    note: "Most of the mess starts with where a bottle sits to dry. This rack holds four bottles or mugs upside down, has raised edges so lids don't roll off, and a separate holder for up to four straws. It disassembles and snaps into its base for storage."
   - name: "Holikme Bottle Brush Cleaning Set with Long Handle"
     asin: "B086D7SX8K"
     image: "/images/products/holikme-bottle-brush-set-1.jpg"

@@ -38,7 +38,7 @@ products:
   - name: "Sunny Health & Fitness Auto-Incline Treadmill"
     asin: "B0CR6WB19J"
     image: "/images/products/sunny-auto-incline-treadmill-1.jpg"
-    note: "The full treadmill and the most expensive item here: it arrives fully assembled and folds for storage, with a 20 x 53 inch running surface, a 2.5 HP brushless motor up to 10 mph and auto incline up to 15%. Sold by Amazon. Only 15 were left in stock when checked."
+    note: "The full treadmill and the most expensive item here: it arrives fully assembled and folds for storage, with a 20 x 53 inch running surface, a 2.5 HP brushless motor up to 10 mph and auto incline up to 15%. Sold by Amazon."
 ---
 
 In a room that's also a living room, a home office or a spare bedroom, the best equipment is the kind that disappears when you're done. That rules out most of what fills a commercial gym, and it points to three things: adjustable dumbbells, a bench that folds, and, if you want cardio, something that rolls away.

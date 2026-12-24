@@ -49,7 +49,7 @@ products:
     note: "Replaces a wallet: holds one to four cards plus cash in a side-loading slot, and Smartish says it's drop-tested from 6 feet. It is NOT compatible with MagSafe or wireless charging (the cards sit in the way), which the listing states outright. Fine if you charge with a cable."
 ---
 
-The iPhone 15 Pro Max is a big, heavy phone, and most cases for it fall into five groups: all-round protective, clear, slim, rugged, and wallet. Each pick below was checked on Amazon to confirm the listing is actually for the 15 Pro Max (not the similar-looking 16 Pro Max) and that it's in stock.
+The iPhone 15 Pro Max is a big, heavy phone, and most cases for it fall into five groups: all-round protective, clear, slim, rugged, and wallet. Each pick below was checked on Amazon to confirm the listing is actually for the 15 Pro Max (not the similar-looking 16 Pro Max).
 
 ## First: do you use MagSafe?
 
