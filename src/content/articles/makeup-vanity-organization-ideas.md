@@ -32,7 +32,7 @@ products:
   - name: "Relavel Travel Makeup Train Case with Adjustable Dividers"
     asin: "B072B94GXN"
     image: "/images/products/relavel-makeup-train-case-1.jpg"
-    note: "The counter setup stays home, so a trip needs its own system. This zippered case has adjustable dividers and brush slots, and the listing describes waterproof, spill-proof interiors. It packs a full routine in one bag, and has over 27,000 reviews at 4.6 stars."
+    note: "The counter setup stays home, so a trip needs its own system. This zippered case has adjustable dividers and brush slots, and the listing describes waterproof, spill-proof interiors. It packs a full routine in one bag."
 ---
 
 A vanity doesn't start out cluttered — it starts as a flat surface with nothing to stop bottles, palettes, and tubes from piling up the moment a few extra products get added. Bottles get lost behind other bottles, lipsticks turn into an unlabeled pile, and anything that doesn't fit on the counter ends up in a bag on the floor. The six fixes below give a vanity actual structure instead of one crowded surface.

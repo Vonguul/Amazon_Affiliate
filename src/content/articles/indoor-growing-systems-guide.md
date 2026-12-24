@@ -42,7 +42,7 @@ products:
   - name: "MARS HYDRO 3x3 Smart Grow Tent Kit"
     asin: "B088STYP1X"
     image: "/images/products/marshydro-3x3-tent-kit-1.jpg"
-    note: "A complete grow tent setup for growing vegetables at real scale indoors: tent, dimmable LED light, inline fan with odor filter, and a Wi-Fi controller that runs the light and fan from an app. The best-reviewed tent kit we checked. A big step up in space, power, and commitment from a countertop garden."
+    note: "A complete grow tent setup for growing vegetables at real scale indoors: tent, dimmable LED light, inline fan with odor filter, and a Wi-Fi controller that runs the light and fan from an app. A big step up in space, power, and commitment from a countertop garden."
   - name: "Spider Farmer 2x2 Grow Tent Kit"
     asin: "B08L5VJ8FB"
     image: "/images/products/spiderfarmer-2x2-tent-kit-1.jpg"

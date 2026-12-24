@@ -14,7 +14,7 @@ products:
   - name: "Buffway Slim Minimalist Front Pocket RFID Blocking Leather Wallet"
     asin: "B07FDK75H7"
     image: "/images/products/buffway-rfid-wallet-1.jpg"
-    note: "RFID skimming of contactless cards is a real, demonstrated attack — not theoretical. This is the same wallet with well over 100,000 reviews, slim enough to actually replace a normal front-pocket wallet instead of becoming a second thing to carry."
+    note: "RFID skimming of contactless cards is a real, demonstrated attack — not theoretical. This wallet is slim enough to actually replace a normal front-pocket wallet instead of becoming a second thing to carry."
   - name: "CloudValley Ultra-Thin Metal Laptop Camera Cover Slide, 2-Pack"
     asin: "B079MCPJGH"
     image: "/images/products/cloudvalley-webcam-cover-1.jpg"
@@ -34,7 +34,7 @@ products:
   - name: "BUISAMG USB Data Blocker, 6-Pack (USB-A and USB-C)"
     asin: "B0CRDVDYCR"
     image: "/images/products/buisamg-usb-data-blocker-1.jpg"
-    note: "Public USB charging ports — airports, hotels, rental cars — can carry data as well as power, which is the actual mechanism behind 'juice jacking.' This adapter physically breaks the data pins so the port can only charge, not read or write anything. 4.6 stars across roughly 490 reviews; a handful of reviews mention slower charging speeds through it, which is the expected tradeoff for a device that's deliberately not passing a full connection."
+    note: "Public USB charging ports — airports, hotels, rental cars — can carry data as well as power, which is the actual mechanism behind 'juice jacking.' This adapter physically breaks the data pins so the port can only charge, not read or write anything. Charging can be slower through it, which is the expected tradeoff for a device that's deliberately not passing a full connection."
 ---
 
 Most "privacy gadget" advice online skips the part where it explains what the product actually stops. Every item below is matched to a specific, documented risk — card skimming, a camera left active without you knowing, signal tracking, phishing, and a planted tracker — rather than a vague sense of being watched.

@@ -28,7 +28,7 @@ products:
   - name: "MAX Houser 6-Tier Hanging Closet Organizer"
     asin: "B07FX8RZJZ"
     image: "/images/products/max-houser-hanging-closet-organizer-1.jpg"
-    note: "Dorm closets are usually one rod and no shelves. This fabric organizer hangs from the rod on two hooks and adds six open shelves for sweaters, jeans, and shoes. It folds flat for move-out, is inexpensive, and has over 14,000 reviews at 4.6 stars."
+    note: "Dorm closets are usually one rod and no shelves. This fabric organizer hangs from the rod on two hooks and adds six open shelves for sweaters, jeans, and shoes. It folds flat for move-out and is inexpensive."
   - name: "Bee Neat Bed Risers with USB Outlets, 7.25-Inch (4-Pack)"
     asin: "B085VYP75C"
     image: "/images/products/beeneat-bed-risers-usb-1.jpg"
