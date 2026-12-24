@@ -16,6 +16,8 @@ Only the owner moves a topic to `approved`; the routine never builds or publishe
 |---|---|---|---|---|
 | Beltane for beginners (4 products) | Clarity | 2026-11-03 | vonguul-clarity `research/RESEARCH-AUTO-2026-11-03-beltane-for-beginners.md` | BUILD by mid-April 2027 after adding a reputable fire-safety pick and one more item |
 
+**Article rule (2026-12-24):** never put Amazon star ratings, review counts or stock levels in an article, title, description or pin. Amazon's program policy restricts them, and they go stale. That includes wording such as "most-reviewed" or "highest-rated". Ratings may be used to choose products, never shown.
+
 ## Proposed, waiting for the owner's product check
 
 Since 2026-11-04 the routine does not open amazon.com (Amazon blocks AI agents). It writes a proposal
