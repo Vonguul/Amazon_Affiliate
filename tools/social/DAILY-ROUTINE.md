@@ -19,7 +19,24 @@ trackers or articles use the **Grep** tool (e.g. pattern = the slug, path = the 
 output_mode = files_with_matches or count) and the **Glob** tool to list files; read files with Read.
 Keep Bash for the allowed forms above, one simple command per call.
 
-## Daily quota
+## Reduced daily quota (owner decision 2026-12-24, OVERRIDES everything below that says otherwise)
+
+The December analytics showed that about 19 posts a day brought almost no visits. Until the owner changes this:
+
+| Platform | Per day |
+|---|---|
+| TikTok | 5 videos, unchanged (including the Tue/Thu/Sat Movement video and the Mon/Wed/Fri informational post) |
+| Threads | 1 post. Tue/Thu/Sat: the Movement post is that one. Other days: one article post, Picks and Clarity in turn |
+| Instagram Stories | 1 Story. Tue/Thu/Sat: the Movement Story is that one. Other days: one article Story, for the same article as the Threads post |
+| Pinterest | None. Don't open Pinterest, and don't pin the informational posts. Existing pins stay up |
+| Discord #movement | Tue/Thu/Sat, unchanged |
+
+- Pick the day's article by the usual order (never posted first, then the oldest), and choose the angle most useful to a reader.
+- No Pinterest also means no PIN-BATCH files and no Pinterest account switching.
+- Don't report unpinned articles or the Threads and Stories backlog as work that is owed.
+- Not affected: the Gate of the week and Alignment Zone Sunday tasks, which have their own rules.
+
+## Daily quota (before 2026-12-24; read the reduced quota above first)
 
 1. **Threads: up to 8 posts.** First the backlog of articles that have never had a Threads post
    (see "Still never on Threads" in `vonguul-picks/THREADS-POSTS.md`, plus any article in either
