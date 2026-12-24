@@ -28,11 +28,11 @@ products:
   - name: "OXO Good Grips Aluminum Frame Bottle Drying Rack"
     asin: "B09B1CL7HY"
     image: "/images/products/oxo-bottle-drying-rack-1.jpg"
-    note: "Most of the mess starts with where a bottle sits to dry. This rack holds four bottles or mugs upside down, has raised edges so lids don't roll off, and a separate holder for up to four straws. It disassembles and snaps into its base for storage. The listing showed only about 10 left in stock when I checked."
+    note: "Most of the mess starts with where a bottle sits to dry. This rack holds four bottles or mugs upside down, has raised edges so lids don't roll off, and a separate holder for up to four straws. It disassembles and snaps into its base for storage."
   - name: "Holikme Bottle Brush Cleaning Set with Long Handle"
     asin: "B086D7SX8K"
     image: "/images/products/holikme-bottle-brush-set-1.jpg"
-    note: "Bottles and tumblers get shoved to the back of a cabinet when they're annoying to clean. This set includes brushes of several lengths, from thin straw cleaners to a 16-inch long-handle bottle brush, so the bottom of a tall bottle and the inside of a straw are both reachable. It's inexpensive and has more than 37,000 reviews at 4.6 stars."
+    note: "Bottles and tumblers get shoved to the back of a cabinet when they're annoying to clean. This set includes brushes of several lengths, from thin straw cleaners to a 16-inch long-handle bottle brush, so the bottom of a tall bottle and the inside of a straw are both reachable. It's inexpensive."
 ---
 
 The cabinet that won't close is almost never actually short on space — it's short on structure. A dozen water bottles and tumblers stacked loose take up far more room than the same dozen standing upright in individual slots, and the lids and straws that come off them scatter to wherever there's room, usually a totally different drawer.

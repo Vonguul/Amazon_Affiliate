@@ -52,7 +52,7 @@ products:
   - name: "Seropy Roll-Up Over-Sink Dish Drying Rack"
     asin: "B09NY7S1DH"
     image: "/images/products/seropy-roll-up-drying-rack-1.jpg"
-    note: "The most counter-friendly rack is one that isn't on the counter. This stainless-steel roll-up mat sits across the sink, drains straight into it, and rolls up when the dishes are put away. It's about 17.5 by 11.8 inches and is one of the cheapest items here, with nearly 40,000 reviews at 4.6 stars, but it needs a sink wide enough to hold it."
+    note: "The most counter-friendly rack is one that isn't on the counter. This stainless-steel roll-up mat sits across the sink, drains straight into it, and rolls up when the dishes are put away. It's about 17.5 by 11.8 inches and is one of the cheapest items here, but it needs a sink wide enough to hold it."
 ---
 
 Kitchen counters lose usable space to the same few culprits over and over: a paper towel roll taking up prime counter real estate, cutting boards and pot lids propped against the backsplash because there's nowhere else for them to go, and a coffee station that expands a little more every time a new syrup or pod flavor gets added.

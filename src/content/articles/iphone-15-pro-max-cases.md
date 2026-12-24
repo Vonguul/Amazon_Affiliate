@@ -14,7 +14,7 @@ products:
   - name: "Spigen Tough Armor MagFit for iPhone 15 Pro Max"
     asin: "B0C5S94188"
     image: "/images/products/spigen-tough-armor-magfit-15pm-1.jpg"
-    note: "The best all-rounder, and the highest-rated case we checked. Two layers (a hard shell over shock-absorbing TPU and foam), a built-in kickstand, and magnets for MagSafe chargers and accessories. Sold by Spigen itself."
+    note: "The best all-rounder. Two layers (a hard shell over shock-absorbing TPU and foam), a built-in kickstand, and magnets for MagSafe chargers and accessories. Sold by Spigen itself."
   - name: "Spigen Ultra Hybrid MagFit for iPhone 15 Pro Max"
     asin: "B0C5S9JVJR"
     image: "/images/products/spigen-ultra-hybrid-magfit-15pm-1.jpg"
@@ -22,7 +22,7 @@ products:
   - name: "ESR Classic Hybrid for iPhone 15 Pro Max (Clear)"
     asin: "B0CC1F4V7Q"
     image: "/images/products/esr-classic-hybrid-15pm-1.jpg"
-    note: "The most-reviewed clear case we found. ESR says it's drop-tested to 11 feet and has an anti-yellowing coating, and its built-in magnets are rated for about 1,500 g of holding force, strong enough for MagSafe wallets and car mounts. Drop and holding claims are the maker's own."
+    note: "ESR says it's drop-tested to 11 feet and has an anti-yellowing coating, and its built-in magnets are rated for about 1,500 g of holding force, strong enough for MagSafe wallets and car mounts. Drop and holding claims are the maker's own."
   - name: "Spigen Liquid Air for iPhone 15 Pro Max"
     asin: "B0C5S954RS"
     image: "/images/products/spigen-liquid-air-15pm-1.jpg"
@@ -49,7 +49,7 @@ products:
     note: "Replaces a wallet: holds one to four cards plus cash in a side-loading slot, and Smartish says it's drop-tested from 6 feet. It is NOT compatible with MagSafe or wireless charging (the cards sit in the way), which the listing states outright. Fine if you charge with a cable."
 ---
 
-The iPhone 15 Pro Max is a big, heavy phone, and most cases for it fall into five groups: all-round protective, clear, slim, rugged, and wallet. Each pick below was checked on Amazon to confirm the listing is actually for the 15 Pro Max (not the similar-looking 16 Pro Max) and that it's in stock.
+The iPhone 15 Pro Max is a big, heavy phone, and most cases for it fall into five groups: all-round protective, clear, slim, rugged, and wallet. Each pick below was checked on Amazon to confirm the listing is actually for the 15 Pro Max (not the similar-looking 16 Pro Max).
 
 ## First: do you use MagSafe?
 
@@ -59,7 +59,7 @@ Every case below is marked clearly. Most have magnets. The Spigen Liquid Air and
 
 ## All-round protection
 
-The Spigen Tough Armor MagFit is the default recommendation: a hard shell over a shock-absorbing layer, a kickstand, and MagSafe magnets, with the highest rating of anything we checked.
+The Spigen Tough Armor MagFit is the default recommendation: a hard shell over a shock-absorbing layer, a kickstand, and MagSafe magnets.
 
 ## Clear
 

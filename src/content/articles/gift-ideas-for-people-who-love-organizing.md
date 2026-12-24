@@ -70,7 +70,7 @@ products:
   - name: "Brother P-touch PT-D210 Label Maker Bundle (4 Tapes Included)"
     asin: "B09QXZ7ZRD"
     image: "/images/products/brother-ptouch-d210-bundle-1.jpg"
-    note: "For the person who organizes everything. A labeler makes the system stick, since everyone else in the house can finally see where things go back. This is the gift bundle: the same well-reviewed Brother labeler with four tapes included, so it's ready to use as soon as it's unwrapped."
+    note: "For the person who organizes everything. A labeler makes the system stick, since everyone else in the house can finally see where things go back. This is the gift bundle: the same Brother labeler with four tapes included, so it's ready to use as soon as it's unwrapped."
   - name: "Yubico YubiKey 5C NFC Security Key"
     asin: "B08DHL1YDL"
     image: "/images/products/yubikey-5c-nfc-1.jpg"

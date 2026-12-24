@@ -18,7 +18,7 @@ products:
   - name: "DryGuy DX Forced-Air Boot and Glove Dryer"
     asin: "B010A5J5FU"
     image: "/images/products/dryguy-boot-glove-dryer-1.jpg"
-    note: "Wet boots left by the door are still wet in the morning. This dryer blows gently warmed air through four ports, so it dries two pairs of boots, or boots and gloves, at the same time. The maker describes it as whisper-quiet. Sold by Amazon, with more than 11,000 reviews."
+    note: "Wet boots left by the door are still wet in the morning. This dryer blows gently warmed air through four ports, so it dries two pairs of boots, or boots and gloves, at the same time. The maker describes it as whisper-quiet. Sold by Amazon."
   - name: "SUPENUIN Extra-Large Rubber Boot Tray, 48 Inch"
     asin: "B0D1V5W37M"
     image: "/images/products/supenuin-xl-boot-tray-1.jpg"

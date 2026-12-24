@@ -14,31 +14,31 @@ products:
   - name: "Coway Airmega AP-1512HH Mighty"
     asin: "B01728NLRG"
     image: "/images/products/coway-airmega-mighty-1.jpg"
-    note: "Rooms up to about 360 sq ft. The long-running favorite in the mid-size class, with a smoke CADR of 233. Sold by Amazon, 4.6 stars from over 29,000 reviews, shared with its newer Mighty2 version, so some reviews are for that model."
+    note: "Rooms up to about 360 sq ft. The long-running favorite in the mid-size class, with a smoke CADR of 233. Sold by Amazon."
   - name: "LEVOIT Core 400S Smart Air Purifier"
     asin: "B08R794ZMX"
     image: "/images/products/levoit-core-400s-1.jpg"
-    note: "Rooms up to about 360 sq ft. AHAM-verified CADR of 231 for smoke, 240 for dust and 259 for pollen, with app control and an air quality sensor that adjusts the fan. Sold by Amazon, 4.6 stars from over 25,000 reviews, shared across Levoit's Core listings."
+    note: "Rooms up to about 360 sq ft. AHAM-verified CADR of 231 for smoke, 240 for dust and 259 for pollen, with app control and an air quality sensor that adjusts the fan. Sold by Amazon."
   - name: "BLUEAIR Blue Pure 311i Max"
     asin: "B0BN2LZ9JH"
     image: "/images/products/blueair-311i-max-1.jpg"
-    note: "Rooms up to about 387 sq ft, which is Blueair's own recommended room size for a CADR of 250. Note that the Amazon listing quotes several different figures, including far larger coverage; 387 sq ft is the AHAM-based one. A good bedroom pick because it is quiet at its low settings. Sold by Amazon, 4.5 stars from about 2,600 reviews."
+    note: "Rooms up to about 387 sq ft, which is Blueair's own recommended room size for a CADR of 250. Note that the Amazon listing quotes several different figures, including far larger coverage; 387 sq ft is the AHAM-based one. A good bedroom pick because it is quiet at its low settings. Sold by Amazon."
   - name: "WINIX 5530 Air Purifier with App Control"
     asin: "B0GVLNG9DZ"
     image: "/images/products/winix-5530-air-purifier-1.jpg"
-    note: "Rooms up to 392 sq ft, the size it is AHAM Verifide at. The newest version of the Winix 5500-2, a line that has scored well in RTINGS testing, now with app control. Sold by Amazon, 4.6 stars from over 32,000 reviews, most of them for the earlier 5500 versions."
+    note: "Rooms up to 392 sq ft, the size it is AHAM Verifide at. The newest version of the Winix 5500-2, a line that has scored well in RTINGS testing, now with app control. Sold by Amazon."
   - name: "Honeywell HPA300 AllergenPlus HEPA Air Purifier"
     asin: "B07DD9H6YH"
     image: "/images/products/honeywell-hpa300-1.jpg"
-    note: "Rooms up to about 465 sq ft. A smoke CADR of about 300, and one of the simplest machines here: no app, just buttons and four cleaning levels. Sold by Amazon, 4.6 stars from over 31,000 reviews. It's loud on its top setting, which is the price of moving that much air."
+    note: "Rooms up to about 465 sq ft. A smoke CADR of about 300, and one of the simplest machines here: no app, just buttons and four cleaning levels. Sold by Amazon. It's loud on its top setting, which is the price of moving that much air."
   - name: "COWAY Airmega 400 Air Purifier"
     asin: "B01C9RIACG"
     image: "/images/products/coway-airmega-400-1.jpg"
-    note: "Rooms up to about 510 sq ft. Coway's own spec table gives it a CADR of 328 for smoke and dust and 400 for pollen, with two filter sets. The most expensive purifier here and the one built for a living room or an open-plan space. Sold by Amazon, 4.6 stars from about 2,200 reviews."
+    note: "Rooms up to about 510 sq ft. Coway's own spec table gives it a CADR of 328 for smoke and dust and 400 for pollen, with two filter sets. The most expensive purifier here and the one built for a living room or an open-plan space. Sold by Amazon."
   - name: "LEVOIT Core 600S Smart Air Purifier"
     asin: "B09BJMY8HL"
     image: "/images/products/levoit-core-600s-1.jpg"
-    note: "Rooms up to about 600 sq ft, the largest coverage in this guide: a CADR of 391, which Levoit says cleans a 606 sq ft room 4.8 times an hour. Costs less than the Airmega 400 for more air moved. Sold by Amazon, 4.6 stars from the same shared Levoit Core review base as the 400S."
+    note: "Rooms up to about 600 sq ft, the largest coverage in this guide: a CADR of 391, which Levoit says cleans a 606 sq ft room 4.8 times an hour. Costs less than the Airmega 400 for more air moved. Sold by Amazon."
 ---
 
 Air purifier listings on Amazon promise coverage like "up to 1,748 sq ft" for a machine that's really meant for a bedroom. Those numbers aren't false, but they're based on cleaning a room's air once an hour. Industry testing assumes about five times an hour, which means a room roughly one fifth that size.
@@ -67,7 +67,7 @@ A purifier running on its top setting cleans the most air, and it's also at its 
 
 ## Worth being direct about
 
-An air purifier filters particles such as dust, smoke, pollen and pet dander from the air that passes through it. It doesn't fix a source of pollution in the room, and it isn't a medical device. If you're buying one for a health condition, ask your doctor what it can realistically do for you. Replacement filters are an ongoing cost, so check the price and how often the maker says to replace them before you choose a model. Review counts on several of these listings are shared across a family of models, so the star rating isn't specific to the exact version on the page.
+An air purifier filters particles such as dust, smoke, pollen and pet dander from the air that passes through it. It doesn't fix a source of pollution in the room, and it isn't a medical device. If you're buying one for a health condition, ask your doctor what it can realistically do for you. Replacement filters are an ongoing cost, so check the price and how often the maker says to replace them before you choose a model.
 
 ---
 

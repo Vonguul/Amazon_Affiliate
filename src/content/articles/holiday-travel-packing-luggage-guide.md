@@ -14,47 +14,47 @@ products:
   - name: "Travelpro Platinum Elite 21-Inch Carry-On Spinner"
     asin: "B01M8OCCTD"
     image: "/images/products/travelpro-platinum-elite-carry-on-1.jpg"
-    note: "The premium pick and the most expensive item here. Magnetic self-aligning spinner wheels, a handle with four stops, carry handles on three sides and external USB ports (bring your own power bank). Sold by Amazon, 4.5 stars from about 4,700 reviews."
+    note: "The premium pick and the most expensive item here. Magnetic self-aligning spinner wheels, a handle with four stops, carry handles on three sides and external USB ports (bring your own power bank). Sold by Amazon."
   - name: "Samsonite Freeform Hardside Carry-On Spinner"
     asin: "B01M0A3BKH"
     image: "/images/products/samsonite-freeform-carry-on-1.jpg"
-    note: "A textured, scratch-resistant hardshell, about 15 x 10 x 23 inches with wheels, with straps, a divider and a pouch inside. It expands, which adds room but can push it past some airlines' size limits. Sold by Amazon, 4.3 stars from about 19,400 reviews."
+    note: "A textured, scratch-resistant hardshell, about 15 x 10 x 23 inches with wheels, with straps, a divider and a pouch inside. It expands, which adds room but can push it past some airlines' size limits. Sold by Amazon."
   - name: "LEVEL8 Grace 20-Inch Expandable Carry-On"
     asin: "B083PX1TDL"
     image: "/images/products/level8-expandable-carry-on-1.jpg"
-    note: "The pick if you travel with a laptop: a front compartment holds one up to 15.6 inches, separate from your clothes, so it comes out quickly at security. Ships from Amazon, 4.5 stars from about 6,200 reviews."
+    note: "The pick if you travel with a laptop: a front compartment holds one up to 15.6 inches, separate from your clothes, so it comes out quickly at security. Ships from Amazon."
   - name: "Amazon Basics 21-Inch Hardside Carry-On Spinner"
     asin: "B071VG5N9D"
     image: "/images/products/amazon-basics-hardside-carry-on-1.jpg"
-    note: "The value pick and the most-reviewed suitcase here. About 14.8 x 10 x 21.7 inches with wheels, expands by up to 25%, and suits trips of a few days. Sold by Amazon, 4.4 stars from about 62,900 reviews."
+    note: "The value pick. About 14.8 x 10 x 21.7 inches with wheels, expands by up to 25%, and suits trips of a few days. Sold by Amazon."
   - name: "Taygeer 35L Underseat Travel Backpack"
     asin: "B0BFWCZ597"
     image: "/images/products/taygeer-underseat-backpack-1.jpg"
-    note: "A personal item that fits under the seat in front of you, with a separate shoe bag and a wet pocket. Paired with a carry-on, it's often enough for a holiday week. Ships from Amazon, 4.7 stars from about 31,000 reviews."
+    note: "A personal item that fits under the seat in front of you, with a separate shoe bag and a wet pocket. Paired with a carry-on, it's often enough for a holiday week. Ships from Amazon."
   - name: "BAGAIL Packing Cubes, 8-Piece Set"
     asin: "B08S35399Y"
     image: "/images/products/bagail-packing-cubes-8-1.jpg"
-    note: "Cubes in several sizes so each category gets its own: tops, bottoms, underwear, chargers. Water-repellent fabric and two-way zippers. Ships from Amazon, 4.6 stars from about 44,000 reviews."
+    note: "Cubes in several sizes so each category gets its own: tops, bottoms, underwear, chargers. Water-repellent fabric and two-way zippers. Ships from Amazon."
   - name: "BAGSMART Compression Packing Cubes"
     asin: "B08Z7B69TP"
     image: "/images/products/bagsmart-compression-packing-cubes-1.jpg"
-    note: "A second zipper squeezes each cube flatter, for bulky winter clothes. Compression saves space but not weight, so a full bag can still go over the limit. Ships from Amazon, 4.6 stars from about 13,600 reviews."
+    note: "A second zipper squeezes each cube flatter, for bulky winter clothes. Compression saves space but not weight, so a full bag can still go over the limit. Ships from Amazon."
   - name: "BAGSMART Hanging Toiletry Bag"
     asin: "B07SL2RKJK"
     image: "/images/products/bagsmart-hanging-toiletry-bag-1.jpg"
-    note: "Hangs from a hook or towel bar, so a small hotel or guest bathroom counter stays clear. Four zipped compartments and elastic straps that hold bottles upright; comes in two sizes. Ships from Amazon, 4.8 stars from about 65,000 reviews."
+    note: "Hangs from a hook or towel bar, so a small hotel or guest bathroom counter stays clear. Four zipped compartments and elastic straps that hold bottles upright; comes in two sizes. Ships from Amazon."
   - name: "BAGSMART Travel Jewelry Roll"
     asin: "B07ZHC51DX"
     image: "/images/products/bagsmart-travel-jewelry-roll-1.jpg"
-    note: "About 5.5 x 6 inches, with a ring band, an earring panel, a necklace strap and two zip pockets, so chains don't tangle in transit. For home storage, see our jewelry organization ideas. Ships from Amazon, 4.7 stars from about 14,500 reviews."
+    note: "About 5.5 x 6 inches, with a ring band, an earring panel, a necklace strap and two zip pockets, so chains don't tangle in transit. For home storage, see our jewelry organization ideas. Ships from Amazon."
   - name: "Etekcity Digital Luggage Scale"
     asin: "B082LYC2TN"
     image: "/images/products/etekcity-luggage-scale-1.jpg"
-    note: "Weigh the bag at home before the airport does. It hangs from the handle, reads up to 110 lb, and fits in a pocket for the trip back, when gifts make bags heavier. Sold by Amazon, 4.7 stars from about 71,000 reviews."
+    note: "Weigh the bag at home before the airport does. It hangs from the handle, reads up to 110 lb, and fits in a pocket for the trip back, when gifts make bags heavier. Sold by Amazon."
   - name: "Apple AirTag (2nd Generation), 4-Pack"
     asin: "B0GJTXVN9Z"
     image: "/images/products/apple-airtag-2nd-gen-4pack-1.jpg"
-    note: "Drop one in each bag and see where it is in the Find My app. It needs an iPhone or iPad to set up, and it shows where a bag is, which isn't the same as getting it back. Sold by Amazon, 4.6 stars from about 12,200 reviews."
+    note: "Drop one in each bag and see where it is in the Find My app. It needs an iPhone or iPad to set up, and it shows where a bag is, which isn't the same as getting it back. Sold by Amazon."
 ---
 
 Holiday trips are short, busy and full of gifts going one way or the other. That makes them the trips where checked bags cost the most time and money. The aim here is a carry-on and a personal item that hold a week, packed so you can find things, and weighed before you leave.
@@ -87,7 +87,7 @@ Packing cubes don't make clothes smaller (compression cubes do, a bit). What the
 
 ## Worth being direct about
 
-Suitcase dimensions and capacity are the makers' figures, and listings that say "fits most airlines" can't know your airline's current rules. Compression cubes save space, not weight. An AirTag shows a bag's location; the airline still has to return it. Ratings for some suitcases are shared across sizes and colors on the same listing. Check carry-on limits again before each trip, since airlines change them.
+Suitcase dimensions and capacity are the makers' figures, and listings that say "fits most airlines" can't know your airline's current rules. Compression cubes save space, not weight. An AirTag shows a bag's location; the airline still has to return it. Check carry-on limits again before each trip, since airlines change them.
 
 ---
 

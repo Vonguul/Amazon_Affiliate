@@ -32,7 +32,7 @@ products:
   - name: "Sterilite Wheeled Latching Box, 56 Qt (4-Pack)"
     asin: "B01MRZE720"
     image: "/images/products/sterilite-wheeled-latch-box-1.jpg"
-    note: "Same idea as the wheeled bins above, with a latching lid and a long record: the listing has over 14,000 reviews at 4.6 stars. The clear body shows what's inside, and the latches keep the lid shut and dust out. It's about 7 inches tall, so check your clearance first."
+    note: "Same idea as the wheeled bins above, with a latching lid. The clear body shows what's inside, and the latches keep the lid shut and dust out. It's about 7 inches tall, so check your clearance first."
 ---
 
 The space under a bed is often the single largest unused storage area in a bedroom, and it stays unused for a predictable set of reasons: bins are a hassle to drag out, the bed doesn't sit high enough to fit anything, or whatever gets shoved under there becomes impossible to find again. The six fixes below solve those specific problems instead of just adding another box to slide under and forget about.

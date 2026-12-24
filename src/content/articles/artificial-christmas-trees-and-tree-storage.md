@@ -14,31 +14,31 @@ products:
   - name: "Balsam Hill Classic Blue Spruce, 7.5 ft, Unlit"
     asin: "B002PF3P5U"
     image: "/images/products/balsam-hill-blue-spruce-7ft-1.jpg"
-    note: "The premium pick and the most expensive tree here. Over 2,960 branch tips, hinged branches that set up without tools, a stand with rubber feet, gloves for shaping, and a storage bag included. It ships compressed and needs fluffing section by section. Sold by Balsam Hill, 4.4 stars from about 2,200 reviews, shared with the other sizes of the same tree."
+    note: "The premium pick and the most expensive tree here. Over 2,960 branch tips, hinged branches that set up without tools, a stand with rubber feet, gloves for shaping, and a storage bag included. It ships compressed and needs fluffing section by section. Sold by Balsam Hill."
   - name: "Puleo International 7.5 ft Pre-Lit Aspen Fir"
     asin: "B01N3QFZHR"
     image: "/images/products/puleo-aspen-fir-prelit-1.jpg"
-    note: "A full pre-lit tree with 700 clear lights, wired so the rest stay lit if one bulb fails, plus hinged branches and letter-coded sections. Puleo describes itself as America's oldest Christmas tree brand. Sold by Amazon, 4.3 stars from about 4,900 reviews, which is the lowest rating here."
+    note: "A full pre-lit tree with 700 clear lights, wired so the rest stay lit if one bulb fails, plus hinged branches and letter-coded sections. Puleo describes itself as America's oldest Christmas tree brand. Sold by Amazon."
   - name: "Puleo International 7.5 ft Pre-Lit Fraser Fir Pencil Tree"
     asin: "B01M7MCI58"
     image: "/images/products/puleo-fraser-fir-pencil-1.jpg"
-    note: "The small-space pick: full height, narrow footprint. A pencil tree fits a corner or beside a sofa where a full tree would block a walkway. 350 clear lights and the same hinged, letter-coded build as the Aspen Fir. Sold by Amazon, 4.4 stars from about 3,000 reviews."
+    note: "The small-space pick: full height, narrow footprint. A pencil tree fits a corner or beside a sofa where a full tree would block a walkway. 350 clear lights and the same hinged, letter-coded build as the Aspen Fir. Sold by Amazon."
   - name: "Best Choice Products 7.5 ft Unlit Spruce"
     asin: "B01L9X99GC"
     image: "/images/products/best-choice-unlit-spruce-tree-1.jpg"
-    note: "The value pick: 1,346 tips on a metal stand, assembled in three stacked sections. About 52 inches across and 90 inches tall including the stand, per the listing. Unlit, so it takes whatever lights you already own. 4.6 stars from about 16,000 reviews, shared across its sizes, which run from 4.5 to 12 ft."
+    note: "The value pick: 1,346 tips on a metal stand, assembled in three stacked sections. About 52 inches across and 90 inches tall including the stand, per the listing. Unlit, so it takes whatever lights you already own. Its sizes run from 4.5 to 12 ft."
   - name: "Yaheetech 7.5 ft Pre-Lit Tree, 550 Warm White Lights"
     asin: "B08KH6WTZB"
     image: "/images/products/yaheetech-prelit-tree-1.jpg"
-    note: "The value pre-lit pick, with lights fitted before assembly, a metal trunk and stand, and capped feet that protect floors. Sold by the maker, 4.5 stars from about 2,900 reviews."
+    note: "The value pre-lit pick, with lights fitted before assembly, a metal trunk and stand, and capped feet that protect floors. Sold by the maker."
   - name: "Elf Stor Upright Christmas Tree Storage Bag, 95 in"
     asin: "B078SGYFZ2"
     image: "/images/products/elf-stor-upright-tree-bag-1.jpg"
-    note: "Stores a tree up to 9 ft assembled and standing, even with decorations on. Slip it over the top, zip the full-length zipper and pull the cinch cord at the base. Woven polypropylene that folds flat when empty. Sold by Amazon, 4.5 stars from about 2,800 reviews."
+    note: "Stores a tree up to 9 ft assembled and standing, even with decorations on. Slip it over the top, zip the full-length zipper and pull the cinch cord at the base. Woven polypropylene that folds flat when empty. Sold by Amazon."
   - name: "ProPik Rolling Christmas Tree Storage Bag, 9 ft"
     asin: "B07TYTSSHH"
     image: "/images/products/propik-rolling-tree-bag-1.jpg"
-    note: "For a tree you take apart: a duffel-style bag on three wheels, about 60 x 28 x 16.5 inches, for a disassembled tree up to 9 ft, with reinforced handles and a label pocket. It's soft-sided, not a hard box. Ships from Amazon, 4.5 stars from about 2,300 reviews."
+    note: "For a tree you take apart: a duffel-style bag on three wheels, about 60 x 28 x 16.5 inches, for a disassembled tree up to 9 ft, with reinforced handles and a label pocket. It's soft-sided, not a hard box. Ships from Amazon."
 ---
 
 A good artificial tree is a ten-year purchase, so the two decisions that matter are made before you buy: whether you want it pre-lit, and where it will live for the other eleven months.
@@ -70,7 +70,7 @@ Your ornaments, lights and wreaths need storage too: see our [holiday and season
 
 ## Worth being direct about
 
-Review counts for the Balsam Hill and Best Choice trees are shared across every size of the same model, so the rating isn't specific to the 7.5-ft version. Puleo's Aspen Fir sits at 4.3 stars, the lowest here. Light counts and tip counts are the makers' figures. Holiday stock moves quickly, so if one size or color is gone, check the others on the same listing.
+Light counts and tip counts are the makers' figures. Holiday stock moves quickly, so if one size or color is gone, check the others on the same listing.
 
 ---
 

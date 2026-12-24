@@ -32,7 +32,7 @@ products:
   - name: "OXO Good Grips GreenSaver Herb Keeper, 1.8 Qt"
     asin: "B073SHH2TZ"
     image: "/images/products/oxo-greensaver-herb-keeper-1.jpg"
-    note: "Fresh herbs are what most often wilt in a fridge drawer. A basket lets air circulate all around them, and the lid holds humidity. Fill the bottom with a little water and it fits in a fridge door. It also works for berries. The rating is a notch below the others here, at 4.3 stars."
+    note: "Fresh herbs are what most often wilt in a fridge drawer. A basket lets air circulate all around them, and the lid holds humidity. Fill the bottom with a little water and it fits in a fridge door. It also works for berries."
 ---
 
 A refrigerator doesn't start out messy — it starts as a set of flat shelves with nothing to stop food from sliding into one pile the moment a few things get pushed around. Produce rolls to the back, eggs get crushed under heavier items, and condiments disappear behind whatever was put in front of them last. The six fixes below give shelves actual structure instead of leaving everything to slide around on its own.

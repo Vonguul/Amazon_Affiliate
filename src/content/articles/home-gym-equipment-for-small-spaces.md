@@ -14,31 +14,31 @@ products:
   - name: "PowerBlock Elite EXP Adjustable Dumbbells, 5 to 50 lb, Pair"
     asin: "B00A21NRNO"
     image: "/images/products/powerblock-elite-exp-1.jpg"
-    note: "The lead pick and the most compact: each dumbbell is about 12 x 7 x 7 inches and adjusts from 5 to 50 lb in 16 steps with a magnetic pin, replacing what PowerBlock says are 16 pairs of fixed dumbbells. Expansion kits take it to 70 or 90 lb later. 5-year residential warranty. Sold by Amazon, 4.6 stars from about 2,700 reviews."
+    note: "The lead pick and the most compact: each dumbbell is about 12 x 7 x 7 inches and adjusts from 5 to 50 lb in 16 steps with a magnetic pin, replacing what PowerBlock says are 16 pairs of fixed dumbbells. Expansion kits take it to 70 or 90 lb later. 5-year residential warranty. Sold by Amazon."
   - name: "NordicTrack 55 lb Select-a-Weight Dumbbell Pair"
     asin: "B08BDD6GPC"
     image: "/images/products/nordictrack-select-a-weight-1.jpg"
-    note: "A dial-style alternative that adjusts in 2.5, 5 and 10 lb steps up to 55 lb, and comes with molded storage trays marked with each weight. Sold by Amazon, 4.5 stars from about 2,000 reviews."
+    note: "A dial-style alternative that adjusts in 2.5, 5 and 10 lb steps up to 55 lb, and comes with molded storage trays marked with each weight. Sold by Amazon."
   - name: "Amazon Basics Adjustable Dumbbell Set with Case, 38 lb"
     asin: "B071WSFSGC"
     image: "/images/products/amazon-basics-adjustable-dumbbells-1.jpg"
-    note: "The budget way in: two handles, plates and threaded collars, 38 lb total, in a carry case that slides under a bed or sofa. Changing weight means unscrewing collars, which is slower than a dial or pin. Sold by Amazon, 4.6 stars from over 10,000 reviews."
+    note: "The budget way in: two handles, plates and threaded collars, 38 lb total, in a carry case that slides under a bed or sofa. Changing weight means unscrewing collars, which is slower than a dial or pin. Sold by Amazon."
   - name: "FLYBIRD WB5 Adjustable Weight Bench"
     asin: "B07DNYSJ8W"
     image: "/images/products/flybird-wb5-bench-1.jpg"
-    note: "The bench pick: ASTM-certified to 800 lb, adjusts from a -30° decline to upright, folds for storage and weighs 28.5 lb. Ships from Amazon, 4.5 stars from over 26,000 reviews."
+    note: "The bench pick: ASTM-certified to 800 lb, adjusts from a -30° decline to upright, folds for storage and weighs 28.5 lb. Ships from Amazon."
   - name: "YOLEO Adjustable Weight Bench"
     asin: "B099JZT1WR"
     image: "/images/products/yoleo-weight-bench-1.jpg"
-    note: "The easiest bench to put away: it arrives almost fully assembled, folds with two pins to about 31.5 x 12.6 x 13 inches and has a carry handle, so it fits under a bed or behind a sofa. ASTM-certified to 827 lb, max user weight 330 lb. Ships from Amazon, 4.6 stars from about 9,700 reviews."
+    note: "The easiest bench to put away: it arrives almost fully assembled, folds with two pins to about 31.5 x 12.6 x 13 inches and has a carry handle, so it fits under a bed or behind a sofa. ASTM-certified to 827 lb, max user weight 330 lb. Ships from Amazon."
   - name: "UREVO Smart Walking Pad with 11% Incline"
     asin: "B0HH9KHJR9"
     image: "/images/products/urevo-walking-pad-1.jpg"
-    note: "For walking under a standing desk or while watching TV. It folds in one motion, weighs 44 lb and has transport wheels; walking mode runs 0.6 to 4 mph and running mode up to 6.2 mph. It syncs with Apple Health and Google Fit. Sold by Amazon, 4.5 stars from about 3,400 reviews."
+    note: "For walking under a standing desk or while watching TV. It folds in one motion, weighs 44 lb and has transport wheels; walking mode runs 0.6 to 4 mph and running mode up to 6.2 mph. It syncs with Apple Health and Google Fit. Sold by Amazon."
   - name: "Sunny Health & Fitness Auto-Incline Treadmill"
     asin: "B0CR6WB19J"
     image: "/images/products/sunny-auto-incline-treadmill-1.jpg"
-    note: "The full treadmill and the most expensive item here: it arrives fully assembled and folds for storage, with a 20 x 53 inch running surface, a 2.5 HP brushless motor up to 10 mph and auto incline up to 15%. Sold by Amazon, 4.4 stars from about 6,400 reviews. Only 15 were left in stock when checked."
+    note: "The full treadmill and the most expensive item here: it arrives fully assembled and folds for storage, with a 20 x 53 inch running surface, a 2.5 HP brushless motor up to 10 mph and auto incline up to 15%. Sold by Amazon."
 ---
 
 In a room that's also a living room, a home office or a spare bedroom, the best equipment is the kind that disappears when you're done. That rules out most of what fills a commercial gym, and it points to three things: adjustable dumbbells, a bench that folds, and, if you want cardio, something that rolls away.
@@ -53,7 +53,7 @@ The PowerBlock is the most compact and changes weight with a pin. The NordicTrac
 
 ## A bench that folds
 
-A bench turns dumbbells into a full routine: presses, rows, step-ups, seated work. Both benches here adjust from decline to upright and fold. The FLYBIRD is the most-reviewed and has more angle settings; the YOLEO folds smaller, arrives ready to use and fits under a bed.
+A bench turns dumbbells into a full routine: presses, rows, step-ups, seated work. Both benches here adjust from decline to upright and fold. The FLYBIRD has more angle settings; the YOLEO folds smaller, arrives ready to use and fits under a bed.
 
 ## Cardio: a walking pad or a real treadmill
 
