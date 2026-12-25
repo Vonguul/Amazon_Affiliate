@@ -1150,3 +1150,21 @@ Next oldest Picks TikToks: small bedroom closet (2026-12-01), then the 2026-12-0
 | Vonguul Movement theme 7 (not an article) | "From a negative place, that the people made great." | posted 2026-12-24 | movement-ai (AI label on) |
 | garage-organization-ideas.md | "Four bikes, almost no floor. Hang them flat on the wall." | posted 2026-12-24 | motion-plain |
 | small-pantry-organization-ideas.md | "Short cans, tall shelf? A riser doubles the surface." | posted 2026-12-24 | motion-plain |
+
+## Daily round 2026-12-25 (Friday: repeats, oldest TikTok first: small bedroom closet, then the 2026-12-02 round)
+
+Scheduled 1:00 PM run. 5 posts: 3 Picks + 2 Clarity (Clarity's 2 are in `../vonguul-clarity/TIKTOK-POSTS.md`). **No info post today:** INFO-POSTS.md
+still has no verified topics, so a regular video took its slot. **No voiceovers today:** ElevenLabs still showed 1,087 credits left at 1:15 PM, although
+its own reset time was 1:08 PM, so every video carries the music bed only. Picks videos rendered `--bg none` (motion-plain, AI switch seen off under "Show
+more" before each post). No TikTok sound added, Now / Everyone. The old "A video you were editing wasn't saved" banner was left alone. The first entryway
+`file_upload` lost its connection and had not landed; a second try worked. Description innerText read back before every post (all 5 hashtags kept). Post
+button at (364,702) after scrolling. All 5 listed once in TikTok Studio's content list as "Everyone" (Posts 603, Drafts 0). Account confirmed as
+@offbahrvonguul (passport account-info username).
+Next oldest Picks TikToks: kids' toy room (2026-11-20, missed by the December rotation), then the 2026-12-03 round (home office upgrade, espresso, robot
+vacuum) onward (Thanksgiving still skipped).
+
+| Article | Title (first line) | Status | Format |
+|---|---|---|---|
+| kitchen-counter-organization-ideas.md | "Cutting boards leaning on the backsplash? Stand them in a rack." | posted 2026-12-25 | motion-plain |
+| entryway-organization-ideas.md | "Make putting shoes away as fast as kicking them off." | posted 2026-12-25 | motion-plain |
+| small-bedroom-closet-organization-ideas.md | "Still digging through a pile on the closet floor?" | posted 2026-12-25 | motion-plain |

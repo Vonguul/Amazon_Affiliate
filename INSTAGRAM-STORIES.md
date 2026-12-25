@@ -1237,3 +1237,14 @@ yesterday's expired (Movement, humidifiers, astral projection, travel, numerolog
 | holiday-hosting-seating-serving-storage.md | posted 2026-12-24 (repeat) | "Seat six to eight" | still (motion last frame) |
 
 **Never had a Story yet (0).** Next oldest: the 2026-12-05 round (guest room, Thanksgiving (out of season), holiday baking) onward.
+
+## Daily round 2026-12-25 (reduced quota: 1 Story, same article as the Threads post)
+
+Scheduled 1:00 PM run. Still rendered `--bg none`. Share to set to `offbahr` only (combobox text read before upload and before Share). Same coordinates as
+12-24; the upload landed first time. Link value confirmed by reading the input. Opened and checked on instagram.com/stories/offbahr/.
+
+| Article | Posted | Link sticker text | Format |
+|---|---|---|---|
+| home-gym-equipment-for-small-spaces.md | posted 2026-12-25 (repeat) | "Pin, dial or screw-on?" | still (motion last frame) |
+
+**Never had a Story yet (0).** Stories now follow the day's Threads article.

@@ -936,3 +936,15 @@ today, from another session on the owner's OK; not part of this routine.
 | artificial-christmas-trees-and-tree-storage.md | linked, fresh angle: decide on storage before the tree comes down; the cardboard box rarely survives a second year; an upright bag skips assembly and most of the fluffing, a wheeled duffel holds it in pieces | Christmas Tree | 2026-12-24 |
 
 **Still never on Threads (0).** Next oldest Picks threads: home gym equipment (2026-11-23), then the 2026-11-24 round onward.
+
+## Daily round 2026-12-25 (reduced quota: 1 post)
+
+First day of the reduced quota (1 Threads post a day). Scheduled 1:00 PM run (Friday, no Movement post). Linked (`?src=threads`), under 400 characters.
+Composer focus confirmed as "Empty text field"; topic "+" at (661,161); text and topic checked on a screenshot before Post. Verified once on the @offbahr
+profile.
+
+| Article | Type | Topic | Posted |
+|---|---|---|---|
+| home-gym-equipment-for-small-spaces.md | linked, fresh angle: check how adjustable dumbbells change weight; a pin or dial saves unscrewing collars, screw-on plates are slower but fine for a few exercises at fixed weights | Home Gym | 2026-12-25 |
+
+**Still never on Threads (0).** The next article post is Clarity's turn (Kabbalah, 2026-12-02). Next oldest Picks threads: the 2026-11-24 round onward.
