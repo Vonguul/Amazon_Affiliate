@@ -25,12 +25,18 @@ The December analytics showed that about 19 posts a day brought almost no visits
 
 | Platform | Per day |
 |---|---|
-| TikTok | 5 videos, unchanged (including the Tue/Thu/Sat Movement video and the Mon/Wed/Fri informational post) |
+| TikTok | 2 article videos on topics people search for (owner decision 2026-12-25, see below), plus the Tue/Thu/Sat Movement video. The Mon/Wed/Fri informational post, when one is ready, takes one of the 2 |
 | Threads | 1 post. Tue/Thu/Sat: the Movement post is that one. Other days: one article post, Picks and Clarity in turn |
 | Instagram Stories | 1 Story. Tue/Thu/Sat: the Movement Story is that one. Other days: one article Story, for the same article as the Threads post |
 | Pinterest | None. Don't open Pinterest, and don't pin the informational posts. Existing pins stay up |
 | Discord #movement | Tue/Thu/Sat, unchanged |
 
+- **TikTok topics (owner decision 2026-12-25):** 23% of TikTok views come from search, so pick articles that match what people type.
+  - One Clarity and one Picks video a day. Clarity: pendulums, enneagram, runes, tarot for beginners, birth charts. Picks: closets, shelves, small spaces, kitchen counters.
+  - Once a week, on Monday, open TikTok Studio > Analytics (last 7 days) and read "Search queries". Prefer articles that answer those searches, and add new topics here.
+  - Put the searched words in the first line of the caption and in the headline on the video, in plain words ("How to use a pendulum: ...").
+  - Never repeat an article within 14 days. If a searched topic has no article, note it in the report as a topic to write.
+  - The first Picks and first Clarity video still get the voiceover, so both do when credits allow.
 - **Ideas posts, Dec 27 to Jan 6 (owner-approved 2026-12-25):** on six dates the Threads post comes from `vonguul-picks/IDEAS-POSTS.md` instead of an article. Check that file every day until its log is full.
 - Pick the day's article by the usual order (never posted first, then the oldest), and choose the angle most useful to a reader.
 - No Pinterest also means no PIN-BATCH files and no Pinterest account switching.
