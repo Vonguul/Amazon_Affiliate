@@ -31,6 +31,7 @@ The December analytics showed that about 19 posts a day brought almost no visits
 | Pinterest | None. Don't open Pinterest, and don't pin the informational posts. Existing pins stay up |
 | Discord #movement | Tue/Thu/Sat, unchanged |
 
+- **Ideas posts, Dec 27 to Jan 6 (owner-approved 2026-12-25):** on six dates the Threads post comes from `vonguul-picks/IDEAS-POSTS.md` instead of an article. Check that file every day until its log is full.
 - Pick the day's article by the usual order (never posted first, then the oldest), and choose the angle most useful to a reader.
 - No Pinterest also means no PIN-BATCH files and no Pinterest account switching.
 - Don't report unpinned articles or the Threads and Stories backlog as work that is owed.
@@ -87,7 +88,7 @@ The December analytics showed that about 19 posts a day brought almost no visits
 - Links: Picks Threads `?src=threads`; Clarity Threads `?src=instagram`; every Story link
   sticker `?src=instagram`. Format: `https://<site>/articles/<slug>/?src=...`
 - Do not post Support Vonguul posts, replies, DMs or anything else. Those need the user's approval.
-  The only exception is the Tue/Thu/Sat Movement post from `MOVEMENT-POSTS.md` (quota item 5).
+  The only exceptions are the Tue/Thu/Sat Movement post from `MOVEMENT-POSTS.md` (quota item 5) and the dated posts in `IDEAS-POSTS.md`.
 
 ## Videos (since 2026-10-25: TikTok and Pinterest use motion videos; Stories use the video's still last frame, since 2026-10-26)
 
