@@ -38,6 +38,10 @@ The December analytics showed that about 19 posts a day brought almost no visits
   - Never repeat an article within 14 days. If a searched topic has no article, note it in the report as a topic to write.
   - The first Picks and first Clarity video still get the voiceover, so both do when credits allow.
 - **Ideas posts, Dec 27 to Jan 6 (owner-approved 2026-12-25):** on six dates the Threads post comes from `vonguul-picks/IDEAS-POSTS.md` instead of an article. Check that file every day until its log is full.
+- **"Where's your line?" Fridays (owner-approved 2026-12-26):** on 2027-01-08, 01-15, 01-22, 01-29, 02-05 and 02-12, the task `vonguul-wheres-your-line`
+  posts that day's Threads post, Instagram Story and one TikTok before this routine runs. On those six dates post only **1** article video on TikTok, and no Threads post
+  and no Story of your own. If `C:\Users\laker\Documents\Vonguul Promo\2026-12-26 wheres-your-line\POSTED.md` has no row for today, say so in the report and still don't
+  post them yourself.
 - Pick the day's article by the usual order (never posted first, then the oldest), and choose the angle most useful to a reader.
 - No Pinterest also means no PIN-BATCH files and no Pinterest account switching.
 - Don't report unpinned articles or the Threads and Stories backlog as work that is owed.
