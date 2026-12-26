@@ -1168,3 +1168,17 @@ vacuum) onward (Thanksgiving still skipped).
 | kitchen-counter-organization-ideas.md | "Cutting boards leaning on the backsplash? Stand them in a rack." | posted 2026-12-25 | motion-plain |
 | entryway-organization-ideas.md | "Make putting shoes away as fast as kicking them off." | posted 2026-12-25 | motion-plain |
 | small-bedroom-closet-organization-ideas.md | "Still digging through a pile on the closet floor?" | posted 2026-12-25 | motion-plain |
+
+## Daily round 2026-12-26 (Saturday, reduced quota: Movement video + 1 Picks + 1 Clarity, searched topics)
+
+Scheduled 1:00 PM run. 3 posts: the Movement video (theme 8, AI-generated content ON, seen on before posting) + 1 Picks + 1 Clarity (in
+`../vonguul-clarity/TIKTOK-POSTS.md`). First round picked by what people search for (small spaces, birth charts), with the searched words first in the
+caption and headline. **Voiceovers are back:** ElevenLabs had 24,845 credits left before the run and 24,689 after (Picks "Arthur" 79, Clarity "Dallin" 77).
+Picks video rendered `--bg none` (AI switch seen off before posting). No TikTok sound added, Now / Everyone. No pop-ups; every `file_upload` landed first
+time (file input `ref_99`). Description innerText read back before every post (all 5 hashtags kept). All 3 listed once in TikTok Studio's content list
+(Posts 608, Drafts 0). Account confirmed as @offbahrvonguul (passport account-info username).
+
+| Article | Title (first line) | Status | Format |
+|---|---|---|---|
+| Vonguul Movement theme 8 (not an article) | "Hear first when testing opens." | posted 2026-12-26 | movement-ai (AI label on) |
+| small-bathroom-storage-ideas.md | "Small bathroom storage: start under the sink." | posted 2026-12-26 | motion-plain+voice |
