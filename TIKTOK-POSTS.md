@@ -1182,3 +1182,15 @@ time (file input `ref_99`). Description innerText read back before every post (a
 |---|---|---|---|
 | Vonguul Movement theme 8 (not an article) | "Hear first when testing opens." | posted 2026-12-26 | movement-ai (AI label on) |
 | small-bathroom-storage-ideas.md | "Small bathroom storage: start under the sink." | posted 2026-12-26 | motion-plain+voice |
+
+## Daily round 2026-12-27 (Sunday, reduced quota: 1 Picks + 1 Clarity, searched topics)
+
+Scheduled 1:00 PM run. 2 posts: 1 Picks (linen closet, searched topic: closets) + 1 Clarity (in `../vonguul-clarity/TIKTOK-POSTS.md`). ElevenLabs had 24,655
+credits left before the run; the two voiceovers cost 162 (Picks "Arthur" 84, Clarity "Dallin" 78). Picks video 13.3 s, rendered `--bg none` (AI switch seen
+off under "Show more" before posting). No TikTok sound added, Now / Everyone. No pop-ups; both uploads landed first time (file input `ref_99`, "Show more"
+`ref_201`). Description innerText read back before both posts (all 5 hashtags kept). Both listed once in TikTok Studio's content list. Account confirmed as
+@offbahrvonguul (passport account-info username).
+
+| Article | Title (first line) | Status | Format |
+|---|---|---|---|
+| linen-closet-organization-ideas.md | "How to organize a linen closet so the towel stacks don't topple." | posted 2026-12-27 | motion-plain+voice |

@@ -14,7 +14,7 @@ run as usual, and the Story uses the article that would have been next in line.
 
 | Date due | Read | Posted | Link |
 |---|---|---|---|
-| 2026-12-27 (Sun) | golden-rule |  |  |
+| 2026-12-27 (Sun) | golden-rule | 2026-12-27 | https://www.threads.com/@offbahr/post/DhdpVJEkhGJ |
 | 2026-12-28 (Mon) | why-i-started-vonguul |  |  |
 | 2026-12-30 (Wed) | culture-not-just-a-community |  |  |
 | 2027-01-01 (Fri) | mindset-not-demographics |  |  |
