@@ -34,6 +34,7 @@ The December analytics showed that about 19 posts a day brought almost no visits
 - **TikTok topics (owner decision 2026-12-25):** 23% of TikTok views come from search, so pick articles that match what people type.
   - One Clarity and one Picks video a day. Clarity: pendulums, enneagram, runes, tarot for beginners, birth charts. Picks: closets, shelves, small spaces, kitchen counters.
   - Once a week, on Monday, open TikTok Studio > Analytics (last 7 days) and read "Search queries". Prefer articles that answer those searches, and add new topics here.
+    Added 2026-12-28: baking sheet holders (Picks), Kabbalah (Clarity).
   - Put the searched words in the first line of the caption and in the headline on the video, in plain words ("How to use a pendulum: ...").
   - Never repeat an article within 14 days. If a searched topic has no article, note it in the report as a topic to write.
   - The first Picks and first Clarity video still get the voiceover, so both do when credits allow.

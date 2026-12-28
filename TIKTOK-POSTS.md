@@ -1194,3 +1194,17 @@ off under "Show more" before posting). No TikTok sound added, Now / Everyone. No
 | Article | Title (first line) | Status | Format |
 |---|---|---|---|
 | linen-closet-organization-ideas.md | "How to organize a linen closet so the towel stacks don't topple." | posted 2026-12-27 | motion-plain+voice |
+
+## Daily round 2026-12-28 (Monday, reduced quota: 1 Picks + 1 Clarity, searched topics)
+
+Scheduled 1:00 PM run. 2 posts: 1 Picks (baking sheets, searched topic) + 1 Clarity (in `../vonguul-clarity/TIKTOK-POSTS.md`). No informational post
+(queue empty). **Weekly search check (last 7 days, 1.4K views, 19.4% from search):** "dom's closet shelf solution" 18%, "pendulum" 6.2%, "Rune Symbols"
+4.1%, "pull out baking sheet holder" 2.1%, "kabbalah" 1.5%. ElevenLabs had 24,493 credits left before the run and 24,338 after (Picks "Arthur" 79,
+Clarity "Dallin" 76). Picks video 11.2 s, rendered `--bg none` (AI switch seen off under "Show more" before posting). No TikTok sound added, Now /
+Everyone. No pop-ups; both uploads landed first time (file input `ref_90`, "Show more" `ref_191`). The old "A video you were editing wasn't saved" banner
+was opened once to see what it holds (still the `sample-humidifier` test clip); not posted or discarded, and the uploads were done in a new tab. Description
+innerText read back before both posts (all 5 hashtags kept). Both listed once in TikTok Studio's content list. Account confirmed as @offbahrvonguul.
+
+| Article | Title (first line) | Status | Format |
+|---|---|---|---|
+| baking-supplies-bakeware-organization-ideas.md | "Need a baking sheet holder? Stand your pans up, don't stack them." | posted 2026-12-28 | motion-plain+voice |

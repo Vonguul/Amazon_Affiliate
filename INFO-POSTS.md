@@ -43,3 +43,4 @@ Format value: `info-ai`.
 2026-12-21 (Mon): skipped, queue still empty and ElevenLabs still under the floor (1,157 left); a regular video and a regular pin took the slots.
 2026-12-23 (Wed): skipped, queue still empty and ElevenLabs still under the floor (1,087 left); a regular video and a regular pin took the slots.
 2026-12-25 (Fri): skipped, queue still empty and ElevenLabs still under the floor (1,087 left at 1:15 PM); a regular video took the slot.
+2026-12-28 (Mon): skipped, queue still empty (ElevenLabs is above the floor again, 24,493 left before the run); a regular video took the slot.

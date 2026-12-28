@@ -1248,3 +1248,17 @@ Scheduled 1:00 PM run. Still rendered `--bg none`. Share to set to `offbahr` onl
 | home-gym-equipment-for-small-spaces.md | posted 2026-12-25 (repeat) | "Pin, dial or screw-on?" | still (motion last frame) |
 
 **Never had a Story yet (0).** Stories now follow the day's Threads article.
+
+## Daily round 2026-12-28 (reduced quota: 1 Story)
+
+Scheduled 1:00 PM run. The Threads post came from `IDEAS-POSTS.md`, so the Story is a Picks article (Clarity had yesterday's): spice rack, the first in the
+Threads order without a Story in the last two weeks apart from seasonal ones. Still rendered `--bg none`. Share to set to `offbahr` only (combobox text read
+before upload and before Share). After clicking "Link" at (628,213) the link panel did not open by itself; the next click added an emoji sticker, which was
+removed before sharing. Clicking the "Link" sticker on the preview (1048,402) opens the panel: take a screenshot before clicking into its fields. Link and
+sticker values confirmed by reading the inputs. Opened and checked on instagram.com/stories/offbahr/ (the only live segment).
+
+| Article | Posted | Link sticker text | Format |
+|---|---|---|---|
+| spice-rack-organization-ideas.md | posted 2026-12-28 (repeat) | "Stop the sliding jars" | still (motion last frame) |
+
+**Never had a Story yet (0).**
