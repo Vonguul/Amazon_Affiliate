@@ -1,3 +1,5 @@
+> **CLOSED 2026-12-29.** Amazon closed the affiliate account. No new topics, proposals, product research or articles, for either site, unless the owner says so.
+
 # Content pipeline (both sites)
 
 One list of article topics from idea to live, so there is always researched material waiting for the

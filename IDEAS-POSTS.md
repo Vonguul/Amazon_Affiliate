@@ -1,14 +1,13 @@
 # Ideas posts (Threads, @offbahr)
 
 Owner-approved 2026-12-25: six Threads posts, one per short read on vonguul.com/ideas, on the dates below. On each date
-the post **replaces that day's article post on Threads**. Nothing else changes: that day's Instagram Story and TikToks
-run as usual, and the Story uses the article that would have been next in line.
+this is the only thing the social task posts (article posts stopped on 2026-12-29).
 
 - Post the text exactly as written, line breaks included. Don't add hashtags, images, replies or extra links.
 - Topic: `Community`. Follow the Threads procedure in tools/social/DAILY-ROUTINE.md.
 - Post each one once. Check the log below and the live profile first. If a date was missed (for example, the PC was off),
   post it in the next free slot that isn't Tuesday, Thursday or Saturday, one a day, in this order.
-- After posting, fill in the log. When all six are logged, go back to article posts.
+- After posting, fill in the log. When all six are logged, this file is finished.
 
 ## Log
 

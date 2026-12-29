@@ -1,8 +1,8 @@
 # Vonguul Movement posts (Threads, @offbahr)
 
 Owner-approved 2026-12-09: two or three Movement posts a week from the owner's own Threads account,
-each pointing to https://vonguul.com, to grow the Vonguul newsletter list. Posted by the daily
-social routine on **Tuesday, Thursday and Saturday** (one post each), on top of the Picks/Clarity quota.
+each pointing to https://vonguul.com, to grow the Vonguul newsletter list. Posted by the task
+`vonguul-daily-social` ("Vonguul Movement posts") on **Tuesday, Thursday and Saturday** (one post each).
 
 ## Rules
 
@@ -14,6 +14,7 @@ social routine on **Tuesday, Thursday and Saturday** (one post each), on top of 
   Use a fresh angle each time (a different sentence from the theme, or a question to the reader).
 - Threads topic: `Community`.
 - NEVER post about:
+  - Vonguul Picks, Vonguul Clarity, Amazon, product guides or shopping links (stopped by the owner, 2026-12-29);
   - how the test works (anything beyond "everyone is tested, even the founders" and "testing isn't open
     to the public yet"; the testing process is private);
   - money, sharing proceeds, profits, returns, investing or trading;
@@ -100,9 +101,7 @@ so they don't need a separate approval:
 ## TikTok (same days, same theme; added 2026-12-09, owner-approved)
 
 `render_info.py vonguul` also writes `<scratchpad>/movement-<N>.mp4`, an 8-second video with the Grimoire
-soundscape from The Alignment Zone (`tools/social/audio/vonguul-bed.mp3`). On Tue/Thu/Sat that video **replaces one
-of the day's 5 TikTok videos**, the same way the Mon/Wed/Fri informational post does, so the upload count doesn't
-go up.
+soundscape from The Alignment Zone (`tools/social/audio/vonguul-bed.mp3`). On Tue/Thu/Sat it is the routine's one TikTok.
 
 Post it with the TikTok procedure in DAILY-ROUTINE.md (@offbahrvonguul):
 - Description:

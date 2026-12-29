@@ -1,5 +1,10 @@
 # Daily social routine (Threads, Instagram Stories, Pinterest, TikTok)
 
+> **CLOSED for shopping content, 2026-12-29.** Amazon closed the affiliate account and the owner stopped Vonguul Picks and
+> Vonguul Clarity. Never post, mention or link to them, Amazon, product guides or shopping. No article posts, info posts,
+> Pinterest pins, voiceovers or product proposals. Only three parts of this file are still used, by the Movement task: the
+> **Threads**, **Instagram Stories** and **TikTok** browser procedures. Everything else is kept as an archive.
+
 Runs every day at 1:00 PM (changed from 10:00 AM on 2026-12-06) as the scheduled task `vonguul-daily-social`. Owner: offbahr@vonguul.com.
 Sites: Vonguul Picks (`C:\Users\laker\Downloads\vonguul-picks`, https://vonguul-picks.vercel.app)
 and Vonguul Clarity (`C:\Users\laker\Downloads\vonguul-clarity`, https://vonguulian-clarity.vercel.app).
