@@ -1208,3 +1208,17 @@ innerText read back before both posts (all 5 hashtags kept). Both listed once in
 | Article | Title (first line) | Status | Format |
 |---|---|---|---|
 | baking-supplies-bakeware-organization-ideas.md | "Need a baking sheet holder? Stand your pans up, don't stack them." | posted 2026-12-28 | motion-plain+voice |
+
+## Daily round 2026-12-29 (Tuesday, reduced quota: Movement video + 1 Picks + 1 Clarity)
+
+Scheduled 1:00 PM run. 3 posts: the Movement video (theme 9, AI-generated content ON, seen on before posting) + 1 Picks + 1 Clarity (in
+`../vonguul-clarity/TIKTOK-POSTS.md`). Kids' toy room was the oldest Picks TikTok (2026-11-20, missed by the December rotation) and fits the days after
+Christmas. ElevenLabs had 134,338 credits left before the run and 134,188 after (150 in all: Picks "Arthur" 67, Clarity "Dallin" 83). Picks video 11.9 s,
+rendered `--bg none` (AI switch seen off under "Show more" before posting). No TikTok sound added, Now / Everyone. No pop-ups. The first Movement
+`file_upload` lost its connection and had not landed; the second try worked (file input `ref_99`). Description innerText read back before every post (all 5
+hashtags kept). All 3 listed once in TikTok Studio's content list (Posts 620, Drafts 0). Account confirmed as @offbahrvonguul (passport account-info username).
+
+| Article | Title (first line) | Status | Format |
+|---|---|---|---|
+| Vonguul Movement theme 9 (not an article) | "Join the conversation on the Vonguul Discord." | posted 2026-12-29 | movement-ai (AI label on) |
+| kids-toy-room-organization-ideas.md | "Toy storage ideas: open bins beat folding and stacking." | posted 2026-12-29 | motion-plain+voice |
