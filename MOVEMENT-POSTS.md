@@ -126,6 +126,7 @@ Post it with the TikTok procedure in DAILY-ROUTINE.md (@offbahrvonguul):
 | 2026-12-24 | 7 (The name) | "What does the name Vonguulian mean? It originally meant..." | Community | yes | yes | yes (message 1585736257181585429) |
 | 2026-12-26 | 8 (Stay connected) | "Testing for Vonguul isn't open to the public yet. If you want to know when it opens..." | Community | yes | yes | yes (message 1586459531787903169) |
 | 2026-12-29 | 9 (Join the conversation) | "The Vonguul Discord is where the community talks: the five pillars, business, culture..." (Threads invite link) | Community | yes (Story invite link, "Join the Discord") | yes | yes (message 1587546508025139200, members invite) |
+| 2026-12-31 | 1 (The one rule) | "Vonguul has other rule-like suggestions, but only one rule we require of every member..." | Community | yes | yes | yes (message 1588272284135854311) |
 
 2026-12-29 note: the theme 9 card was rendered with the line "Discord link at vonguul.com", because the same render goes to the Story, TikTok and Discord
 and no platform may show another platform's tracked invite.
