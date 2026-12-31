@@ -166,8 +166,8 @@ Instagram's website cannot create Stories; use Business Suite.
    its `<slug>.png` last frame, not the MP4: video Stories can't take a link sticker (see "Videos").
    `file_upload` only reads files in the session's scratchpad, so the PNG must be there.
 2. Open `https://business.facebook.com/latest/story_composer/?asset_id=109580998478548&business_id=123462012162006`.
-3. Share to: click the dropdown (600,105). It defaults to BOTH `offbar1` (Facebook Page) and
-   `offbahr`. Click `offbar1` (410,168) to uncheck it, zoom to confirm only `offbahr` is checked,
+3. Share to: click the dropdown (600,105). It defaults to BOTH the Facebook Page (`offbar1`, or `Offbahr Vonguul` once Facebook approves its new name) and
+   `offbahr`. Click the Facebook Page (410,168) to uncheck it, zoom to confirm only `offbahr` is checked,
    click empty space (1100,500) to close.
 4. Before clicking "Add photo/video", run this in the page so no native file dialog opens:
    `if(!window.__patched){const o=HTMLInputElement.prototype.click;HTMLInputElement.prototype.click=function(){if(this.type==='file'){if(!this.isConnected){document.body.appendChild(this)}return}return o.call(this)};window.__patched=true}`
