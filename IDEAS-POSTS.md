@@ -16,7 +16,7 @@ this is the only thing the social task posts (article posts stopped on 2026-12-2
 | 2026-12-27 (Sun) | golden-rule | 2026-12-27 | https://www.threads.com/@offbahr/post/DhdpVJEkhGJ |
 | 2026-12-28 (Mon) | why-i-started-vonguul | 2026-12-28 | https://www.threads.com/@offbahr/post/DhgOLYrI2Ig |
 | 2026-12-30 (Wed) | culture-not-just-a-community | 2026-12-30 | https://www.threads.com/@offbahr/post/DhlW5i_kdfb |
-| 2027-01-01 (Fri) | mindset-not-demographics |  |  |
+| 2027-01-01 (Fri) | mindset-not-demographics | 2027-01-01 | https://www.threads.com/@offbahr/post/Dhqgan3o-5O |
 | 2027-01-03 (Sun) | leaders-not-workers |  |  |
 | 2027-01-06 (Wed) | what-vonguul-means |  |  |
 
